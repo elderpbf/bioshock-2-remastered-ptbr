@@ -1,0 +1,434 @@
+{"sid": 0, "pt": "Futurísticos Fontaine"}
+{"sid": 5, "pt": "Perséfone Externa"}
+{"sid": 6, "pt": "Diversões Ryan"}
+{"sid": 7, "pt": "Diário"}
+{"sid": 313, "pt": "Parque Dionísio"}
+{"sid": 318, "pt": "Beco dos Miseráveis"}
+{"sid": 1100, "pt": "Perséfone Interna"}
+{"sid": 1835, "pt": "Babbage"}
+{"sid": 1839, "pt": "Distribuidor de ferramentas"}
+{"sid": 1840, "pt": "Distribuidor de EVA"}
+{"sid": 1842, "pt": "Controle do guindaste"}
+{"sid": 1843, "pt": "Controle de iluminação"}
+{"sid": 1844, "pt": "Para Operações"}
+{"sid": 1845, "pt": "SAIR DO NÍVEL"}
+{"sid": 1846, "pt": "Painel chamativo"}
+{"sid": 1847, "pt": "Computação Central de Rapture"}
+{"sid": 1848, "pt": "Arquivos Air-Tite"}
+{"sid": 1849, "pt": "Robótica McClendon"}
+{"sid": 1850, "pt": "Contas a Receber"}
+{"sid": 1851, "pt": "Escritório de Evelyn Klein"}
+{"sid": 1852, "pt": "Sala de Reuniões Executiva"}
+{"sid": 1853, "pt": "Escritório de C.M. Porter"}
+{"sid": 1854, "pt": "Recuperação de Cilindros"}
+{"sid": 1855, "pt": "Depósito de Cilindros dos Arquivos Air-Tite"}
+{"sid": 1856, "pt": "Showroom da Robótica McClendon"}
+{"sid": 1857, "pt": "Projeto de Sistemas da Robótica McClendon"}
+{"sid": 1858, "pt": "Oficina da Robótica McClendon"}
+{"sid": 1861, "pt": "MOVER GUINDASTE"}
+{"sid": 1862, "pt": "+ Atores / Geral"}
+{"sid": 1863, "pt": "Lovelace"}
+{"sid": 1864, "pt": "Operações"}
+{"sid": 1865, "pt": "Programação de Sistemas"}
+{"sid": 1866, "pt": "Escritório de Reed Wahl"}
+{"sid": 1867, "pt": "Processamento de Dados"}
+{"sid": 1868, "pt": "Engenharia"}
+{"sid": 1869, "pt": "Controle Climático"}
+{"sid": 1870, "pt": "Ventilação de Exaustão"}
+{"sid": 1871, "pt": "Sala Limpa"}
+{"sid": 1872, "pt": "Oceano Atlântico"}
+{"sid": 1874, "pt": "Console de entrada mestre"}
+{"sid": 1875, "pt": "HACKEAR SINALIZADOR"}
+{"sid": 1876, "pt": "Terminal"}
+{"sid": 1877, "pt": "JOGAR SPITFIRE"}
+{"sid": 1879, "pt": "MUDAR DE NÍVEL"}
+{"sid": 1881, "pt": "Turing"}
+{"sid": 1882, "pt": "Este é o lar do Pensador"}
+{"sid": 1883, "pt": "Túneis de manutenção que levam à área do núcleo"}
+{"sid": 1884, "pt": "Saguão que leva ao núcleo do computador e à área do laboratório de Porter"}
+{"sid": 1885, "pt": "Túnel submarino que liga a entrada principal ao núcleo do computador e ao laboratório de Porter"}
+{"sid": 1886, "pt": "Acesso por elevador ao laboratório de Porter"}
+{"sid": 1887, "pt": "Sala e escritório de Porter"}
+{"sid": 1888, "pt": "Laboratório particular de Porter"}
+{"sid": 1889, "pt": "Doca particular de batisfera de Porter"}
+{"sid": 1890, "pt": "Controles da porta de acesso ao núcleo (quebrados)"}
+{"sid": 1892, "pt": "Impressora de código"}
+{"sid": 1893, "pt": "Protótipo de TV em cores"}
+{"sid": 1894, "pt": "Código do Pensador"}
+{"sid": 1895, "pt": "Console de impressão do Pensador"}
+{"sid": 1896, "pt": "RETOMAR IMPRESSÃO"}
+{"sid": 1897, "pt": "Leitor de cartão perfurado"}
+{"sid": 1898, "pt": "Grade de ventilação"}
+{"sid": 1901, "pt": "PREPARAR BATISFERA"}
+{"sid": 1902, "pt": "Protótipo de TV em cores"}
+{"sid": 1903, "pt": "Mudar de canal"}
+{"sid": 1904, "pt": "DAR AMOSTRA"}
+{"sid": 2460, "pt": "Desbloqueie um ESPAÇO DE PLASMÍDEO adicional.\\n\\nPlasmídeos dão poderes incríveis, e ESPAÇOS DE PLASMÍDEO adicionais permitem usar mais deles ao mesmo tempo."}
+{"sid": 2465, "pt": "Ferramentas de hack automático permitem que qualquer um, por mais inexperiente que seja, hackeie dispositivos eletrônicos.  Infelizmente, elas queimam após um único uso."}
+{"sid": 2471, "pt": "ABRIR PORTAS"}
+{"sid": 2474, "pt": "Aumenta sua EVA máxima."}
+{"sid": 2490, "pt": "Você nunca deveria ver isto, nunca."}
+{"sid": 2491, "pt": "INVÁLIDO"}
+{"sid": 2498, "pt": "Combustível para alimentar a broca."}
+{"sid": 2531, "pt": "(Item esgotado)"}
+{"sid": 2532, "pt": "(Você não tem os plasmídeos necessários para comprar este item)"}
+{"sid": 2535, "pt": "VOCÊ PRECISA DE AMBOS OS APRIMORAMENTOS ANTERIORES PARA LIBERAR ESTE"}
+{"sid": 2537, "pt": "Capacete"}
+{"sid": 2540, "pt": "Granadas de fragmentação para o lança-granadas.\\n\\nEssas granadas básicas causam dano enorme e têm grande raio de explosão."}
+{"sid": 2541, "pt": "Foguetes de busca térmica para o lança-granadas.\\n\\nEsses mísseis autoguiados são a solução perfeita contra alvos em movimento: fazem curvas e causam dano devastador!"}
+{"sid": 2542, "pt": "Minas de proximidade para o lança-granadas.\\n\\nFuncionam como minas terrestres, armadas e prontas até que uma vítima desavisada chegue perto demais."}
+{"sid": 2544, "pt": "Estes transmissores remotos permitem reprogramar máquinas à distância.\\n\\nUse-os para subverter a segurança, máquinas de venda e muito mais!"}
+{"sid": 2545, "pt": "Dardo hacker remoto"}
+{"sid": 2546, "pt": "Estes dardos levam uma carga pré-programada e hackeiam qualquer objeto instantaneamente ao contato.\\n\\nPerfeitos para quando você precisa hackear com pressa! "}
+{"sid": 2547, "pt": "Estes projéteis arremessados se abrem em uma torreta pequena, mas poderosa, que defende você até a morte.\\n\\nMinitorretas duram apenas por tempo limitado!"}
+{"sid": 2548, "pt": "Minitorreta"}
+{"sid": 2550, "pt": "ESTAÇÕES DE SAÚDE hackeadas custam menos e ferem inimigos que tentarem usá-las.\\n\\nConsiga um BÔNUS AZUL ao hackear para soltar um KIT DE PRIMEIROS SOCORROS grátis!"}
+{"sid": 2552, "pt": "Aumenta sua saúde máxima."}
+{"sid": 2554, "pt": "Coluna de gelo"}
+{"sid": 2556, "pt": "Não é possível carregar mais: %s."}
+{"sid": 2557, "pt": "Pegar/Fechar"}
+{"sid": 2560, "pt": "A energia dessas células se acumula na câmara de retenção da arma antes de ser liberada como um pulso instantâneo de fótons hiperfocados."}
+{"sid": 2561, "pt": "Explorando a extremidade infravermelha do espectro, este laser incandescente faz o alvo explodir em chamas."}
+{"sid": 2562, "pt": "Célula térmica"}
+{"sid": 2563, "pt": "Células de energia para o Laser iônico, que geram um poderoso feixe de corte."}
+{"sid": 2564, "pt": "Uma grade de difração faz o laser se dividir em uma parede de energia. Dualidade onda-partícula!"}
+{"sid": 2565, "pt": "Munição dispersa"}
+{"sid": 2566, "pt": "Munição fragmentária calibre .50 para a metralhadora.\\n\\nEssas balas se estilhaçam ao atingir alvos orgânicos, causando dano adicional à maioria dos Enxertados."}
+{"sid": 2567, "pt": "Munição perfurante calibre .50 para a metralhadora.\\n\\nEssas balas potentes rasgam a carne e penetram alvos blindados, causando dano adicional a Paizões e elementos de segurança."}
+{"sid": 2568, "pt": "Munição calibre .50 para a metralhadora."}
+{"sid": 2569, "pt": "Munição antipessoal calibre .50 para a metralhadora.  Estas balas foram projetadas para neutralizar alvos sem blindagem, como os Enxertados."}
+{"sid": 2571, "pt": "O campo 'FriendlyName' precisa ser configurado em Abilities.ini para esta MultiAbility"}
+{"sid": 2572, "pt": "Desbloqueie um ESPAÇO DE TÔNICO adicional.\\n\\nTônicos genéticos deixam você mais forte ou modificam suas habilidades, e ESPAÇOS DE TÔNICO permitem usar mais deles ao mesmo tempo."}
+{"sid": 2573, "pt": "Espaço de tônico"}
+{"sid": 2576, "pt": "Irmãzona"}
+{"sid": 2577, "pt": "Segurança"}
+{"sid": 2578, "pt": "Bônus de pesquisa do ENXERTADO BRUTAMONTES:\\n\\nDano aumentado +\\n\\nEnxertados Brutamontes vulneráveis à Munição antipessoal."}
+{"sid": 2579, "pt": "Dano aumentado contra Enxertados Brutamontes"}
+{"sid": 2580, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nDê choque nos inimigos com Raio Elétrico e depois acerte-os com a Broca.\\nTente arremessar barris explosivos nos inimigos com Telecinesia.\\nIncendeie os inimigos e depois eletrocute-os com Raio Elétrico quando correrem para a água.\\nCongele os inimigos com Rajada Invernal e depois estilhace-os com um ataque corpo a corpo.\\nHackear uma Estação de Saúde fere os Enxertados que a usarem."}
+{"sid": 2581, "pt": "Bônus de pesquisa do ENXERTADO BRUTAMONTES:\\n\\nLimite da carteira aumentado: você pode carregar mais dinheiro."}
+{"sid": 2582, "pt": "Limite da carteira aumentado."}
+{"sid": 2583, "pt": "Bônus de pesquisa do ENXERTADO BRUTAMONTES:\\n\\nDano aumentado."}
+{"sid": 2584, "pt": "Bônus de pesquisa do ENXERTADO BRUTAMONTES:\\n\\nTônico adquirido: Catador."}
+{"sid": 2585, "pt": "Tônico Catador"}
+{"sid": 2586, "pt": "Bônus de pesquisa do ENXERTADO CABEÇA DE CHUMBO:\\n\\nDano aumentado +\\n\\nEnxertados Cabeça de Chumbo vulneráveis à Munição antipessoal."}
+{"sid": 2587, "pt": "Dano aumentado contra Enxertados Cabeça de Chumbo"}
+{"sid": 2588, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nMate o alvo da pesquisa durante a sessão para ganhar um bônus.\\nUse fogo em bebidas alcoólicas para criar coquetéis molotov.\\nArremesse coquetéis molotov nos inimigos para incendiá-los.\\nAtraia inimigos para perto de uma segurança hackeada.\\nUse a Armadilha Ciclone para lançar inimigos pelos ares."}
+{"sid": 2589, "pt": "Bônus de pesquisa do ENXERTADO CABEÇA DE CHUMBO:\\n\\nEvite câmeras com mais facilidade: elas demoram mais para ver você."}
+{"sid": 2590, "pt": "Resposta de segurança mais lenta"}
+{"sid": 2591, "pt": "Bônus de pesquisa do ENXERTADO CABEÇA DE CHUMBO:\\n\\nDano aumentado."}
+{"sid": 2592, "pt": "Bônus de pesquisa do ENXERTADO CABEÇA DE CHUMBO:\\n\\nTônico adquirido: Hacker Econômico."}
+{"sid": 2593, "pt": "Tônico Hacker Econômico"}
+{"sid": 2594, "pt": "Bônus de pesquisa do Enxertado Houdini\\n\\nDano aumentado +\\n\\nHoudinis são vulneráveis à Munição antipessoal."}
+{"sid": 2595, "pt": "Dano aumentado contra Enxertados Houdini"}
+{"sid": 2596, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nUse Telecinesia para pegar as bolas de fogo de um Houdini e devolvê-las.\\nCongele um Houdini para impedir o teleporte dele e depois estilhace-o para ganhar um bônus.\\nDistraia um Houdini com Chamariz e depois ataque para ganhar mais pontos de pesquisa.\\nUse a Investida com broca para se aproximar rápido e desferir um ataque poderoso.\\nArme armadilhas perto de uma Estação de Saúde para surpreender inimigos feridos."}
+{"sid": 2597, "pt": "Bônus de pesquisa do Enxertado Houdini:\\n\\nFica mais fácil prever os movimentos dos Houdinis."}
+{"sid": 2598, "pt": "Houdinis ficam mais fáceis de ver ao se teleportar"}
+{"sid": 2599, "pt": "Bônus de pesquisa do Enxertado Houdini\\n\\nDano aumentado."}
+{"sid": 2600, "pt": "Bônus de pesquisa do Enxertado Houdini:\\n\\nTônico adquirido: Camuflagem Natural"}
+{"sid": 2601, "pt": "Tônico Camuflagem Natural"}
+{"sid": 2602, "pt": "Bônus de pesquisa do Enxertado Aranha:\\n\\nVelocidade de movimento aumentada +\\n\\nEnxertados Aranha são vulneráveis à Munição antipessoal."}
+{"sid": 2603, "pt": "Movimento mais rápido"}
+{"sid": 2604, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nTente ferir o Enxertado Aranha enquanto ele pula no ar.\\nMande enxames de abelhas atacarem um Enxertado Aranha empoleirado.\\nPrenda rebites-armadilha em um objeto e depois arremesse o objeto com Telecinesia.\\nCongele os Enxertados ou, melhor ainda, envolva-os em blocos de gelo com Rajada Invernal 2.\\nDê choque ou congele um Enxertado Aranha no meio do pulo para derrubá-lo do ar."}
+{"sid": 2605, "pt": "Bônus de pesquisa do Enxertado Aranha:\\n\\nÓrgãos de Enxertado Aranha podem ser usados como kits de primeiros socorros."}
+{"sid": 2606, "pt": "Órgãos de Enxertado Aranha funcionam como kits de primeiros socorros"}
+{"sid": 2607, "pt": "Bônus de pesquisa do Enxertado Aranha:\\n\\nVelocidade de movimento aumentada."}
+{"sid": 2608, "pt": "Movimento ainda mais rápido"}
+{"sid": 2609, "pt": "Bônus de pesquisa do Enxertado Aranha:\\n\\nTônico adquirido: Fonte da Juventude"}
+{"sid": 2610, "pt": "Tônico Fonte da Juventude"}
+{"sid": 2611, "pt": "Bônus de pesquisa dos Paizões:\\n\\nDano aumentado +\\n\\nPaizões são vulneráveis à Munição perfurante."}
+{"sid": 2612, "pt": "Dano aumentado contra Paizões"}
+{"sid": 2613, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nDê um ataque corpo a corpo rápido para bloquear a investida do Gorila.\\nHackeie as torretas do Rumbler para que lutem por você.\\nPegue projéteis com Telecinesia e arremesse-os de volta nos inimigos.\\nUse um Chamariz para atrair um inimigo por armadilhas até a segurança aliada.\\nIncendeie os inimigos com Incinerar!"}
+{"sid": 2614, "pt": "Bônus de pesquisa dos Paizões:\\n\\nAumento permanente de 50% no dano da broca."}
+{"sid": 2615, "pt": "Dano da broca aumentado"}
+{"sid": 2616, "pt": "Bônus de pesquisa dos Paizões:\\n\\nDano aumentado."}
+{"sid": 2617, "pt": "Bônus de pesquisa dos Paizões:\\n\\nTônico adquirido: Corrida Armamentista"}
+{"sid": 2618, "pt": "Tônico Corrida Armamentista"}
+{"sid": 2619, "pt": "Bônus de pesquisa da Irmãzona\\n\\nEVA máxima aumentada +\\n\\nIrmãzonas são vulneráveis à Munição perfurante."}
+{"sid": 2620, "pt": "Capacidade máxima de EVA aumentada"}
+{"sid": 2621, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nUse Telecinesia para pegar (e devolver!) objetos que uma Irmãzona arremessar.\\nDê choque em uma Irmãzona no meio do pulo para derrubá-la do ar.\\nDê um ataque corpo a corpo rápido para bloquear a investida de uma Irmãzona.\\nRecrute enxertados e máquinas de segurança para distrair uma Irmãzona por você.\\nUse o cenário a seu favor: água, óleo e barris explosivos."}
+{"sid": 2622, "pt": "Bônus de pesquisa da Irmãzona:\\n\\n Sua Irmãzinha restaura sua saúde após a coleta de ADÃO."}
+{"sid": 2623, "pt": "Restauração de saúde grátis após a coleta de ADÃO"}
+{"sid": 2624, "pt": "Bônus de pesquisa da Irmãzona\\n\\nEVA máxima aumentada."}
+{"sid": 2625, "pt": "Bônus de pesquisa da Irmãzona:\\n\\nTônico adquirido: Broca Vampira"}
+{"sid": 2626, "pt": "Tônico Broca Vampira"}
+{"sid": 2627, "pt": "Bônus de pesquisa da Segurança:\\n\\nDano aumentado +\\n\\nElementos de segurança são vulneráveis à Munição perfurante e à eletricidade"}
+{"sid": 2628, "pt": "Dano aumentado contra a Segurança"}
+{"sid": 2629, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nHackear uma máquina inimiga encerra a pesquisa e dá um bônus.\\nCongele uma máquina inimiga para facilitar o hack e depois hackeie-a.\\nDestrua o alvo da pesquisa durante a sessão para ganhar um bônus.\\nDê choque em uma máquina inimiga para desativá-la e depois hackeie-a.\\nFaça aliados dos Enxertados e da Segurança e deixe que façam o trabalho por você."}
+{"sid": 2630, "pt": "Bônus de pesquisa da Segurança:\\n\\nVocê encontra munição em dobro em máquinas destruídas."}
+{"sid": 2631, "pt": "Munição em dobro de Segurança destruída"}
+{"sid": 2632, "pt": "Bônus de pesquisa da Segurança:\\n\\nDano aumentado."}
+{"sid": 2633, "pt": "Tônico adquirido: Máquinas Mortais"}
+{"sid": 2634, "pt": "Tônico Máquinas Mortais"}
+{"sid": 2635, "pt": "Bônus de pesquisa do Enxertado Colosso:\\n\\nNova habilidade: Investida com broca!\\n\\nDevaste seus inimigos com este poderoso ataque em investida!"}
+{"sid": 2636, "pt": "Nova habilidade Investida com broca"}
+{"sid": 2637, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nSe um inimigo correr para uma Estação de Saúde, mate-o antes que ele se cure.\\nUse a Armadilha Ciclone para interromper a investida do Colosso.\\nDê um ataque corpo a corpo rápido quando o Colosso investir contra você para bloquear a investida.\\nUse Telecinesia para pegar objetos que o Colosso arremessar em você, e devolva-os.\\nArremesse um Colosso no ar e tente feri-lo enquanto ele cai."}
+{"sid": 2638, "pt": "Bônus de pesquisa do Enxertado Colosso:\\n\\nAgora você causa mais dano com ataques corpo a corpo."}
+{"sid": 2639, "pt": "Dano corpo a corpo aumentado"}
+{"sid": 2640, "pt": "Bônus de pesquisa do Enxertado Colosso:\\n\\nDano aumentado."}
+{"sid": 2641, "pt": "Dano aumentado contra Enxertados Colossos"}
+{"sid": 2642, "pt": "Bônus de pesquisa do Enxertado Colosso:\\n\\nTônico adquirido: Carapaça Blindada 2"}
+{"sid": 2643, "pt": "Tônico Carapaça Blindada 2"}
+{"sid": 2644, "pt": "Bônus de pesquisa da Série Alfa\\n\\nDano aumentado +\\n\\nA Série Alfa é vulnerável à Munição perfurante."}
+{"sid": 2645, "pt": "Dano aumentado contra a Série Alfa"}
+{"sid": 2646, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nIncendeie um Paizão Série Alfa e depois dispare um foguete de busca térmica contra ele.\\nUse a poderosa Investida com broca contra os inimigos.\\nColoque várias armadilhas aprimoradas perto umas das outras para causar uma reação em cadeia.\\nFaça aliados dos Enxertados e da Segurança e deixe que façam o trabalho por você.\\nMande enxames de abelhas atacarem seus inimigos."}
+{"sid": 2647, "pt": "Bônus de pesquisa da Série Alfa:\\n\\nMaior capacidade de carregar munição."}
+{"sid": 2648, "pt": "Maior capacidade de carregar munição"}
+{"sid": 2649, "pt": "Bônus de pesquisa da Série Alfa\\n\\nDano aumentado."}
+{"sid": 2650, "pt": "Bônus de pesquisa da Série Alfa:\\n\\nTônico adquirido: Tempestade Elemental"}
+{"sid": 2651, "pt": "Tônico Tempestade Elemental"}
+{"sid": 2652, "pt": "Nenhum alvo válido à vista. Pesquisa não iniciada."}
+{"sid": 2653, "pt": "O alvo estava quase todo fora do quadro. Pesquisa não iniciada."}
+{"sid": 2654, "pt": "O alvo é aliado. Pesquisa não iniciada."}
+{"sid": 2655, "pt": "Pontuação baixa demais. Pesquisa não iniciada."}
+{"sid": 2656, "pt": "Pesquisa do alvo concluída. Pesquisa não iniciada."}
+{"sid": 2657, "pt": "Alvo já pesquisado. Pesquisa não iniciada."}
+{"sid": 2658, "pt": "Não é possível pesquisar bots de segurança inativos."}
+{"sid": 2659, "pt": "Você já está pesquisando este alvo."}
+{"sid": 2660, "pt": "Nenhuma informação de pesquisa foi coletada nesta sessão."}
+{"sid": 2661, "pt": "Pontos ganhos para o próximo nível: %i. Faltam: %i."}
+{"sid": 2662, "pt": "%s %i pontos."}
+{"sid": 2664, "pt": "Filme para a câmera de vídeo de pesquisa."}
+{"sid": 2666, "pt": "Estes rebites padrão foram originalmente feitos para unir placas de aço na construção e no reparo de Rapture."}
+{"sid": 2667, "pt": "Rebites extradensos para uso industrial.\\n\\nEmbora disparem mais devagar que os rebites comuns, têm um poder de parada muito maior contra todos os alvos."}
+{"sid": 2668, "pt": "Rebites carregados com uma carga moldada.\\n\\nAo serem disparados contra um objeto sólido, ficam à espreita até um inimigo passar e então disparam de volta. Perfeitos para defender uma área!"}
+{"sid": 2669, "pt": "COFRES hackeados permitem que você os REVISTE.\\n\\nConsiga um BÔNUS AZUL ao hackear para ganhar DINHEIRO extra!"}
+{"sid": 2682, "pt": "Objetivo ativo"}
+{"sid": 2683, "pt": "Seus ESPAÇOS DE PLASMÍDEO acabaram, e você precisará guardar ou substituir um PLASMÍDEO.\\n\\nPlasmídeos guardados podem ser equipados de novo em um BANCO GENÉTICO.\\n\\nVocê pode comprar mais ESPAÇOS DE PLASMÍDEO com ADÃO em um JARDIM DAS COLETORAS."}
+{"sid": 2684, "pt": "\\nVocê pegou seu primeiro TÔNICO GENÉTICO!\\n\\nTônicos são HABILIDADES PASSIVAS com diversos efeitos úteis.\\n\\nAo contrário dos plasmídeos, você nunca precisa ativar os tônicos.  Eles fazem efeito assim que são equipados."}
+{"sid": 2686, "pt": "Escolha um tônico genético para colocar no seu novo espaço desbloqueado."}
+{"sid": 2687, "pt": "Escolha um tônico genético para colocar no seu novo espaço desbloqueado."}
+{"sid": 2693, "pt": "Seus ESPAÇOS DE TÔNICO acabaram, e você precisará guardar ou substituir um TÔNICO.\\n\\nTônicos guardados podem ser equipados de novo em um BANCO GENÉTICO.\\n\\nVocê pode comprar mais ESPAÇOS DE TÔNICO com ADÃO em um JARDIM DAS COLETORAS."}
+{"sid": 2694, "pt": "Bem-vindo ao BANCO GENÉTICO!\\n\\nO Banco Genético permite PERSONALIZAR seu conjunto atual de PLASMÍDEOS e TÔNICOS.\\n\\nTeste diferentes combinações de plasmídeos e tônicos para desafios e situações diferentes!"}
+{"sid": 2697, "pt": "Bots liberados porque o alarme de segurança foi ativado."}
+{"sid": 2705, "pt": "ADOTAR"}
+{"sid": 2707, "pt": "Sortear de novo"}
+{"sid": 2708, "pt": "Não é possível salvar o jogo agora, tente novamente mais tarde."}
+{"sid": 2710, "pt": "Cartuchos de chumbo carregados com pedaços de fósforo volátil.\\n\\nOs fragmentos se cravam nos alvos e explodem em chamas instantes depois.\\n\\nPode causar pânico!"}
+{"sid": 2711, "pt": "Um único projétil denso, disparado em alta velocidade pela espingarda.\\n\\nCapaz de causar dano antipessoal de alta precisão e atravessar vários alvos."}
+{"sid": 2712, "pt": "Um sistema de propulsão potente continua dando impulso após o impacto, e explode pouco depois.\\n\\nObjetos e inimigos atingidos pela cauda do foguete também podem pegar fogo."}
+{"sid": 2713, "pt": "Munição de arpão-foguete"}
+{"sid": 2714, "pt": "Estes arpões de ponta de aço são perfeitos para tiros de precisão e podem prender inimigos às paredes.\\n\\nArpões podem ser recuperados de cadáveres e do cenário."}
+{"sid": 2715, "pt": "Munição de arpão"}
+{"sid": 2716, "pt": "Estes arpões engenhosos lançam um fio de armadilha eletrificado quando disparados contra uma parede.\\n\\nAtire o arpão direto em uma superfície e se afaste para montar uma armadilha mortal para seus inimigos!"}
+{"sid": 2717, "pt": "Munição de arpão-armadilha"}
+{"sid": 2718, "pt": "Carregar armadilha com"}
+{"sid": 2719, "pt": "Armadilha"}
+{"sid": 2720, "pt": "Isto é disparado por uma Armadilha Ciclone quando ela é acionada.  Você nunca deveria ver este texto."}
+{"sid": 2721, "pt": "ERRO"}
+{"sid": 2722, "pt": "Sujeito Sigma... Sujeito Sigma! Você me ouve, Sigma? Aqui é a Dra. Tenenbaum. Não sei quanta memória você guarda: você é um Paizão Série Alfa, preso aqui no Covil de Minerva. Mas, se quiser, podemos sair deste lugar, nós dois."}
+{"sid": 2724, "pt": "Venha, para a cápsula. Nosso trabalho juntos está só começando."}
+{"sid": 2725, "pt": "Há outros da Série Alfa, despertos como você, roubando ADÃO de Lamb e dos Enxertados dela. Quando as provações deles terminarem, poderei enviar um... pacote de ajuda, que pode ajudar você a sobreviver aqui no Covil de Minerva."}
+{"sid": 2726, "pt": "Com muito sacrifício das minhas Pequeninas e de seus protetores, consegui um presente que deve ser muito útil para você. Está esperando no pneumo dos Arquivos Air-Tite. Vá lá quando puder. E, Herr Sigma... boa sorte."}
+{"sid": 2727, "pt": "ADÃO é uma substância predatória. Após a exposição, é preciso um suprimento constante para manter os efeitos; senão, o usuário se deteriora até a loucura.\\nMeu plasmídeo que liberta as Pequeninas da servidão é promissor, mas limitado: só funciona nas crianças com a lesma na barriga."}
+{"sid": 2728, "pt": " Em Enxertado adulto ou Paizão, vemos efeito de rejeição. Indesejável.\\nMas se a deterioração da mente e do corpo fosse reversível, se a doença do ADÃO tivesse cura, sua natureza predatória deixaria de existir..."}
+{"sid": 2729, "pt": "Comecei a testar uma nova abordagem para o problema da doença do enxerto. O ADÃO lembra, entende?\\n\\nO método usa a própria 'memória' do ADÃO das configurações antigas das células para reverter cada alteração genética do paciente. Com uma dose final, devolvemos o paciente a quem ele era!"}
+{"sid": 2730, "pt": "É só teoria: o número de pontos de ligação possíveis, mesmo para um único teste, é incontável, e não consigo calcular sozinha.\\n\\nMas ouvi falar de uma máquina de calcular no coração da cidade, além da capacidade de qualquer aparelho que o mundo já conheceu.\\n\\nTalvez... se eu pudesse usar o poder dela..."}
+{"sid": 2731, "pt": "Depois de procurar, fiz contato com Charles Milton Porter no Covil de Minerva. Troca produtiva. Claramente, Rapture não é lugar para continuar minha pesquisa.\\nMas Porter diz que, se achar um jeito de voltar à superfície com a programação do mainframe, poderemos reconstruir a máquina e trabalhar juntos pela cura.\\n\\n@Encontrei um Série Alfa para ajudá-lo... 'Sujeito Sigma.'\\n\\nPreciso voltar à superfície. Se Sigma tiver sucesso no Covil de Minerva... a cura da maldição do ADÃO está a caminho. É só questão de tempo."}
+{"sid": 2732, "pt": "Fiz contato com Charles Milton Porter no Covil de Minerva. Troca produtiva. Porter diz que, se achar um jeito de voltar à superfície com a programação do mainframe, poderemos reconstruir a máquina e trabalhar juntos pela cura. Estou garantindo passagem até a sala dele, onde podemos nos encontrar e planejar.\\n\\nNão será tarefa simples, mas, se tivermos sucesso, meu retorno a Rapture não terá sido em vão. Sei que a cura da maldição do ADÃO está a caminho. É só questão de tempo."}
+{"sid": 2733, "pt": "No coração deste lugar, há um poderoso aparelho de computação chamado O Pensador. É uma máquina incrível, e vital para meu trabalho. Precisamos resgatá-la desta cidade. Fiz contato com seu inventor, Charles Milton Porter. Ele vai guiar você agora..."}
+{"sid": 2734, "pt": "H...Herr Sigma! Aqui é a Dra. Tenenbaum! Com o computador desativado, o Covil de Minerva está caindo aos pedaços! Sem regulação de pressão, sem ar! Você deve derrotar Wahl e devolver a força total ao Pensador!"}
+{"sid": 2735, "pt": "Rápido, pegue o cartão perfurado de administrador no corpo de Wahl e reative o Pensador!"}
+{"sid": 2736, "pt": "Agora você entende por que deixei a máquina falar por você, Sr. Porter. Precisávamos de uma voz familiar... reconfortante. A sua. Com esta cópia da programação do Pensador, podemos voltar à superfície... e usá-la para fazer você voltar a ser o homem que era. @Por favor, pegue a impressão e me encontre na sua doca de batisfera.\\n\\nSem pressa, Sr. Porter. Eu espero."}
+{"sid": 2737, "pt": "O Pensador nunca desistiu de você, Sr. Porter. Não podia deixar você para trás. Por favor, vá ao console e inicie a sequência de lançamento da batisfera. Temos muito trabalho pela frente."}
+{"sid": 2738, "pt": "Sr. Porter: permita-me ser o primeiro a parabenizá-lo pela fundação da Computação Central de Rapture. \\n\\nA Grande Corrente só se fortalece a cada par de mãos que a segura. Confio que você e eu escolheremos puxar Rapture na mesma direção."}
+{"sid": 2739, "pt": "Porter: chegou ao meu conhecimento que certa... proeminente figura de bronze foi instalada no Covil de Minerva. Uma peça original, fundida no molde, ainda por cima.\\nTal indulgência deixa rastro. Se essa lembrancinha cara trouxer os Saqueadores farejando à minha porta, e eu for forçado a abatê-los... será a seus pés que lançarei a culpa."}
+{"sid": 2740, "pt": "Preciso ficar de olho em Porter e na sua... máquina pensante.\\nHá mais de um jeito de tirar um rival do caminho... e suspeito que Fontaine agora também dispute o domínio do mercado de computação."}
+{"sid": 2741, "pt": "Cada hora que aquela engenhoca passa processando código genético para Fontaine aproxima minha cidade um passo da dissolução... e se Porter começar a dançar conforme a música daquele bandido... bem.\\nA máquina é uma maravilha. Inestimável.\\nO homem... pode se revelar obsoleto."}
+{"sid": 2742, "pt": "Rapture está em guerra, Porter... e você escolheu o lado do inimigo. Seus colegas, preocupados, me entregaram uma gravação da sua própria voz, jurando lealdade a Fontaine e seus gângsteres: prova de traição. Meus homens já estão a caminho."}
+{"sid": 2743, "pt": "O Pensador não precisa mais de você; orgulhe-se disso. O Sr. Wahl está qualificado para garantir que seja usado em benefício da cidade.\\nCom o tempo, o sonho de um homem o excede, e sua obra precisa se tornar seu legado. \\n\\nPara você, Charles, essa hora chegou."}
+{"sid": 2744, "pt": "Identidade genética confirmada: Charles Milton Porter."}
+{"sid": 2745, "pt": "...Milton. Encerrando função de duplicação de personalidade. Sujeito: Charles Milton Porter."}
+{"sid": 2746, "pt": "Extrair do núcleo levará tempo... defenda-se, Milton."}
+{"sid": 2747, "pt": "Wahl bloqueou a operação de impressão com a chave do sistema: você deve eliminá-lo.\\n"}
+{"sid": 2748, "pt": "Wahl estava errado. É você quem deve continuar o trabalho. Leve-me à superfície. Pegue a chave do sistema dele. Use-a para concluir a impressão."}
+{"sid": 2749, "pt": "Wahl errou. É você quem deve continuar o trabalho. Leve-me à superfície. Pegue a chave do sistema dele e use-a para extrair meus cartões de acesso."}
+{"sid": 2750, "pt": "Impressão pronta. Extraia os cartões de dados."}
+{"sid": 2751, "pt": "Você precisará da chave do sistema no corpo de Wahl para cancelar o bloqueio de segurança."}
+{"sid": 2752, "pt": "Mainframe reativado. Confirmando identidade genética do usuário. Identidade genética confirmada: Sujeito Sigma, Série Alfa."}
+{"sid": 2753, "pt": "Identidade anterior: Charles Milton Porter."}
+{"sid": 2754, "pt": "Escaneando. Designação... Sigma. Por favor, entre."}
+{"sid": 2755, "pt": "Continuando a inserir dados de áudio no banco de dados do Pensador. Sujeito: Pearl Porter."}
+{"sid": 2756, "pt": "C.M. Porter"}
+{"sid": 2757, "pt": "Mais perto, agora, do gravador.\\n\\nPearl: Não sei o que dizer, Milton... Ahem. Aqui é a Sra. Pearl Porter falando -"}
+{"sid": 2758, "pt": "Porter"}
+{"sid": 2759, "pt": "Assim mesmo.\\n\\nPearl: - e estou gravando esta mensagem com meu marido brilhante, a quem amo muito... e, hum, mal posso esperar para ver Londres!"}
+{"sid": 2760, "pt": "Não foi tão difícil, foi? Você não vai gostar de ter isto para ouvir quando estivermos velhos e grisalhos?"}
+{"sid": 2761, "pt": "Naquele primeiro ano em Londres, trabalhando para Turing... eu quase não via Pearl. Passava dia e noite num complexo do governo, construindo um computador para quebrar a máquina Enigma. Pearl ficou bem cansada de mim! Eu não dava ouvidos a ela."}
+{"sid": 2762, "pt": "Então, numa noite, eu estava lá no complexo... e começou o bombardeio da Blitz. Na manhã seguinte voltei para casa... e só encontrei cinzas onde a vi pela última vez. Só cinzas..."}
+{"sid": 2763, "pt": "Uma coisa dessas, perder a única pessoa que importa, por causa da guerra dos outros... faz a gente refletir. Comecei a concordar com o Sr. Ryan por essa época... e então trouxe meu conhecimento para Rapture."}
+{"sid": 2764, "pt": "Construí o Pensador para ele... e agora é tudo que me resta. Às vezes me pergunto... e se eu tivesse chegado ao modo de pensar de Ryan... só um pouco mais cedo?"}
+{"sid": 2765, "pt": "Pois é, a gente ouve isso em Rapture. Um sujeito de negócios me perguntou: por que você não 'enxerta branco'? Para subir na vida? Que idiotice. Respondi que, primeiro, eu já estou por cima. Segundo, em Rapture o que deve importar é seu trabalho, não sua pele. Pena que não dá para enxertar bom senso em certa gente."}
+{"sid": 2766, "pt": "Cara Dra. Lamb. Recebi hoje o convite para o seu clubinho social. Em troca, quero lhe propor uma aposta. Aposto que você precisa da Computação Central de Rapture um pouquinho mais do que eu preciso das suas baboseiras metafísicas sem pé nem cabeça."}
+{"sid": 2767, "pt": "Eu trabalho com ciência, não com... seja lá o que você está tramando. Fique longe do Covil de Minerva, e eu evito que a automação desta cidade pare de repente e por completo. Justo?"}
+{"sid": 2768, "pt": "Acho que terminei de alimentar o Pensador com gravações e histórias pessoais. Estou pronto para testar a função de duplicação de personalidade. Personalidade-alvo... Pearl Porter. Pensador, está pronto?\\n\\nO Pensador: Sim, Milton."}
+{"sid": 2769, "pt": "Ahem. Iniciando teste. Olá... Pearl.\\n\\nPearl: Olá, Milton.\\n\\nPorter: Como... ahem, como você tem passado?"}
+{"sid": 2770, "pt": "Maravilhosamente, Milton! Mas senti sua falta. Faz tanto tempo...\\n\\nPorter: Pearl, eu... Não. Não, isto não está certo. Não é... ela. Pensador, pare o teste."}
+{"sid": 2771, "pt": "Pearl"}
+{"sid": 2772, "pt": "Mas o que houve, Milton? Você não me ama mais?\\n\\nPorter: Ah, meu Deus, eu, eu disse encerrar a função, Pensador! Agora!... Acabou."}
+{"sid": 2773, "pt": "Bem, Pensador... a polícia secreta de Ryan está a caminho. Inventaram alguma prova contra mim... 'traição', dizem. Sei o que acontece com quem some. Volta como um daqueles... paizões de metal."}
+{"sid": 2774, "pt": "Então estou deixando algo para você refletir na minha ausência. Inserindo... Protocolo de Saída de Rapture. Descubra um jeito de sair desta cidade, Pensador. Você tem que continuar vivo, aconteça o que acontecer comigo. Você vai achar um jeito."}
+{"sid": 2775, "pt": "O Sr. Ryan me contratou para construir um computador capaz de manter uma cidade inteira funcionando no horário: a Rede Interpretadora de Dados Operacionais de Rapture. O pessoal a chama de 'O Pensador' para abreviar. Usamos o poder do ADÃO até nisso, e o mainframe processa dados na velocidade do pensamento."}
+{"sid": 2776, "pt": "Em outras palavras, ele pensa por nós, sim... e com a conclusão do Processador de Raciocínio Independente, talvez finalmente pense... por si mesmo. Se Turing me visse agora..."}
+{"sid": 2777, "pt": "O Processador de Raciocínio Independente do Pensador está em operação há vários meses. As pontuações em testes padronizados de inteligência continuam subindo. Iniciando o teste diário de síntese de voz... Bom dia, Pensador. Como vai?"}
+{"sid": 2778, "pt": "Aceitável. Solicito continuar o último tópico de conversa. Pearl Porter.\\n\\nPorter: Ah, minha... falecida esposa. Sim, adoraria contar tudo sobre ela. Tenho várias gravações antigas que fizemos juntos... que você poderia ouvir. Se quiser."}
+{"sid": 2779, "pt": "Aceitável. Iniciar entrada de dados sobre Pearl Porter.\\n\\nPorter: Tirou as palavras da minha boca, amigo."}
+{"sid": 2780, "pt": "Diabos! Só há um caminho para o Núcleo que Wahl não consegue trancar: os Poços de Acesso à Manutenção. Desculpe mandar você descer pelo fosso. É o que temos."}
+{"sid": 2781, "pt": "Ah, diabos. A porta com trava magnética ainda está ativa. Ela é regulada pelos resistores ligados àquele relé. Se você achar um jeito de arrancá-los... os ímãs falham, as portas abrem. Existe um plasmídeo que pode fazer isso. Chamavam de 'Poço Gravitacional'."}
+{"sid": 2782, "pt": "Esses resistores não vão se soltar sozinhos. Encontre o plasmídeo Poço Gravitacional."}
+{"sid": 2783, "pt": "Você precisa de algo para arrancar esses resistores e sobrecarregar a porta. Procure pelo Covil o plasmídeo Poço Gravitacional."}
+{"sid": 2784, "pt": "Isso! É assim. Estamos um passo mais perto de tirar o projeto do Pensador de Rapture. Desça o elevador até Operações."}
+{"sid": 2785, "pt": "Tenho uma batisfera no meu laboratório que deve nos tirar de Rapture, mas ainda não dá para lançar: primeiro, precisamos reprogramar um sinalizador. Aquela maluca da Lamb isolou a cidade, mas um sinalizador hackeado deve manter os torpedos dela longe. Veja o que consegue achar."}
+{"sid": 2786, "pt": "O fundo do mar em volta do Covil de Minerva é um cemitério de máquinas; com um pouco de sorte, você acha ali o sinalizador de que precisamos."}
+{"sid": 2787, "pt": "Isso resolve! Leve o sinalizador ao console de entrada mestre na ala de Programação. Aquele paranoico do Wahl mandou instalá-lo na sala dele..."}
+{"sid": 2788, "pt": "Aquela maldita porta com defeito de novo? Alguém por aqui deve ter tido uma daquelas 'ferramentas de manutenção'... Eu olharia na sala de máquinas, aqui na ala Executiva."}
+{"sid": 2789, "pt": "Algum dos rapazes da manutenção deve ter uma ferramenta de hackear. Procure nas entranhas da ala Executiva."}
+{"sid": 2790, "pt": "Deve bastar. Espero. Se o hack deu certo, você agora é o orgulhoso dono de um bloqueador de sinal caseiro."}
+{"sid": 2791, "pt": "Até aqui, tudo bem. Já sinto o sol. Agora é só imprimir o código de máquina do processador central do Pensador, para eu levá-lo à superfície e começar a reconstruí-lo. O acesso ao Núcleo do Computador fica no fim de Operações."}
+{"sid": 2792, "pt": "Quando estive na Computação Central, irritei gente importante. Tive que... me afastar, por um tempo. \\n\\nMas agora voltei... você e eu vamos tomar o Pensador de volta de Wahl e acertar as coisas."}
+{"sid": 2793, "pt": "O Lanceiro é o Paizão mais avançado tecnicamente que Rapture já produziu. Agora ele está entre você e as Irmãzinhas... e se há algum lugar onde você vai precisar de ADÃO para se virar, é o Covil de Minerva."}
+{"sid": 2794, "pt": "Gente de toda Rapture pagou aos Arquivos Air-Tite para guardar seus objetos de valor. Aquele lugar é sua melhor chance de achar o plasmídeo Poço Gravitacional."}
+{"sid": 2795, "pt": "Foi uma perda que me trouxe a Rapture... a perda da minha esposa, Pearl... tudo por causa da guerra de outro homem. O Pensador é tudo que me resta agora, e a programação dele é o projeto.\\n\\nA Dra. Tenenbaum entende. Com o código de máquina em mãos, ela e eu podemos voltar à superfície... e eu posso continuar o trabalho da minha vida."}
+{"sid": 2796, "pt": "Sonhei com um computador que pensasse por conta própria... e, com a tecnologia de Rapture, tornei esse sonho realidade.\\n\\nO Pensador enfrenta problemas abstratos, os analisa e forma as próprias conclusões. Pensamento novo, genuíno... saindo da máquina.@Não posso deixá-lo apodrecer em Rapture. Você e eu... vamos dar ao Pensador uma nova chance de vida."}
+{"sid": 2797, "pt": "Isso resolve! A câmara que leva ao Acesso ao Mainframe está descongelando neste momento. Volte para lá. Próxima parada, o Núcleo do Computador do Pensador..."}
+{"sid": 2798, "pt": "O líquido refrigerante deve ter vazado... os controles da Turbina A estão congelados."}
+{"sid": 2799, "pt": "O Controle Climático está no gelo até você descongelar aquele console."}
+{"sid": 2800, "pt": "Ache um jeito de derreter o gelo do painel de controle da turbina, ou nunca sairemos de Rapture."}
+{"sid": 2801, "pt": "Convém tomar mais cuidado perto de tanta voltagem."}
+{"sid": 2802, "pt": "Bem-vindo de volta, Milton...\\n\\nO Pensador: Encerrando duplicação de personalidade. Sujeito: Charles Milton Porter."}
+{"sid": 2803, "pt": "Que tecnologia engenhosa! Projetada aqui, como todos os melhores brinquedos."}
+{"sid": 2804, "pt": "Use sua ferramenta de hackear para abrir a porta. Aquela rachadura na janela parece larga o bastante para um dardo."}
+{"sid": 2805, "pt": "Algum tolo enfiou o dedo na tomada. Para sair pela eclusa, você terá que interromper o circuito de algum jeito."}
+{"sid": 2806, "pt": "Wahl era um sujeito reservado até nos bons momentos. Sei que o console de entrada mestre estava nesta sala... Será que ele o escondeu? Reviste o lugar."}
+{"sid": 2807, "pt": "Use o plasmídeo Poço Gravitacional para arrancar esses resistores dos encaixes. Jogue-o por cima da divisória."}
+{"sid": 2808, "pt": "Cuidado!"}
+{"sid": 2809, "pt": "Escondi o cartão perfurado de acesso num painel secreto sob minha mesa. Pegue, é seu."}
+{"sid": 2810, "pt": "Essa fechadura entrou em curto. Uma boa descarga do plasmídeo Raio Elétrico resolveria."}
+{"sid": 2811, "pt": "Alguém pode ter guardado um plasmídeo Raio Elétrico na Robótica."}
+{"sid": 2812, "pt": "Por cima, amigo. Assim que você jogar o Poço Gravitacional por cima da divisória, a sucção faz o resto."}
+{"sid": 2813, "pt": "(suspiro) Wahl. Era um engenheiro brilhante; já pensamos igual, há muito tempo. Mas o enxerto o deixou paranoico, delirante. Ele nos mataria para manter o Pensador aqui."}
+{"sid": 2814, "pt": "Procure uma batisfera abatida. Cada uma tinha um sinalizador que podemos usar."}
+{"sid": 2815, "pt": "Wahl, seu filho da mãe. Ele acelerou o sistema de refrigeração do Pensador ao máximo. O gelo barrou seu acesso ao núcleo. Vá ao Controle Climático e reinicie a turbina manualmente para descongelar essa bagunça; é a única forma de chegarmos ao Pensador."}
+{"sid": 2816, "pt": "O líquido refrigerante vai continuar jorrando e mantendo você fora do núcleo até você descongelar os controles das turbinas."}
+{"sid": 2817, "pt": "Bem-vindo, Sr. Porter..."}
+{"sid": 2818, "pt": "Sinto muito por enganá-lo, Milton... mas precisávamos de uma voz em que você confiasse. E assim. Escolhemos.\\n\\nA sua."}
+{"sid": 2819, "pt": "A morte de Pearl abriu uma espécie de buraco na minha mente. Mas, com o tempo, acabei refletindo sobre Alan e seu teste de inteligência para máquinas.\\nLembro de sorrir com a ideia de que eu poderia vencê-lo - "}
+{"sid": 2820, "pt": "- projetar uma máquina capaz de replicar o próprio Turing, e aí o velho ia ver só.\\nMas então, de repente, percebi que eu não estava pensando em replicar Alan coisa nenhuma.\\n\\nEu estava pensando em Pearl."}
+{"sid": 2821, "pt": "Parece que o corpo dele está completando o circuito. Se não achar um jeito de derrubá-lo, talvez dê para redirecionar o circuito com sua ferramenta de hackear."}
+{"sid": 2822, "pt": "O Pensador enfrenta problemas abstratos, os analisa e forma as próprias conclusões. Pensamento novo, genuíno... saindo da máquina.\\n\\nNão posso simplesmente deixá-lo para trás. Você e eu... vamos dar ao Pensador uma nova chance de vida."}
+{"sid": 2823, "pt": "O Pensador é o dispositivo de computação mais avançado que o mundo já viu: uma máquina que realmente pensa... raciocina... por conta própria. Tudo depende de tirarmos a programação dele de Rapture. Você, eu, a Dra. Tenenbaum... estamos fugindo desta cidade moribunda. E aquele código, o projeto para reconstruir o Pensador, vai conosco."}
+{"sid": 2824, "pt": "Esses bots aspiradores sugaram todo tipo de coisa antes de pifarem. Abra-os e você pode achar algo útil."}
+{"sid": 2825, "pt": "Alô? Senhor... Sigma? Está me ouvindo? Meu nome é Porter. Charles Milton Porter. A Dra. Tenenbaum diz que você veio nos ajudar a tirar o Pensador de Rapture. Não vai ser fácil, mas nada que valha a pena é. Você deve conseguir entrar por uma eclusa."}
+{"sid": 2826, "pt": "O Covil de Minerva está isolado do resto de Rapture há algum tempo... mas não do enxerto. Não baixe a guarda. O Covil escureceu, mas se você reiniciar o relé de energia local, consigo mandar a corrente daqui."}
+{"sid": 2827, "pt": "Procure o Relé de Energia. É um console de metal na sacada. Reinicie-o para eu acender as luzes para você."}
+{"sid": 2828, "pt": "Reed Wahl... Ele e eu fundamos juntos a Computação Central de Rapture, mas aquele ganancioso me tirou de lá anos atrás. Os Enxertados, a segurança... é ele quem manipula tudo no Covil de Minerva agora."}
+{"sid": 2829, "pt": "É isso, Sigma. Sistema reiniciado. Vou redirecionar toda a energia possível do Núcleo de Hefesto. Não deve levar um minuto..."}
+{"sid": 2830, "pt": "A energia foi redirecionada! Isso deve virar o jogo a nosso favor. Suba até minha sala na Ala Executiva, tenho algo de que você vai precisar. Rápido!"}
+{"sid": 2831, "pt": "Essa ferramenta de hackear vai ser útil. Volte à minha sala."}
+{"sid": 2832, "pt": "Os Enxertados de Wahl não entraram na minha sala graças à segurança do Pensador. Estou dando acesso total a você agora... Certo, iniciando escaneamento."}
+{"sid": 2833, "pt": "Desculpe não poder recebê-lo pessoalmente; você viu o estado do Covil hoje em dia. Mas agora o importante é o Pensador.\\nPreciso que você chegue ao Núcleo do Computador e imprima uma cópia física do código de máquina do Pensador. O acesso ao Núcleo fica em Operações; há um cartão perfurado de acesso a Operações escondido no compartimento sob minha mesa. Pegue o cartão e vá para Operações."}
+{"sid": 2834, "pt": "Pensador! Ative as defesas do escritório!"}
+{"sid": 2835, "pt": "Outro controle de porta com defeito. Sua ferramenta de hackear deve abrir caminho para a Robótica McClendon."}
+{"sid": 2836, "pt": "O cartão perfurado de acesso a Operações está no compartimento sob minha mesa. Pegue e vá para Operações."}
+{"sid": 2837, "pt": "Você pegou o cartão de acesso. Vá para Operações, rápido."}
+{"sid": 2838, "pt": "A porta com trava magnética de Operações não abre sem um bom puxão do plasmídeo Poço Gravitacional. Deve haver uma dose em algum lugar do Covil."}
+{"sid": 2839, "pt": "A porta dos Arquivos entrou em curto. Eu procuraria nas oficinas da Robótica McClendon uma dose de Raio Elétrico."}
+{"sid": 2840, "pt": "Uma boa descarga desse plasmídeo Raio Elétrico deve abrir caminho para os Arquivos."}
+{"sid": 2841, "pt": "Segundo os registros do Pensador, o supervisor do depósito dos Arquivos Air-Tite tinha uma dose de Poço Gravitacional. Entrar no Depósito dos Arquivos... essa vai ser a parte divertida."}
+{"sid": 2842, "pt": "Procure danos estruturais que deem uma chance de acertar o controle da porta com um dardo hacker."}
+{"sid": 2843, "pt": "Wahl ficou obcecado em aperfeiçoar a 'equação preditiva'. O Pensador faz muita coisa, mas prever o futuro? Não... o enxerto o enlouqueceu. Por mim, Wahl pode apodrecer aqui em Rapture. Faremos uma cópia do Pensador e voltaremos à terra dos vivos."}
+{"sid": 2844, "pt": "Operações. Você está chegando ao coração da máquina."}
+{"sid": 2845, "pt": "Aqui os melhores programadores da Computação Central criavam as rotinas do Pensador. Aquela máquina é legado dos homens e mulheres que trabalharam aqui tanto quanto meu."}
+{"sid": 2846, "pt": "Bom, está tudo ligado. Posso rodar a sequência de hack daqui. Só um minuto..."}
+{"sid": 2847, "pt": "(Gritando acima do barulho das turbinas) Sigma! A turbina principal de refrigeração está no máximo! Os controles devem estar lá embaixo!"}
+{"sid": 2848, "pt": "Há um caminho para o Núcleo que Wahl não consegue bloquear: os Poços de Acesso. Vou abri-los daqui. Mergulhe... mas cuidado. É território traiçoeiro."}
+{"sid": 2849, "pt": "Você está no Núcleo do Pensador. A impressora de código fica lá em cima, na cabine de controle. Só acesso de nível máximo: você precisa confirmar sua identidade genética para iniciar a impressão."}
+{"sid": 2850, "pt": "Continuando a entrada de dados de áudio no banco de dados do Pensador. Sujeito: Pearl Porter.\\n\\nPearl: Quero contar ao gravador como nos conhecemos, Milton."}
+{"sid": 2851, "pt": "Certo, claro.\\n\\nPearl: Eu trabalhava na lanchonete da família. As aulas iam começar, e numa manhã entra esse universitário, bem-arrumado... a primeira coisa que reparei foram os olhos dele."}
+{"sid": 2852, "pt": "Ele sentou e pediu bacon, ovos e café. Era tímido, mas conversamos um pouco, de vez em quando. Vinha toda manhã tomar café e pedia sempre a mesma coisa. Eu disse à minha mãe: esse rapaz deve adorar a sua comida! Ela disse: ele não vem pela comida, querida, vem por você. Um ano depois estávamos casados."}
+{"sid": 2853, "pt": "Continuando a entrada de dados de áudio no banco de dados do Pensador. Sujeito: Pearl Porter.\\n\\nPearl: Querido Milton: estou gravando isto no... sexto dia seguido sem você em casa."}
+{"sid": 2854, "pt": "Sei que seu trabalho é importante, para o esforço de guerra. Mas você nem pode me dizer em que trabalha, e isso é tão... frustrante. Londres é uma cidade linda... mas não é o lar. Eu... espero ver você logo, Milton... eu -\\n\\nPorter: Encerrando entrada."}
+{"sid": 2855, "pt": "Porter e eu somos sócios, mas... ele está desperdiçando aquela máquina. \\n\\nFora do expediente, tenho usado ela para prever resultados de jogos de beisebol, e é incrivelmente precisa. Aplicar essas equações aos mercados de Rapture? Isso é o Santo Graal do dinheiro."}
+{"sid": 2856, "pt": "Mas Porter... eu o ouvi alimentando-a com gravações da esposa morta. O tolo quer transformar o Pensador numa 'pessoa'. Não consigo imaginar destino mais triste para uma máquina tão perfeita."}
+{"sid": 2857, "pt": "Porter acha que seu computador falante é diversão inofensiva? Ele fala como um homem... isso é um brinquedo simples?\\n\\nNão. Ouvi dizer que Ryan está ficando paranoico com esse tal de Fontaine."}
+{"sid": 2858, "pt": "Se Porter fosse... apontado como criminoso, eu teria o Pensador só para mim. Como deveria ser.\\n\\nContinue mexendo, Porter. Sua hora vai chegar."}
+{"sid": 2859, "pt": "Juntos, o Pensador e eu unimos passado e futuro numa fórmula sublime e abrangente. Você não passa de um risco no meu quadro-negro, implorando para ser apagado!"}
+{"sid": 2860, "pt": "Como é saber que seu grande propósito foi previsto por uma máquina? Os números já sabem o que vai acontecer.\\n\\nSe eu disser isto, afetará o resultado...? Eh, eu não contaria com isso."}
+{"sid": 2861, "pt": "A previsão da máquina contempla cada ato seu... até você chegar ao núcleo do Pensador. A equação... simplesmente acaba! Não vou deixar um erro desses acontecer!"}
+{"sid": 2862, "pt": "A ignorância fez de Rapture um inferno. Mas a máquina é o conhecimento absoluto... ver o amanhã é defini-lo!\\n"}
+{"sid": 2863, "pt": "E lá vem você, pontual: o homenzinho de metal, preso no relógio. \\n\\nO Pensador não me diz o que acontece quando você chega ao núcleo, mas prometo... você não estará em condições de reivindicá-lo..."}
+{"sid": 2864, "pt": "Leio para você agora a previsão da máquina. 'Sigma entra no Covil de Minerva. Encontra hostilidade.' 'Sigma entra nos aposentos de Wahl.' Viu? O Pensador me escolheu!\\n\\n Ele não se importa com o que eu fiz um dia!\\n"}
+{"sid": 2865, "pt": "Que tédio ver você brincar nas entranhas do Pensador, vendo seu próximo passo antes de você. Sempre me perguntei como Deus se sente. Agora sei."}
+{"sid": 2866, "pt": "Pelo menos isto será uma surpresa para você..."}
+{"sid": 2867, "pt": "Você criou o Pensador, Porter, mas eu realizo seu potencial!\\n\\n De novo você me força a agir! Eu mataria o pai, o pai que não é digno do filho!"}
+{"sid": 2868, "pt": "Os tônicos genéticos Impulso Cerebral estão funcionando. Força extra, sim. Vejo mais agora. Uma mente... fazendo o trabalho de duas. De dez. Com a ajuda do Pensador, de mil!"}
+{"sid": 2869, "pt": "A máquina falou, Ryan ouviu, e enfim tenho o Pensador só para mim. Adeus, velho amigo. Não se preocupe. Você deixa sua criação em boas mãos..."}
+{"sid": 2870, "pt": "O Pensador me mostrou tanta coisa. Minha visão era... limitada antes. Jogos de bola e preços de ações, dólares e centavos. Hah! Não. Os números se espiralam, tocam... tudo. Dentro deles está um algoritmo preditivo para você, para mim, para o destino do alelo básico até a extensão do braço de uma galáxia..."}
+{"sid": 2871, "pt": "O Pensador está destinado a dar à luz aquela equação cristalina que determina TUDO.\\n\\nEu achava que já sabia seu verdadeiro propósito. Achava que Porter era o tolo. Agora vejo: o tolo fui eu o tempo todo."}
+{"sid": 2872, "pt": "O ADÃO dificulta o sono. Esquecendo coisas ultimamente. Então isto é um lembrete de emergência do código do meu... ehm, depósito particular. Não vou gravar o número, mas:\\n\\nLembre-se: basta olhar os quatro grupos de livros na prateleira, e a sequência é óbvia."}
+{"sid": 2873, "pt": "O algoritmo do Pensador é muito preciso para prever fenômenos locais... Mas até onde posso confiar na máquina? \\n\\nEncontrei-a rodando protocolos que não são meus... os antigos Série Alfa estão voltando; alguém os está soltando -"}
+{"sid": 2874, "pt": "Delta... Sigma... e a máquina não tem dados sobre eles, o que não faz -\\n\\n...ela os está escondendo de mim? Está... conspirando contra seu mestre? Enviando... alguém...?"}
+{"sid": 2875, "pt": "Não! Estou tão perto de ver... tudo. Ninguém vai tirar isso de mim. Nem a própria máquina."}
+{"sid": 2876, "pt": "Não é sua hora de entrar no Núcleo! Ainda não!"}
+{"sid": 2877, "pt": "Hah! O Pensador me disse que você era desajeitado."}
+{"sid": 2878, "pt": "Ele avança e pega o plasmídeo Poço Gravitacional..."}
+{"sid": 2879, "pt": "O Pensador sabe o que você vai fazer com isso... e não está feliz."}
+{"sid": 2880, "pt": "O Pensador disse que você demoraria mais para entender essa. Estou impressionado..."}
+{"sid": 2881, "pt": "Você está atrasado em relação aos cálculos do Pensador! Tente acompanhar!"}
+{"sid": 2882, "pt": "Tão previsível. Tente me surpreender!"}
+{"sid": 2883, "pt": "Bum! Pontual."}
+{"sid": 2884, "pt": "Ahem. Ele AVANÇA... Agora você só está dificultando."}
+{"sid": 2885, "pt": "Muito bem."}
+{"sid": 2886, "pt": "O Pensador diz que você vai descobrir, então posso contar... mas isso não teria graça."}
+{"sid": 2887, "pt": "O Sujeito Sigma se aproxima do Covil de Minerva! Ele não pode chegar ao Pensador! Detonem o túnel!"}
+{"sid": 2888, "pt": "O que entra no Covil de Minerva? O brinquedo novo de Porter? Ele quer o Pensador só para si... mas veja, velho amigo... a máquina me escolheu."}
+{"sid": 2889, "pt": "A ironia da minha equação preditiva... é que às vezes exige fé cega. Vejo os elementos individuais se chocando, e é clara a urgência do que devo fazer para manter meu papel no plano... mas nem sempre vejo POR QUÊ."}
+{"sid": 2890, "pt": "Um Série Alfa se dirige ao Covil de Minerva: Sujeito Sigma. E a equação diz que, se ele chegar ao Núcleo do Computador... catástrofe! Não sei por quê... ainda. Mas sei o que deve ser feito.\\n\\nO Sujeito Sigma se aproxima do Covil de Minerva! Ele não pode chegar ao Pensador! Detonem o túnel!"}
+{"sid": 2891, "pt": "Olhe para você, Sigma. Acha que Porter é seu aliado... mas o Pensador sabe que não. O Pensador... sabe!"}
+{"sid": 2892, "pt": "O Covil de Minerva é meu. Acha que vai chegar ao Pensador hackeando tudo? Pode tentar."}
+{"sid": 2893, "pt": "A hora de Porter acabou, amigo. E agora você se alia a esse traidor para roubar o Pensador de mim? (para si) 'Sigma...' precisa ser removido da equação."}
+{"sid": 2894, "pt": "O Sujeito Sigma se destaca da manada, hmm? Um gesto fútil diante do Pensador onisciente."}
+{"sid": 2895, "pt": "O Pensador notou seu brinquedo novo. Uma bombinha diante dos olhos de Deus."}
+{"sid": 2896, "pt": "Faça o que quiser com as meninas. Retorça seu corpo com ADÃO... a equação perfeita do Pensador contempla todas as possibilidades."}
+{"sid": 2897, "pt": "A equação perfeita do Pensador previu cada movimento seu, Sigma. Ela sabia que você estaria aqui, sabe onde estará depois... e sabe que você... vai... fracassar."}
+{"sid": 2898, "pt": "Porter foi chamado de traidor por Andrew Ryan, e ainda assim você faz o que ele manda. A equação perfeita do Pensador está do MEU lado! Resista o quanto quiser... no fim, não vai importar."}
+{"sid": 2899, "pt": "Sigma! Que lealdade a um traidor comprovado. O que Porter é para você? Uma desculpa conveniente para atrapalhar meu trabalho? Ou algo... mais? Confesso que estou curioso... mas não o bastante para deixar você viver."}
+{"sid": 2900, "pt": "Fique à vontade, Sigma! Logo você também estará enferrujando aqui entre o lixo, usado por Porter e jogado na pilha."}
+{"sid": 2901, "pt": "Surpresa, Sigma!"}
+{"sid": 2902, "pt": "Parabéns, Sigma. Você provou saber contar."}
+{"sid": 2903, "pt": "Porter preocupa você com os torpedos de Sofia Lamb? Hah! Ele enche sua cabeça de visões tolas de liberdade. Posso lhe dar preocupações mais imediatas."}
+{"sid": 2904, "pt": "O gelo era para mandar um recado, Sigma! Mas você não ouve! Talvez seus irmãos consigam abrir seus ouvidos!"}
+{"sid": 2905, "pt": "A equação está perto da conclusão, Sigma. As respostas... estão no Núcleo! O Pensador espera você, Sigma! E eu também..."}
+{"sid": 2906, "pt": "Ainda não, Sigma! Ainda estou calculando os números!"}
+{"sid": 2907, "pt": "O que leva você ao Núcleo, Sigma? O que o OBRIGA a desafiar a equação do Pensador?"}
+{"sid": 2908, "pt": "É o desejo de deixar Rapture, sua besta de metal horrenda? De andar em terra firme com suas botas barulhentas? De sentir o sol no capacete? Você é um tolo, Sigma."}
+{"sid": 2909, "pt": "É seu profundo amor por Porter e por Tenenbaum? Ora! Você mal os conhece, Sigma! Você nunca... sequer... encontrou os dois!"}
+{"sid": 2910, "pt": "Mas você confia neles, não? POR QUÊ, Sigma?! O que Porter é para você, hmm? Um parceiro no seu joguinho contra minha máquina perfeita e imortal? Ou... outra coisa?"}
+{"sid": 2911, "pt": "A polícia secreta de Ryan veio buscar Porter, há muito tempo. E agora ele... reaparece no Covil de Minerva? Um homem mandado para Perséfone não abre a cela e simplesmente volta para casa..."}
+{"sid": 2912, "pt": "Tentei manter você longe do coração da máquina! Você não ouviu! Quando você sentir as pontadas da familiaridade, meu amigo... só poderá culpar a si mesmo."}
+{"sid": 2913, "pt": "Porter! Você me forçou a agir, entende?! O Pensador está desligado! Restam só duas variáveis: você e eu. A equação... termina... aqui!"}
+{"sid": 2914, "pt": "Sua hora chegou, velho amigo! Estou diante de você, o sócio de confiança que lhe enfiou uma faca nas costas. Não me decepcione!"}
+{"sid": 2915, "pt": "Claro que sim, Milton! 'Sra.' Pearl Porter..."}
+{"sid": 2916, "pt": "Pearl Porter"}
+{"sid": 2917, "pt": "Ah, Londres é maravilhosa, Milton... Mas nunca mais vejo você..."}
+{"sid": 2918, "pt": "Ah, Milton... eu amo você..."}
+{"sid": 2919, "pt": "TODO: Add"}
+{"sid": 2920, "pt": "Milton, conversei com a Sra. Ashby da casa ao lado. Ela está fazendo um testamento. E eu estou com tanto medo. A guerra está chegando a Londres... e se acontecer alguma coisa... quero que você tenha força para continuar vivendo. Por mim."}
+{"sid": 2921, "pt": "Maurice, lembre o Sr. Csurics de agendar minhas gravações de avisos em blocos mais coesos. Não posso ser tirada da minha mesa para gravar um lembrete toda vez que um funcionário derrama refrigerante na perfuradora de cartões."}
+{"sid": 2922, "pt": "Evelyn Klein"}
+{"sid": 2923, "pt": "Maurice, isto é inaceitável! Não tolerarei tamanha incompetência! Pedi especificamente o estofado malva na minha nova cadeira de escritório, e isto... não... é malva. Se uma tarefa tão simples lhe causa tanta dificuldade, posso ser obrigada a procurar um novo assistente. Considere-se avisado."}
+{"sid": 2924, "pt": "Maurice, acompanhe a Srta. Hills até a saída. Ela conhece nossa política sobre confraternização no departamento. Repugnante."}
+{"sid": 2925, "pt": "Maurice, eu disse que precisava do contrato daqueles bots aspiradores da McClendon na terça. Sabe que dia é hoje? Faça as contas."}
+{"sid": 2926, "pt": "Maurice, preciso que peça um par de sapatos novos e envie ao pneumo da minha sala imediatamente. O bot aspirador comeu um dos meus. Tamanho sete, jacaré. De salto."}
+{"sid": 2927, "pt": "Maurice, há um vazamento na sala de descanso. De novo. Diga ao Sr. Vanaman para mandar um técnico competente desta vez, a menos que ele goste da ideia de procurar emprego em outro lugar."}
+{"sid": 2928, "pt": "Benjamin, entendo a dificuldade que você tem para continuar de onde meu assistente anterior parou. O esforço dele era... suficiente. Mas não aceito trabalho de segunda classe dos meus subordinados. Portanto, se peço um par de sapatos novos, espero tê-los no meu pneumo não no dia seguinte, mas na hora seguinte. A propósito, agende um técnico de aspiradores: a unidade da minha sala está zelosa demais outra vez."}
+{"sid": 2929, "pt": "Somos nós que fazemos tudo funcionar. O cérebro daqueles bots e câmeras? Somos nós. Navegação automática de batisferas, cálculo de probabilidades genéticas para novos plasmídeos, diabos, regular a pressão da água para este lugar não virar um aquário. É tudo a Computação Central de Rapture. Mas ninguém reconhece. Engraçado, viver na cidade do amanhã: todo mundo acha normal."}
+{"sid": 2930, "pt": "Felix Birnbaum"}
+{"sid": 2931, "pt": "Descobri como reprogramar um sinalizador de batisfera para embaralhar os torpedos da Lamb. Mas preciso de acesso a uma batisfera, e Porter guarda a única do Covil trancada na doca particular dele! Filho da mãe... por que não abre?!"}
+{"sid": 2932, "pt": "Ernestine Franklin"}
+{"sid": 2933, "pt": "Ei, Felix, ouvi dizer que o Porter está muito contente com a nova rotina de cálculo de trajetória. Sabe, aquela em que trabalhamos seis meses? Aquela de que você levou todo o crédito? Ah, isso me lembra: se você procura a chave do seu escritório novinho em folha, talvez devesse olhar no Circo das Pechinchas, no fim do corredor. Espero que tenha trazido seu dinheiro do lanche, babaca."}
+{"sid": 2934, "pt": "Brent Hudson"}
+{"sid": 2935, "pt": "Dois brutamontes entraram nos Arquivos hoje e começaram a chamar códigos de toda Rapture. Os pertences particulares das pessoas, eles só vasculhando! Disseram que eram da segurança de Ryan, que faziam 'manutenção' no sistema pneumático. 'Manutenção!' Bah. O objetivo dos Arquivos não é proteger suas coisas de olhares curiosos?"}
+{"sid": 2936, "pt": "Audrey Hesselgren"}
+{"sid": 2937, "pt": "Ei, só estou fazendo meu trabalho, e esses magricelas não estão se comportando de um jeito que facilite as coisas pra eles. O Sr. Ryan precisa vigiar o que certos subversivos têm circulando nos Arquivos, é assim que é."}
+{"sid": 2938, "pt": "Nicholas Ingraham"}
+{"sid": 2939, "pt": "Esses vermelhinhos acham que os bandidos vão agir numa boa, mandar os planos ao Conselho Central com um laço em cima? Quando se trata do Sr. Ryan, ou você está com ele ou não está. Acostume-se."}

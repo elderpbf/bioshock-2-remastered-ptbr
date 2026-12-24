@@ -1,0 +1,565 @@
+{"sid": 2940, "pt": "Acho que às vezes uma nuvem de chumbo não basta. Hoje assinei o recebimento daqueles novos modelos de bot da McClendon: um tipo lança raios, o outro dispara um enxame de foguetes. Sei que tem informação sigilosa circulando no computador central, mas, rapaz! Esses caras nunca ouviram falar em exagero?"}
+{"sid": 2941, "pt": "Christopher di Remo"}
+{"sid": 2942, "pt": "Uns rapazes do poço de código inventaram uma diversão e tanto: um monitor ligado a uma espécie de... mini cabine de avião, sabe? E o legal é que na tela aparece um X, que é você, e um monte de Os, como um Spitfire cercado por um esquadrão de Zeros japoneses."}
+{"sid": 2943, "pt": "Johan Nordhagen"}
+{"sid": 2944, "pt": "Você voa com seu X por aí e derruba um por um. O Wahl nos pegou nessa uma noite e disse que era perda de tempo. Sei lá. No fim das contas, não é melhor mudar o que está na tela do que só ficar olhando pra ela?"}
+{"sid": 2945, "pt": "Irmãzinhas robóticas... Irmãzinhas robóticas! (hic!) Claro, Sr. Ryan, a gente aceita esse contrato. Claaaaaro, a gente banca todo o custo de pesquisa e desenvolvimento, sem probleeema.\\nE, e quando os Paizões IGNORAREM as menininhas robôs nos seus testes de campo tão sofisticados... (hic)... testes de campo... ah, inferno, o que a gente vai fazer com uma produção inteira dessas coisas inúteis?"}
+{"sid": 2946, "pt": "Jack McClendon"}
+{"sid": 2947, "pt": "Eu sobrevivi à Blitz, Pearl, e à queda de Rapture.\\nTiraram minha memória, minha voz, tudo o que me fazia homem. Mas nada nunca me assustou tanto quanto dizer adeus."}
+{"sid": 2948, "pt": "Eu queria salvar você. Não resisti a trazer você de volta, do único jeito que sabia.\\nMas não era o que queria, agora sei. E acho que finalmente estou pronto... para deixar você seguir seu caminho."}
+{"sid": 2949, "pt": "Estou aqui, com o sol no rosto... e é quase como se eu sentisse você sorrindo.\\nAdeus, Pearl. Eu amo você mais do que as palavras podem dizer.\\n\\n-Milton"}
+{"sid": 2950, "pt": "Rapture\\n\\n1969"}
+{"sid": 2951, "pt": "Algum tempo depois..."}
+{"sid": 2953, "pt": "Esta munição não deve ser usada, exceto em munições de fluido de choque"}
+{"sid": 2954, "pt": "SHOULDNOTBESEEN"}
+{"sid": 2955, "pt": "Use <Mapping=LookStick> para OLHAR ao redor."}
+{"sid": 2956, "pt": "Use <img src=key_MouseBase> para OLHAR ao redor."}
+{"sid": 2957, "pt": "Use <Mapping=MoveStick> para ANDAR."}
+{"sid": 2958, "pt": "Use <Mapping=MoveForward> <Mapping=StrafeLeft> <Mapping=MoveBackward> e <Mapping=StrafeRight> para ANDAR."}
+{"sid": 2959, "pt": "Pressione <Mapping=Duck> para se AGACHAR."}
+{"sid": 2963, "pt": "Pressione <img src=Button_Y> para PULAR obstáculos."}
+{"sid": 2964, "pt": "Pressione <Mapping=Jump> para PULAR obstáculos."}
+{"sid": 2965, "pt": "Você não pode usar ARMAS nem PLASMÍDEOS debaixo d'água."}
+{"sid": 2966, "pt": "Pressione <img src=Button_Dpad_Right> para usar um KIT DE PRIMEIROS SOCORROS."}
+{"sid": 2967, "pt": "Pressione <Mapping=ConsumeMedHypo> para usar um KIT DE PRIMEIROS SOCORROS."}
+{"sid": 2968, "pt": "Você está FERIDO! Encontre um KIT DE PRIMEIROS SOCORROS."}
+{"sid": 2970, "pt": "Você ficou sem EVA. Encontre um HIPO DE EVA!"}
+{"sid": 2971, "pt": "Sua EVA está BAIXA. Recupere-a usando um HIPO DE EVA."}
+{"sid": 2972, "pt": "Os Hipos de EVA são usados AUTOMATICAMENTE quando sua EVA acaba."}
+{"sid": 2973, "pt": "Sua EVA está BAIXA. Os Hipos de EVA são usados AUTOMATICAMENTE quando ela acaba."}
+{"sid": 2975, "pt": "Encontre um HIPO DE EVA para alimentar seus PLASMÍDEOS."}
+{"sid": 2976, "pt": "Você pegou um kit de PRIMEIROS SOCORROS. Quando estiver ferido, pressione <img src=Button_Dpad_Right> para se CURAR."}
+{"sid": 2977, "pt": "Você pegou um kit de PRIMEIROS SOCORROS. Quando estiver ferido, pressione <Mapping=ConsumeMedHypo> para se CURAR."}
+{"sid": 2978, "pt": "Você pegou um HIPO DE EVA. Quando sua EVA acabar, você USARÁ um hipo automaticamente para restaurá-la."}
+{"sid": 2981, "pt": "Você não pode carregar mais deste item."}
+{"sid": 2982, "pt": "Algumas armas humanas são PEQUENAS DEMAIS para usar."}
+{"sid": 2983, "pt": "Munição recolhida da arma."}
+{"sid": 2991, "pt": "EVA GANHA com o refrigerante."}
+{"sid": 2992, "pt": "EVA GANHA com a água potável."}
+{"sid": 2993, "pt": "SAÚDE GANHA com o feijão enlatado."}
+{"sid": 2994, "pt": "SAÚDE GANHA com a fruta enlatada."}
+{"sid": 2995, "pt": "SAÚDE e EVA GANHAS com o Elixir Cura-Tudo."}
+{"sid": 2996, "pt": "SAÚDE GANHA com a carne enlatada."}
+{"sid": 2997, "pt": "SAÚDE GANHA com as sardinhas."}
+{"sid": 2998, "pt": "EVA GANHA com a aspirina."}
+{"sid": 2999, "pt": "SAÚDE GANHA com as vitaminas."}
+{"sid": 3000, "pt": "Gaste seu DINHEIRO em MUNIÇÃO e suprimentos numa MÁQUINA DE VENDA."}
+{"sid": 3001, "pt": "Sua saúde está baixa, mas você tem dinheiro.\\nCompre PRIMEIROS SOCORROS numa MÁQUINA DE VENDA."}
+{"sid": 3002, "pt": "Sua EVA está baixa, mas você tem dinheiro.\\nCompre HIPOS DE EVA numa MÁQUINA DE VENDA."}
+{"sid": 3003, "pt": "Sua MUNIÇÃO está baixa, mas você tem dinheiro.\\nCompre MUNIÇÃO numa MÁQUINA DE VENDA."}
+{"sid": 3004, "pt": "Você pode HACKEAR máquinas de venda para conseguir preços menores."}
+{"sid": 3005, "pt": "Pressione <Mapping=BeginFiring> para ATIRAR com uma arma."}
+{"sid": 3006, "pt": "Pressione <Mapping=Fire> para ATIRAR com uma arma."}
+{"sid": 3007, "pt": "Toque em <Mapping=OpenWeaponMenu> para alternar para a PRÓXIMA ARMA."}
+{"sid": 3008, "pt": "Use <Mapping=MouseWheelDownPressed> para alternar para a PRÓXIMA ARMA."}
+{"sid": 3009, "pt": "Pressione <img src=Button_X> para RECARREGAR sua arma."}
+{"sid": 3010, "pt": "Pressione <Mapping=HandleReload> para RECARREGAR sua arma."}
+{"sid": 3011, "pt": "Você está sem MUNIÇÃO! (pressione <Mapping=OpenWeaponMenu> para a PRÓXIMA ARMA)"}
+{"sid": 3012, "pt": "Você está sem MUNIÇÃO! (use <Mapping=MouseWheelDownPressed> para a PRÓXIMA ARMA)"}
+{"sid": 3013, "pt": "Use <img src=Button_DPad> para TROCAR O TIPO DE MUNIÇÃO."}
+{"sid": 3014, "pt": "Pressione <Mapping=AmmoSelectionUp> para TROCAR O TIPO DE MUNIÇÃO."}
+{"sid": 3015, "pt": "Pressione <Mapping=ZoomCycle> para dar ZOOM com a arma atual."}
+{"sid": 3017, "pt": "Você tem uma grande quantidade de MUNIÇÃO ALTERNATIVA para esta arma. Use <img src=Button_DPad> para trocar o tipo de munição."}
+{"sid": 3018, "pt": "Você tem uma grande quantidade de MUNIÇÃO ALTERNATIVA para esta arma. Use <Mapping=AmmoSelectionUp> para trocar o tipo de munição."}
+{"sid": 3019, "pt": "Pressione <img src=Button_B> para uma rápida CORONHADA."}
+{"sid": 3020, "pt": "Pressione <Mapping=GunButtAndDash> para uma rápida CORONHADA."}
+{"sid": 3021, "pt": "Aprimore suas armas numa estação do PODER PARA O POVO."}
+{"sid": 3022, "pt": "\\nVocê pegou MUNIÇÃO ESPECIAL!\\n\\nPressione <img src=Button_DPad> para TROCAR o tipo de munição.\\n\\nA munição especial tem vários efeitos e funções adicionais.  Escolha a munição certa para o inimigo certo!"}
+{"sid": 3023, "pt": "\\nVocê pegou MUNIÇÃO ESPECIAL!\\n\\nPressione <Mapping=AmmoSelectionUp> para TROCAR o tipo de munição.\\n\\nA munição especial tem vários efeitos e funções adicionais.  Escolha a munição certa para o inimigo certo!"}
+{"sid": 3024, "pt": "Você pegou a BROCA.\\n\\nPRESSIONE <Mapping=BeginFiring> para um GOLPE poderoso.\\n\\n Pressione e SEGURE <Mapping=BeginFiring> para GIRAR a broca e causar dano contínuo.  Isso consome COMBUSTÍVEL."}
+{"sid": 3025, "pt": "Você pegou a BROCA.\\n\\nPRESSIONE <Mapping=Fire> para um GOLPE poderoso.\\n\\n Pressione e SEGURE <Mapping=Fire> para GIRAR a broca e causar dano contínuo.  Isso consome COMBUSTÍVEL."}
+{"sid": 3026, "pt": "Pressione e segure <Mapping=BeginFiring> para GIRAR a broca. Girar a broca consome COMBUSTÍVEL."}
+{"sid": 3027, "pt": "Pressione e segure <Mapping=Fire> para GIRAR a broca. Girar a broca consome COMBUSTÍVEL."}
+{"sid": 3028, "pt": "Toque em <Mapping=BeginFiring> para GOLPEAR com a broca."}
+{"sid": 3029, "pt": "Toque em <Mapping=Fire> para GOLPEAR com a broca."}
+{"sid": 3030, "pt": "Pressione <img src=Button_B> para EMPURRAR os inimigos."}
+{"sid": 3031, "pt": "Pressione <Mapping=GunButtAndDash> para EMPURRAR os inimigos."}
+{"sid": 3032, "pt": "O COMBUSTÍVEL da BROCA ACABOU. TOQUE em <Mapping=BeginFiring> para GOLPEAR."}
+{"sid": 3033, "pt": "O COMBUSTÍVEL da BROCA ACABOU. TOQUE em <Mapping=Fire> para GOLPEAR."}
+{"sid": 3034, "pt": "O COMBUSTÍVEL da BROCA está BAIXO. Encontre mais COMBUSTÍVEL para GIRAR a BROCA."}
+{"sid": 3035, "pt": "O COMBUSTÍVEL da BROCA ACABOU. ENCONTRE ou COMPRE mais numa MÁQUINA DE VENDA."}
+{"sid": 3036, "pt": "Usar a INVESTIDA COM BROCA consome COMBUSTÍVEL."}
+{"sid": 3037, "pt": "\\nPressione <img src=Button_B> segurando <Mapping=BeginFiring> para fazer uma INVESTIDA COM BROCA."}
+{"sid": 3038, "pt": "\\nPressione <Mapping=GunButtAndDash> segurando <Mapping=Fire> para fazer uma INVESTIDA COM BROCA."}
+{"sid": 3039, "pt": "Pressione <img src=Button_B> enquanto usa a BROCA para fazer uma INVESTIDA COM BROCA."}
+{"sid": 3040, "pt": "Pressione <Mapping=GunButtAndDash> enquanto usa a BROCA para fazer uma INVESTIDA COM BROCA."}
+{"sid": 3041, "pt": "\\n\\n\\nPressione <img src=Button_B> segurando <Mapping=BeginFiring> para fazer uma INVESTIDA COM BROCA."}
+{"sid": 3042, "pt": "\\n\\n\\nPressione <Mapping=GunButtAndDash> segurando <Mapping=Fire> para fazer uma INVESTIDA COM BROCA."}
+{"sid": 3043, "pt": "Agora a BROCA GIRANDO pode BLOQUEAR BALAS e REFLETIR PROJÉTEIS."}
+{"sid": 3044, "pt": "A BROCA é MENOS EFICAZ contra ALVOS BLINDADOS."}
+{"sid": 3045, "pt": "Você pegou a PISTOLA DE REBITES. Pressione <Mapping=BeginFiring> para atirar."}
+{"sid": 3046, "pt": "Você pegou a PISTOLA DE REBITES. Pressione <Mapping=Fire> para atirar."}
+{"sid": 3047, "pt": "A munição de rebites pesados causa DANO EXTRA a todos os alvos."}
+{"sid": 3048, "pt": "Use munição de rebites pesados contra ALVOS BLINDADOS e inimigos mais resistentes."}
+{"sid": 3049, "pt": "Use munição de rebites-armadilha para colocar ARMADILHAS no chão, nas paredes e em objetos."}
+{"sid": 3050, "pt": "A munição de rebites-armadilha pode ser usada para fixar ARMADILHAS no chão, nas paredes e em objetos."}
+{"sid": 3051, "pt": "Não atire REBITES-ARMADILHA direto nos inimigos.\\nDispare no chão e nas paredes para montar ARMADILHAS."}
+{"sid": 3052, "pt": "Use REBITES-ARMADILHA no chão e nas paredes para armar ciladas para seus perseguidores!"}
+{"sid": 3053, "pt": "Disparos repetidos da PISTOLA DE REBITES agora podem fazer os alvos PEGAR FOGO."}
+{"sid": 3054, "pt": "Você pegou a METRALHADORA. Pressione <Mapping=BeginFiring> para atirar."}
+{"sid": 3055, "pt": "Você pegou a METRALHADORA. Pressione <Mapping=Fire> para atirar."}
+{"sid": 3056, "pt": "A munição antipessoal causa dano extra contra alvos sem blindagem."}
+{"sid": 3057, "pt": "A munição perfurante causa dano extra contra alvos blindados."}
+{"sid": 3058, "pt": "Agora os projéteis da metralhadora RICOCHETEIAM em SUPERFÍCIES DURAS\\ne CONTORNAM ESQUINAS!"}
+{"sid": 3059, "pt": "Você pegou a ESPINGARDA. Pressione <Mapping=BeginFiring> para atirar."}
+{"sid": 3060, "pt": "Você pegou a ESPINGARDA. Pressione <Mapping=Fire> para atirar."}
+{"sid": 3061, "pt": "Os cartuchos de fósforo da espingarda grudam nos alvos e causam EXPLOSÕES em chamas."}
+{"sid": 3062, "pt": "O projétil maciço da espingarda causa dano ANTIPESSOAL e ATRAVESSA vários alvos sem blindagem."}
+{"sid": 3063, "pt": "Agora cada ataque da Espingarda tem uma chance\\nde ELETRIZAR os inimigos."}
+{"sid": 3064, "pt": "Você pegou o LANÇA-ARPÕES. Pressione <Mapping=BeginFiring> para atirar."}
+{"sid": 3065, "pt": "Você pegou o LANÇA-ARPÕES. Pressione <Mapping=Fire> para atirar."}
+{"sid": 3066, "pt": "A munição de arpão-armadilha instala FIOS-ARMADILHA eletrificados em qualquer superfície."}
+{"sid": 3067, "pt": "A munição de arpão-foguete gruda nos alvos e os impulsiona com grande força antes de EXPLODIR."}
+{"sid": 3068, "pt": "Você pode recuperar ARPÕES de CADÁVERES e PAREDES."}
+{"sid": 3069, "pt": "Todos os ARPÕES agora são disparados bem mais rápido."}
+{"sid": 3070, "pt": "ARPÕES-ARMADILHA podem ser movidos com TELECINESIA ou destruídos atacando-os diretamente."}
+{"sid": 3071, "pt": "Você pegou o LANÇA-GRANADAS. Pressione <Mapping=BeginFiring> para atirar."}
+{"sid": 3072, "pt": "Você pegou o LANÇA-GRANADAS. Pressione <Mapping=Fire> para atirar."}
+{"sid": 3073, "pt": "A munição de foguete de busca térmica persegue alvos em movimento."}
+{"sid": 3074, "pt": "A munição de mina de proximidade monta armadilhas explosivas que detonam quando inimigos passam perto."}
+{"sid": 3075, "pt": "Os projéteis disparados do seu lança-granadas agora se FRAGMENTAM em explosões secundárias adicionais."}
+{"sid": 3076, "pt": "\\n\\nVocê pegou a FERRAMENTA DE HACKEAR.\\n\\nPressione <Mapping=BeginFiring> para disparar em MÁQUINAS e colocá-las do seu lado."}
+{"sid": 3077, "pt": "\\n\\nVocê pegou a FERRAMENTA DE HACKEAR.\\n\\nPressione <Mapping=Fire> para disparar em MÁQUINAS e colocá-las do seu lado."}
+{"sid": 3078, "pt": "\\n\\nPara HACKEAR uma máquina, pressione <img src=Button_A> para parar o ponteiro numa seção VERDE do medidor e avançar. BRANCO dá um CHOQUE doloroso."}
+{"sid": 3079, "pt": "\\n\\nPara HACKEAR uma máquina, pressione <Mapping=Use> para parar o ponteiro numa seção VERDE do medidor e avançar. BRANCO dá um CHOQUE doloroso."}
+{"sid": 3080, "pt": "\\n\\nPara HACKEAR uma máquina, pressione <img src=Button_A> para parar o ponteiro numa seção VERDE do medidor e avançar.\\nVERMELHO dispara um ALARME.\\nBRANCO dá um CHOQUE doloroso."}
+{"sid": 3081, "pt": "\\n\\nPara HACKEAR uma máquina, pressione <Mapping=Use> para parar o ponteiro numa seção VERDE do medidor e avançar.\\nVERMELHO dispara um ALARME.\\nBRANCO dá um CHOQUE doloroso."}
+{"sid": 3082, "pt": "\\n\\nPara HACKEAR uma máquina, pressione <img src=Button_A> para parar o ponteiro numa seção VERDE do medidor e avançar. \\nAcertar as seções AZUIS dá um BÔNUS.\\nVERMELHO dispara um ALARME.\\nBRANCO dá um CHOQUE doloroso."}
+{"sid": 3083, "pt": "\\n\\nPara HACKEAR uma máquina, pressione <Mapping=Use> para parar o ponteiro numa seção VERDE do medidor e avançar. \\nAcertar as seções AZUIS dá um BÔNUS.\\nVERMELHO dispara um ALARME.\\nBRANCO dá um CHOQUE doloroso."}
+{"sid": 3084, "pt": "\\n\\nParar o ponteiro numa seção AZUL durante um HACKEAMENTO dá um BÔNUS.\\nCada MÁQUINA dá um BÔNUS diferente."}
+{"sid": 3085, "pt": "Não DESPERDICE munição de hack: use em MÁQUINAS NÃO ALIADAS."}
+{"sid": 3086, "pt": "Às vezes você pode RECUPERAR a MUNIÇÃO DE HACK perdida\\n das PAREDES e de OBJETOS."}
+{"sid": 3087, "pt": "Dardos de hack automático HACKEIAM INSTANTANEAMENTE qualquer máquina à distância."}
+{"sid": 3088, "pt": "A munição de Minitorreta é usada com a FERRAMENTA DE HACKEAR para instalar TORRETAS aliadas."}
+{"sid": 3089, "pt": "\\n\\nVocê pegou a CÂMERA DE PESQUISA.\\n\\nPressione <Mapping=BeginFiring> com um inimigo em foco para INICIAR A PESQUISA do alvo."}
+{"sid": 3090, "pt": "\\n\\nVocê pegou a CÂMERA DE PESQUISA.\\n\\nPressione <Mapping=Fire> com um inimigo em foco para INICIAR A PESQUISA do alvo."}
+{"sid": 3091, "pt": "Você pegou o LASER IÔNICO. Segure <Mapping=BeginFiring> para atirar."}
+{"sid": 3092, "pt": "Você pegou o LASER IÔNICO. Segure <Mapping=Fire> para atirar."}
+{"sid": 3093, "pt": "As Células térmicas do Laser iônico ateiam FOGO em inimigos e objetos."}
+{"sid": 3094, "pt": "Você pegou CÉLULAS EXPLOSIVAS DO LASER IÔNICO!\\n\\nSegure <Mapping=BeginFiring> para CARREGAR\\n\\nSolte <Mapping=BeginFiring> com a CARGA TOTAL para liberar\\num devastador ATAQUE EXPLOSIVO."}
+{"sid": 3095, "pt": "Você pegou CÉLULAS EXPLOSIVAS DO LASER IÔNICO!\\n\\nSegure <Mapping=Fire> para CARREGAR\\n\\nSolte <Mapping=Fire> com a CARGA TOTAL para liberar\\num devastador ATAQUE EXPLOSIVO."}
+{"sid": 3096, "pt": "As Células explosivas só são eficazes com a CARGA TOTAL! Segure <Mapping=BeginFiring> para carregar e solte para atirar."}
+{"sid": 3097, "pt": "As Células explosivas só são eficazes com a CARGA TOTAL! Segure <Mapping=Fire> para carregar e solte para atirar."}
+{"sid": 3098, "pt": "Use munição térmica do Laser iônico para atear FOGO em inimigos e objetos."}
+{"sid": 3099, "pt": "Carregue as Células explosivas do Laser iônico! Solte com a carga total para liberar uma explosão enorme de dano."}
+{"sid": 3100, "pt": "Pressione <Mapping=OpenAbilityMenu> para o PRÓXIMO PLASMÍDEO."}
+{"sid": 3101, "pt": "Pressione <Mapping=NextPlasmid> para o PRÓXIMO PLASMÍDEO."}
+{"sid": 3102, "pt": "Se seus plasmídeos estiverem perdendo eficácia contra oponentes mais fortes, compre as versões melhoradas no JARDIM DAS COLETORAS."}
+{"sid": 3103, "pt": "TROQUE seus PLASMÍDEOS e TÔNICOS equipados num BANCO GENÉTICO."}
+{"sid": 3104, "pt": "AVISO: você tem ESPAÇOS de tônico genético VAZIOS! Equipe seus tônicos num BANCO GENÉTICO."}
+{"sid": 3105, "pt": "AVISO: você tem um ESPAÇO VAZIO onde poderia colocar\\num PLASMÍDEO! Equipe seus plasmídeos num BANCO GENÉTICO."}
+{"sid": 3106, "pt": "AVISO: você tem um ESPAÇO VAZIO onde poderia colocar\\num TÔNICO GENÉTICO."}
+{"sid": 3107, "pt": "\\n\\nPressione e segure <Mapping=UseActiveAbility> para AGARRAR objetos com TELECINESIA.\\n\\nSolte <Mapping=UseActiveAbility> para ARREMESSÁ-LOS."}
+{"sid": 3108, "pt": "Pressione e segure <Mapping=AltFire> para AGARRAR objetos com TELECINESIA.\\n\\nSolte <Mapping=AltFire> para ARREMESSÁ-LOS."}
+{"sid": 3109, "pt": "Pressione e segure <Mapping=UseActiveAbility> para PEGAR objetos arremessados contra você."}
+{"sid": 3110, "pt": "Pressione e segure <Mapping=AltFire> para PEGAR objetos arremessados contra você."}
+{"sid": 3111, "pt": "Pressione <img src=Button_X> para SOLTAR objetos presos pela TELECINESIA."}
+{"sid": 3112, "pt": "Pressione <Mapping=HandleReload> para SOLTAR objetos presos pela TELECINESIA."}
+{"sid": 3113, "pt": "Arremessar objetos com Telecinesia 2 causa DANO EXTRA!"}
+{"sid": 3114, "pt": "Você pode pegar ENXERTADOS VIVOS e outros objetos com Telecinesia 3."}
+{"sid": 3115, "pt": "Pressione e segure <Mapping=UseActiveAbility> para AGARRAR objetos pequenos com TELECINESIA e solte para ARREMESSAR."}
+{"sid": 3116, "pt": "Pressione e segure <Mapping=AltFire> para AGARRAR objetos pequenos com TELECINESIA e solte para ARREMESSAR."}
+{"sid": 3117, "pt": "ARPÕES-ARMADILHA podem ser desarmados com TELECINESIA ou detonados com explosivos."}
+{"sid": 3118, "pt": "Pressione <Mapping=UseActiveAbility> para usar o BATEDOR. \\nSua consciência é projetada para longe do seu CORPO FÍSICO."}
+{"sid": 3119, "pt": "Pressione <Mapping=AltFire> para usar o BATEDOR. \\nSua consciência é projetada para longe do seu CORPO FÍSICO."}
+{"sid": 3120, "pt": "O BATEDOR 2 permite HACKEAR máquinas."}
+{"sid": 3121, "pt": "Você está no modo BATEDOR. ENXERTADOS não podem ver você, mas você ainda pode usar um PLASMÍDEO para pegá-los de surpresa."}
+{"sid": 3122, "pt": "Agora você pode HACKEAR MÁQUINAS como Batedor, aproximando-se delas e PRESSIONANDO <img src=Button_X>."}
+{"sid": 3123, "pt": "Agora você pode HACKEAR MÁQUINAS como Batedor, aproximando-se delas e PRESSIONANDO <Mapping=HandleReload>."}
+{"sid": 3124, "pt": "Pressione <img src=Button_B> para VOLTAR ao seu CORPO."}
+{"sid": 3125, "pt": "Pressione <Mapping=ExitScout> para VOLTAR ao seu CORPO."}
+{"sid": 3126, "pt": "Você VOLTOU ao seu CORPO porque ele foi ATACADO! Certifique-se de estar ESCONDIDO antes de usar o BATEDOR."}
+{"sid": 3127, "pt": "Você está se afastando DEMAIS do seu CORPO. Se for mais longe, será FORÇADO a voltar ao CORPO."}
+{"sid": 3128, "pt": "Você foi longe DEMAIS como Batedor e está sendo FORÇADO A VOLTAR ao seu CORPO."}
+{"sid": 3129, "pt": "Você VOLTA automaticamente ao seu CORPO depois de usar Plasmídeos. Aprimoramentos do BATEDOR permitem usar MAIS Plasmídeos como Batedor."}
+{"sid": 3130, "pt": "Pressione <img src=Button_B> para sair do modo Batedor e voltar ao seu corpo."}
+{"sid": 3131, "pt": "Pressione <Mapping=ExitScout> para sair do modo Batedor e voltar ao seu corpo."}
+{"sid": 3132, "pt": "Pressione <Mapping=UseActiveAbility> para criar um CHAMARIZ. Os inimigos vão atacá-lo em vez de você!"}
+{"sid": 3133, "pt": "Pressione <Mapping=AltFire> para criar um CHAMARIZ. Os inimigos vão atacá-lo em vez de você!"}
+{"sid": 3134, "pt": "Agora os inimigos sofrem dano ao atacar seu CHAMARIZ!"}
+{"sid": 3135, "pt": "Agora você RECEBE SAÚDE quando um inimigo ataca seu CHAMARIZ!"}
+{"sid": 3136, "pt": "Você GANHOU SAÚDE com o CHAMARIZ 3."}
+{"sid": 3137, "pt": "Pressione <Mapping=UseActiveAbility> para disparar um raio de ELETRICIDADE da sua mão!"}
+{"sid": 3138, "pt": "Pressione <Mapping=AltFire> para disparar um raio de ELETRICIDADE da sua mão!"}
+{"sid": 3139, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para eletrizar vários inimigos com o RELÂMPAGO EM CADEIA!"}
+{"sid": 3140, "pt": "Pressione e segure <Mapping=AltFire> e solte para eletrizar vários inimigos com o RELÂMPAGO EM CADEIA!"}
+{"sid": 3141, "pt": "Pressione e segure <Mapping=UseActiveAbility> para uma TEMPESTADE ELÉTRICA contínua!"}
+{"sid": 3142, "pt": "Pressione e segure <Mapping=AltFire> para uma TEMPESTADE ELÉTRICA contínua!"}
+{"sid": 3143, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para uma rajada de RELÂMPAGO EM CADEIA."}
+{"sid": 3144, "pt": "Pressione e segure <Mapping=AltFire> e solte para uma rajada de RELÂMPAGO EM CADEIA."}
+{"sid": 3145, "pt": "Pressione e segure <Mapping=UseActiveAbility> para carregar uma TEMPESTADE ELÉTRICA."}
+{"sid": 3146, "pt": "Pressione e segure <Mapping=AltFire> para carregar uma TEMPESTADE ELÉTRICA."}
+{"sid": 3147, "pt": "O inimigo já está ELETRIZADO."}
+{"sid": 3148, "pt": "Use o RAIO ELÉTRICO no INTERRUPTOR da porta para ABRI-LA."}
+{"sid": 3149, "pt": "O RAIO ELÉTRICO DESTRANCOU a porta."}
+{"sid": 3150, "pt": "Pressione <Mapping=UseActiveAbility> para disparar um RAIO ELÉTRICO."}
+{"sid": 3151, "pt": "Pressione <Mapping=AltFire> para disparar um RAIO ELÉTRICO."}
+{"sid": 3152, "pt": "Use o RAIO ELÉTRICO para ATORDOAR inimigos."}
+{"sid": 3153, "pt": "O RAIO ELÉTRICO ATORDOA, mas não causa DANO."}
+{"sid": 3154, "pt": "Acerte a ÁGUA com o RAIO ELÉTRICO para FRITAR quem estiver nela!"}
+{"sid": 3155, "pt": "Acerte um INIMIGO ELETRIZADO com um ATAQUE CORPO A CORPO para causar DANO CRÍTICO."}
+{"sid": 3156, "pt": "ELETRIZE MÁQUINAS com o RAIO ELÉTRICO para DESATIVÁ-LAS temporariamente."}
+{"sid": 3159, "pt": "Pressione <Mapping=UseActiveAbility> para congelar inimigos."}
+{"sid": 3160, "pt": "Pressione <Mapping=AltFire> para congelar inimigos."}
+{"sid": 3161, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para prender inimigos num BLOCO DE GELO."}
+{"sid": 3162, "pt": "Pressione e segure <Mapping=AltFire> e solte para prender inimigos num BLOCO DE GELO."}
+{"sid": 3163, "pt": "Pressione e segure <Mapping=UseActiveAbility> para um ASSALTO DE GELO contínuo."}
+{"sid": 3164, "pt": "Pressione e segure <Mapping=AltFire> para um ASSALTO DE GELO contínuo."}
+{"sid": 3166, "pt": "ESTILHACE inimigos congelados rápido, antes que DESCONGELEM."}
+{"sid": 3167, "pt": "O inimigo já está CONGELADO."}
+{"sid": 3168, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para prender inimigos num BLOCO DE GELO."}
+{"sid": 3169, "pt": "Pressione e segure <Mapping=AltFire> e solte para prender inimigos num BLOCO DE GELO."}
+{"sid": 3170, "pt": "Inimigos presos num BLOCO DE GELO ficam CONGELADOS POR MAIS TEMPO e são MAIS FÁCEIS DE ESTILHAÇAR."}
+{"sid": 3171, "pt": "BLOCOS DE GELO estilhaçados deixam SAQUE e CONGELAM os INIMIGOS próximos."}
+{"sid": 3172, "pt": "BLOCOS DE GELO podem ser AGARRADOS com a TELECINESIA AVANÇADA."}
+{"sid": 3173, "pt": "Pressione <Mapping=UseActiveAbility> para ATEAR FOGO em inimigos e objetos."}
+{"sid": 3174, "pt": "Pressione <Mapping=AltFire> para ATEAR FOGO em inimigos e objetos."}
+{"sid": 3175, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para lançar uma BOMBA DE FOGO explosiva."}
+{"sid": 3176, "pt": "Pressione e segure <Mapping=AltFire> e solte para lançar uma BOMBA DE FOGO explosiva."}
+{"sid": 3177, "pt": "Pressione e segure <Mapping=UseActiveAbility> para uma ERUPÇÃO contínua de fogo."}
+{"sid": 3178, "pt": "Pressione e segure <Mapping=AltFire> para uma ERUPÇÃO contínua de fogo."}
+{"sid": 3179, "pt": "Inimigos em CHAMAS sofrem DANO CONTÍNUO."}
+{"sid": 3180, "pt": "Pressione e segure <Mapping=UseActiveAbility> para uma ERUPÇÃO contínua de chamas."}
+{"sid": 3181, "pt": "Pressione e segure <Mapping=AltFire> para uma ERUPÇÃO contínua de chamas."}
+{"sid": 3182, "pt": "Use INCINERAR para derreter GELO."}
+{"sid": 3184, "pt": "Pressione <Mapping=UseActiveAbility> para colocar uma armadilha no chão."}
+{"sid": 3185, "pt": "Pressione <Mapping=AltFire> para colocar uma armadilha no chão."}
+{"sid": 3186, "pt": "Equipe outro plasmídeo e dispare numa ARMADILHA para CARREGÁ-LA com esse plasmídeo."}
+{"sid": 3187, "pt": "Pressione <Mapping=UseActiveAbility> para colocar uma armadilha no chão, nas paredes ou no teto."}
+{"sid": 3188, "pt": "Pressione <Mapping=AltFire> para colocar uma armadilha no chão, nas paredes ou no teto."}
+{"sid": 3189, "pt": "Você pode CARREGAR suas ARMADILHAS com outros PLASMÍDEOS: equipe o Plasmídeo e dispare nelas."}
+{"sid": 3190, "pt": "ARMADILHAS CICLONE jogam os inimigos para o alto e os ferem."}
+{"sid": 3191, "pt": "ARMADILHAS DE TELECINESIA levantam os inimigos no ar, deixando-os INDEFESOS."}
+{"sid": 3192, "pt": "ARMADILHAS ELÉTRICAS ELETRIZAM os inimigos que passarem por cima."}
+{"sid": 3193, "pt": "ARMADILHAS DE FOGO ateiam FOGO nos inimigos e os lançam para o alto."}
+{"sid": 3194, "pt": "ARMADILHAS DE GELO CONGELAM os INIMIGOS e os lançam para o alto."}
+{"sid": 3195, "pt": "ARMADILHAS DE ENXAME invocam um ENXAME quando acionadas."}
+{"sid": 3196, "pt": "ARMADILHAS DE HIPNOSE deixam CONFUSOS os inimigos que as acionarem."}
+{"sid": 3197, "pt": "ARMADILHAS DE SEGURANÇA marcam os inimigos com o COMANDO DE SEGURANÇA."}
+{"sid": 3198, "pt": "ARMADILHAS DUPLAS causam DANO AUMENTADO."}
+{"sid": 3199, "pt": "Pressione <Mapping=UseActiveAbility> para HIPNOTIZAR inimigos e fazê-los lutar entre si."}
+{"sid": 3200, "pt": "Pressione <Mapping=AltFire> para HIPNOTIZAR inimigos e fazê-los lutar entre si."}
+{"sid": 3201, "pt": "Pressione <Mapping=UseActiveAbility> para HIPNOTIZAR inimigos e fazê-los lutar entre si.\\n\\nPressione e segure <Mapping=UseActiveAbility> e solte para FAZER AMIZADE com Enxertados menores e tê-los do seu lado na luta."}
+{"sid": 3202, "pt": "Pressione <Mapping=AltFire> para HIPNOTIZAR inimigos e fazê-los lutar entre si.\\n\\nPressione e segure <Mapping=AltFire> e solte para FAZER AMIZADE com Enxertados menores e tê-los do seu lado na luta."}
+{"sid": 3203, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para FAZER AMIZADE com Enxertados menores e tê-los do seu lado na luta."}
+{"sid": 3204, "pt": "Pressione e segure <Mapping=AltFire> e solte para FAZER AMIZADE com Enxertados menores e tê-los do seu lado na luta."}
+{"sid": 3205, "pt": "Pressione <Mapping=UseActiveAbility> para HIPNOTIZAR inimigos e fazê-los lutar entre si.\\n\\nSegure <Mapping=UseActiveAbility> e solte para FAZER AMIZADE com qualquer Enxertado ou Paizão e tê-lo do seu lado na luta."}
+{"sid": 3206, "pt": "Pressione <Mapping=AltFire> para HIPNOTIZAR inimigos e fazê-los lutar entre si.\\n\\nSegure <Mapping=AltFire> e solte para FAZER AMIZADE com qualquer Enxertado ou Paizão e tê-lo do seu lado na luta."}
+{"sid": 3207, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para FAZER AMIZADE com qualquer Enxertado ou Paizão e tê-lo do seu lado na luta."}
+{"sid": 3208, "pt": "Pressione e segure <Mapping=AltFire> e solte para FAZER AMIZADE com qualquer Enxertado ou Paizão e tê-lo do seu lado na luta."}
+{"sid": 3209, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para FAZER AMIZADE com todos os Enxertados e Paizões e tê-los do seu lado na luta."}
+{"sid": 3210, "pt": "Pressione e segure <Mapping=AltFire> e solte para FAZER AMIZADE com todos os Enxertados e Paizões e tê-los do seu lado na luta."}
+{"sid": 3211, "pt": "NÃO hipnotize inimigos ISOLADOS."}
+{"sid": 3212, "pt": "Alvo já HIPNOTIZADO."}
+{"sid": 3213, "pt": "Use HIPNOTIZAR em INIMIGOS para fazê-los LUTAR ENTRE SI."}
+{"sid": 3214, "pt": "Este INIMIGO agora lutará por VOCÊ por TEMPO LIMITADO."}
+{"sid": 3215, "pt": "Você só pode fazer AMIZADE com INIMIGOS vivos e menores."}
+{"sid": 3216, "pt": "Você NÃO pode fazer amizade com Paizões HOSTIS."}
+{"sid": 3217, "pt": "Este INIMIGO JÁ é seu amigo."}
+{"sid": 3218, "pt": "Seu ALIADO morreu."}
+{"sid": 3219, "pt": "NÃO ATAQUE seus ALIADOS. Eles vão SE VOLTAR CONTRA VOCÊ."}
+{"sid": 3220, "pt": "Você só pode fazer amizade com UM inimigo por vez."}
+{"sid": 3221, "pt": "Pressione <Mapping=UseActiveAbility> para COMANDAR a segurança.\\n\\nDispare numa superfície para DISTRAIR a segurança inimiga ou marcar um PONTO DE REFERÊNCIA para seus Bots."}
+{"sid": 3222, "pt": "Pressione <Mapping=AltFire> para COMANDAR a segurança.\\n\\nDispare numa superfície para DISTRAIR a segurança inimiga ou marcar um PONTO DE REFERÊNCIA para seus Bots."}
+{"sid": 3223, "pt": "Pressione e segure <Mapping=UseActiveAbility> para INVOCAR um BOT DE SEGURANÇA sem disparar o alarme."}
+{"sid": 3224, "pt": "Pressione e segure <Mapping=AltFire> para INVOCAR um BOT DE SEGURANÇA sem disparar o alarme."}
+{"sid": 3225, "pt": "Pressione e segure <Mapping=UseActiveAbility> para INVOCAR um bot de segurança APRIMORADO."}
+{"sid": 3226, "pt": "Pressione e segure <Mapping=AltFire> para INVOCAR um bot de segurança APRIMORADO."}
+{"sid": 3227, "pt": "Use o COMANDO DE SEGURANÇA para DISTRAIR bots, câmeras e torretas."}
+{"sid": 3228, "pt": "Pressione e segure <Mapping=UseActiveAbility> para INVOCAR um BOT DE SEGURANÇA ALIADO sem disparar o alarme."}
+{"sid": 3229, "pt": "Pressione e segure <Mapping=AltFire> para INVOCAR um BOT DE SEGURANÇA ALIADO sem disparar o alarme."}
+{"sid": 3230, "pt": "Um BOT DE SEGURANÇA aliado foi INVOCADO."}
+{"sid": 3231, "pt": "Um BOT DE SEGURANÇA aliado muito mais forte foi INVOCADO."}
+{"sid": 3232, "pt": "Você não pode controlar mais de DOIS BOTS."}
+{"sid": 3233, "pt": "INIMIGOS marcados com o COMANDO DE SEGURANÇA se tornam alvos da SEGURANÇA."}
+{"sid": 3234, "pt": "MÁQUINAS inimigas marcadas com o COMANDO DE SEGURANÇA ficam CEGAS temporariamente."}
+{"sid": 3235, "pt": "O COMANDO DE SEGURANÇA NÃO TEVE EFEITO em MÁQUINAS ISOLADAS."}
+{"sid": 3236, "pt": "Use o COMANDO DE SEGURANÇA em inimigos para fazer CÂMERAS e TORRETAS mirarem neles!"}
+{"sid": 3237, "pt": "Pressione <Mapping=UseActiveAbility> para soltar um ENXAME DE INSETOS que procura e ataca inimigos próximos."}
+{"sid": 3238, "pt": "Pressione <Mapping=AltFire> para soltar um ENXAME DE INSETOS que procura e ataca inimigos próximos."}
+{"sid": 3239, "pt": "Pressione <Mapping=UseActiveAbility> para soltar um ENXAME DE INSETOS.\\n\\nO enxame se espalha para atacar vários inimigos!"}
+{"sid": 3240, "pt": "Pressione <Mapping=AltFire> para soltar um ENXAME DE INSETOS.\\n\\nO enxame se espalha para atacar vários inimigos!"}
+{"sid": 3241, "pt": "Pressione <Mapping=UseActiveAbility> para soltar um ENXAME DE INSETOS.\\n\\nInimigos mortos pelo enxame viram uma BOMBA DE ENXAME."}
+{"sid": 3242, "pt": "Pressione <Mapping=AltFire> para soltar um ENXAME DE INSETOS.\\n\\nInimigos mortos pelo enxame viram uma BOMBA DE ENXAME."}
+{"sid": 3243, "pt": "Pressione <Mapping=UseActiveAbility> para INVOCAR ELEANOR, que lutará ao seu lado."}
+{"sid": 3244, "pt": "Pressione <Mapping=AltFire> para INVOCAR ELEANOR, que lutará ao seu lado."}
+{"sid": 3245, "pt": "ELEANOR só lutará ao seu lado por TEMPO LIMITADO."}
+{"sid": 3246, "pt": "Pressione <Mapping=UseActiveAbility> para lançar um pólipo de Poço Gravitacional."}
+{"sid": 3247, "pt": "Pressione <Mapping=AltFire> para lançar um pólipo de Poço Gravitacional."}
+{"sid": 3248, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para colocar uma mina de Poço Gravitacional acionada por proximidade."}
+{"sid": 3249, "pt": "Pressione e segure <Mapping=AltFire> e solte para colocar uma mina de Poço Gravitacional acionada por proximidade."}
+{"sid": 3250, "pt": "Agora seu Poço Gravitacional respinga ÁCIDO ARDENTE nos inimigos quando explode!"}
+{"sid": 3251, "pt": "Pressione e segure <Mapping=UseActiveAbility> e solte para lançar uma MINA DE PROXIMIDADE de Poço Gravitacional."}
+{"sid": 3252, "pt": "Pressione e segure <Mapping=AltFire> e solte para lançar uma MINA DE PROXIMIDADE de Poço Gravitacional."}
+{"sid": 3253, "pt": "Este PAIZÃO não tem uma IRMÃZINHA.\\nVerifique antes de ATACAR."}
+{"sid": 3254, "pt": "Você precisa derrotar o PAIZÃO antes de lidar com a IRMÃZINHA."}
+{"sid": 3255, "pt": "Você só pode ADOTAR ou COLHER a IRMÃZINHA."}
+{"sid": 3256, "pt": "Sua Irmãzinha pode COLETAR ADÃO \\nde um cadáver brilhante com ADÃO."}
+{"sid": 3257, "pt": "Você só pode COLETAR ADÃO de cadáveres brilhantes."}
+{"sid": 3258, "pt": "Use sua Irmãzinha para Coletar ADÃO de um cadáver, ou encontre um DUTO para deixá-la."}
+{"sid": 3259, "pt": "Encontre um CADÁVER BRILHANTE para coletar ADÃO com sua IRMÃZINHA."}
+{"sid": 3260, "pt": "Pressione e segure <img src=Button_X> para que sua IRMÃZINHA\\n o leve até um CADÁVER BRILHANTE."}
+{"sid": 3261, "pt": "Pressione e segure <Mapping=HandleReload> para que sua IRMÃZINHA\\n o leve até um CADÁVER BRILHANTE."}
+{"sid": 3262, "pt": "Pressione e segure <img src=Button_X> para que sua IRMÃZINHA\\n o leve até um DUTO."}
+{"sid": 3263, "pt": "Pressione e segure <Mapping=HandleReload> para que sua IRMÃZINHA\\n o leve até um DUTO."}
+{"sid": 3264, "pt": "Esta Irmãzinha não pode mais COLETAR. Pressione e segure <img src=Button_X> para achar um DUTO."}
+{"sid": 3265, "pt": "Esta Irmãzinha não pode mais COLETAR. Pressione e segure <Mapping=HandleReload> para achar um DUTO."}
+{"sid": 3266, "pt": "Os Enxertados estão vindo! DEFENDA sua Irmãzinha!"}
+{"sid": 3267, "pt": "Sua Irmãzinha lhe deu um pouco de ADÃO."}
+{"sid": 3268, "pt": "Sua Irmãzinha está sendo atacada por um Enxertado! Defenda-a!"}
+{"sid": 3269, "pt": "Sua IRMÃZINHA terminou de COLETAR. Pegue-a para continuar."}
+{"sid": 3270, "pt": "Você está deixando sua Irmãzinha para trás! Pegue-a!"}
+{"sid": 3271, "pt": "Sua Irmãzinha parou de coletar e veio até a Câmara Vital. Pegue-a antes de continuar."}
+{"sid": 3272, "pt": "Você está se afastando DEMAIS da sua Irmãzinha. Se continuar, ela vai PARAR DE COLETAR."}
+{"sid": 3273, "pt": "Você se afastou DEMAIS da sua Irmãzinha, e ela PAROU DE COLETAR. Volte e pegue-a."}
+{"sid": 3274, "pt": "Você JÁ TEM uma Irmãzinha adotada.\\n\\nVocê precisa LIDAR COM ELA antes de adotar outra."}
+{"sid": 3275, "pt": "\\n\\nVocê ADOTOU uma nova IRMÃZINHA.\\n\\nPressione e SEGURE <img src=Button_X> para pedir que ela o leve até um CADÁVER CHEIO DE ADÃO."}
+{"sid": 3276, "pt": "\\n\\nVocê ADOTOU uma nova IRMÃZINHA.\\n\\nPressione e SEGURE <Mapping=HandleReload> para pedir que ela o leve até um CADÁVER CHEIO DE ADÃO."}
+{"sid": 3277, "pt": "\\nVocê ADOTOU uma nova IRMÃZINHA.\\n\\nEla pode levá-lo a CADÁVERES CHEIOS DE ADÃO por toda Rapture.\\n\\nSe você a mantiver em segurança enquanto ela COLETA, receberá ADÃO para gastar em PLASMÍDEOS."}
+{"sid": 3278, "pt": "Você pode ADOTAR esta Irmãzinha e COLETAR ADÃO, ou COLHER dela uma grande quantidade de ADÃO imediatamente. Ela NÃO SOBREVIVERÁ ao processo de colheita."}
+{"sid": 3279, "pt": "Levar uma Irmãzinha a um DUTO permite ESCOLHER entre RESGATÁ-LA e COLHÊ-LA.\\n\\nSe você colher, receberá o MÁXIMO de ADÃO para gastar em Plasmídeos, mas ela NÃO SOBREVIVERÁ ao processo. Se você a RESGATAR, receberá MENOS ADÃO, mas a menina será curada."}
+{"sid": 3280, "pt": "\\n\\nSua Irmãzinha COLETARÁ ADÃO para você, mas isso leva tempo e ATRAI ENXERTADOS.\\n\\nMantenha os Enxertados longe dela para que ela possa terminar a tarefa."}
+{"sid": 3281, "pt": "Você está ABANDONANDO sua Irmãzinha! Volte e defenda-a! Se for mais longe, ela vai PARAR DE COLETAR."}
+{"sid": 3282, "pt": "Você se afastou DEMAIS da sua Irmãzinha. Ela PAROU DE COLETAR. Volte e pegue-a."}
+{"sid": 3283, "pt": "Você morreu enquanto sua Irmãzinha COLETAVA ADÃO. Ela está esperando do lado de fora da Câmara Vital."}
+{"sid": 3284, "pt": "PEGUE sua IRMÃZINHA depois de sair da CÂMARA VITAL."}
+{"sid": 3285, "pt": "Não se esqueça de PEGAR a IRMÃZINHA."}
+{"sid": 3286, "pt": "\\n\\n\\nVocê não pode levar sua Irmãzinha para DEBAIXO D'ÁGUA. Encontre um DUTO para LIDAR COM ELA."}
+{"sid": 3287, "pt": "\\n\\nVocê não pode ir embora com sua Irmãzinha! \\nEncontre um DUTO para lidar com ela."}
+{"sid": 3288, "pt": "\\n\\nVocê assumiu o controle de uma IRMÃZINHA.\\nAgora você pode USAR DUTOS e COLETAR ADÃO de corpos."}
+{"sid": 3289, "pt": "\\n\\nHá uma IRMÃZINHA adiante.  Para pegar o ADÃO, você precisa lidar primeiro com o PAIZÃO dela.\\n\\nEle NÃO ATACARÁ até que você o faça, mas esteja preparado para uma luta DIFÍCIL."}
+{"sid": 3290, "pt": "Você pode encontrar a localização das IRMÃZINHAS no seu MAPA."}
+{"sid": 3291, "pt": "As IRMÃZINHAS coletam ADÃO\\nde CADÁVERES.\\n\\nPressione <img src=Button_X> para colocar sua Irmãzinha\\nno cadáver."}
+{"sid": 3292, "pt": "As IRMÃZINHAS coletam ADÃO\\nde CADÁVERES.\\n\\nPressione <Mapping=HandleReload> para colocar sua Irmãzinha\\nno cadáver."}
+{"sid": 3293, "pt": "Sua IRMÃZINHA não consegue chegar a todo lugar\\nsozinha.\\n\\nPressione <img src=Button_X> para PEGÁ-LA."}
+{"sid": 3294, "pt": "Sua IRMÃZINHA não consegue chegar a todo lugar\\nsozinha.\\n\\nPressione <Mapping=HandleReload> para PEGÁ-LA."}
+{"sid": 3295, "pt": "A Irmãzinha está CURANDO o Paizão dela."}
+{"sid": 3296, "pt": "Seus ESPAÇOS DE TÔNICO acabaram, e você terá de guardar ou trocar um TÔNICO.\\n\\nTônicos guardados podem ser reequipados em qualquer BANCO GENÉTICO da cidade."}
+{"sid": 3297, "pt": "Gaste ADÃO num JARDIM DAS COLETORAS para obter NOVAS HABILIDADES e APRIMORAMENTOS."}
+{"sid": 3298, "pt": "Você precisa CONSEGUIR MAIS ADÃO lidando com as Irmãzinhas."}
+{"sid": 3300, "pt": "Você não RESGATOU nem COLHEU nenhuma Irmãzinha neste nível.\\n\\nVocê precisa do ADÃO delas para ficar mais forte! Depois que sair, não poderá voltar!"}
+{"sid": 3301, "pt": "Você não RESGATOU nem COLHEU todas as IRMÃZINHAS deste nível.\\n\\nVocê precisa do ADÃO delas para ficar mais forte. Será muito DIFÍCIL sobreviver sem mais ADÃO!"}
+{"sid": 3304, "pt": "\\n\\n\\nParabéns!\\n\\nVocê encontrou sua primeira RECOMPENSA das Pequeninas por SALVAR IRMÃZINHAS."}
+{"sid": 3305, "pt": "RESGATAR ou COLHER Irmãzinhas enfurece as IRMÃZONAS.\\n\\nDepois de certo número, uma delas sempre virá CAÇAR VOCÊ."}
+{"sid": 3306, "pt": "A próxima Irmãzinha que você COLHER ou SALVAR\\nfará aparecer uma IRMÃZONA\\npara CAÇAR VOCÊ.\\n\\nDepois de lidar com a próxima Irmãzinha,\\nprepare-se para LUTAR PELA VIDA."}
+{"sid": 3307, "pt": "Uma IRMÃZONA está vindo atrás de você.  Prepare-se para a luta."}
+{"sid": 3308, "pt": "Uma IRMÃZONA está quase aqui.  Prepare-se!"}
+{"sid": 3309, "pt": "A IRMÃZONA ainda está à solta e furiosa com você.  Prepare-se."}
+{"sid": 3310, "pt": "Você ganhou um pouco de ADÃO por derrotar uma IRMÃZONA."}
+{"sid": 3311, "pt": "Reviste a IRMÃZONA derrotada em busca de ADÃO."}
+{"sid": 3312, "pt": "Uma IRMÃZONA vai caçar você sem descanso até você DERROTÁ-LA. Fique e lute!"}
+{"sid": 3313, "pt": "CUIDADO! As IRMÃZONAS podem DRENAR ADÃO dos Enxertados para se CURAR."}
+{"sid": 3314, "pt": "CUIDADO! Um enxertado está tentando se CURAR numa ESTAÇÃO DE SAÚDE!"}
+{"sid": 3315, "pt": "Um ENXERTADO se CUROU numa ESTAÇÃO DE SAÚDE.\\nHACKEIE as estações para transformá-las em ARMADILHAS!"}
+{"sid": 3316, "pt": "A estação de saúde HACKEADA ENVENENOU o enxertado que tentou usá-la!"}
+{"sid": 3317, "pt": "A SETA no alto da tela aponta o caminho até seu OBJETIVO atual.\\nVocê pode desativá-la no MENU DE OPÇÕES."}
+{"sid": 3318, "pt": "A SETA no alto da tela aponta o caminho até seu OBJETIVO atual."}
+{"sid": 3319, "pt": "Pressione <img src=Button_Back> para ver seu OBJETIVO ativo."}
+{"sid": 3320, "pt": "Pressione <Mapping=ShowHelp> para ver seu OBJETIVO ativo."}
+{"sid": 3321, "pt": "Pressione e segure <img src=Button_Back> para receber uma dica se estiver travado."}
+{"sid": 3322, "pt": "Pressione e segure <Mapping=ShowHelp> para receber uma dica se estiver travado."}
+{"sid": 3324, "pt": "\\nVocê tem um OBJETIVO EM VÁRIAS PARTES.\\n\\nPressione <Mapping=ShowHelp> e vá à aba OBJETIVOS para ver todas as partes e trocar qual está ATIVA.\\n\\nA SETA e o MAPA\\nguiarão você ao objetivo ATIVO."}
+{"sid": 3327, "pt": "ALARME ativado! BOTS DE SEGURANÇA virão atrás de você enquanto ele estiver ligado!\\n\\nEncontre um PAINEL DE DESLIGAMENTO DE BOTS para desligar o ALARME."}
+{"sid": 3330, "pt": "HACKEIE BOTS inimigos para que ataquem seus inimigos!"}
+{"sid": 3331, "pt": "HACKEIE CÂMERAS inimigas para enviar BOTS contra seus inimigos!"}
+{"sid": 3332, "pt": "Um ALARME ALIADO foi disparado por uma CÂMERA HACKEADA."}
+{"sid": 3333, "pt": "DISPARE a FERRAMENTA DE HACKEAR no painel de CONTROLE DA PORTA para destrancá-la."}
+{"sid": 3334, "pt": "Você ficou sem DARDOS HACKERS. Ainda é possível hackear pressionando <img src=Button_x> perto de uma máquina."}
+{"sid": 3335, "pt": "Você ficou sem DARDOS HACKERS. Ainda é possível hackear pressionando <Mapping=HandleReload> perto de uma máquina."}
+{"sid": 3336, "pt": "Você também pode HACKEAR POR PROXIMIDADE: aproxime-se de uma máquina e pressione <img src=Button_x>."}
+{"sid": 3337, "pt": "Você também pode HACKEAR POR PROXIMIDADE: aproxime-se de uma máquina e pressione <Mapping=HackHarvestAndExitScout>."}
+{"sid": 3338, "pt": "Parar o ponteiro na zona AZUL dá um BÔNUS específico da máquina."}
+{"sid": 3339, "pt": "Você pode CONGELAR máquinas com a RAJADA INVERNAL para desacelerar o medidor de hackeamento."}
+{"sid": 3340, "pt": "Você pode instalar TÔNICOS para facilitar o HACKEAMENTO."}
+{"sid": 3341, "pt": "Você pode gastar dinheiro para CONCLUIR um hack."}
+{"sid": 3342, "pt": "Você pode usar DARDOS DE HACK AUTOMÁTICO para hackear qualquer máquina NA HORA."}
+{"sid": 3343, "pt": "Esta máquina já está HACKEADA."}
+{"sid": 3344, "pt": "DARDOS HACKERS só funcionam em MÁQUINAS."}
+{"sid": 3345, "pt": "Você tem um número limitado de RICOCHETES do ponteiro antes que a máquina DÊ CURTO."}
+{"sid": 3346, "pt": "BÔNUS DE HACK: DANO da torreta aprimorado."}
+{"sid": 3347, "pt": "BÔNUS DE HACK: ALARMES ALIADOS mais longos desta câmera de segurança."}
+{"sid": 3348, "pt": "BÔNUS DE HACK: a estação de saúde deixou cair um KIT DE PRIMEIROS SOCORROS."}
+{"sid": 3349, "pt": "BÔNUS DE HACK: a máquina de venda deixou cair um item GRÁTIS."}
+{"sid": 3350, "pt": "BÔNUS DE HACK: DINHEIRO extra."}
+{"sid": 3351, "pt": "BÔNUS DE HACK: DANO do BOT de segurança aprimorado."}
+{"sid": 3352, "pt": "Você NÃO PODE HACKEAR mais bots até que os atuais sejam DESATIVADOS ou DESTRUÍDOS."}
+{"sid": 3353, "pt": "Use a CÂMERA DE PESQUISA em inimigos ANTES DE ATACAR\\n para desbloquear bônus de combate e novas habilidades."}
+{"sid": 3354, "pt": "Use PLASMÍDEOS e ARMAS durante a PESQUISA\\npara desbloquear RECOMPENSAS."}
+{"sid": 3355, "pt": "Use a CÂMERA DE PESQUISA para desbloquear bônus de dano contra inimigos mais fortes."}
+{"sid": 3356, "pt": "Você não pode pesquisar Irmãzinhas."}
+{"sid": 3357, "pt": "Pesquisar INIMIGOS MORTOS dá progresso mínimo.\\n Encontre um INIMIGO VIVO para um PROGRESSO DE PESQUISA mais rápido."}
+{"sid": 3358, "pt": "Use uma variedade de PLASMÍDEOS, ARMAS e\\n COMBINAÇÕES para um PROGRESSO DE PESQUISA mais veloz."}
+{"sid": 3359, "pt": "Você só pode PESQUISAR cada alvo UMA VEZ."}
+{"sid": 3361, "pt": "Pressione <Mapping=PauseGame> para SALVAR seu jogo."}
+{"sid": 3362, "pt": "Use o RAIO ELÉTRICO no INTERRUPTOR FAISCANDO."}
+{"sid": 3363, "pt": "Você precisa encontrar o CÓDIGO correto para abrir esta porta."}
+{"sid": 3364, "pt": "Você digitou o CÓDIGO ERRADO. Você precisa encontrar o código correto para ABRIR esta porta."}
+{"sid": 3365, "pt": "Se você morrer, será REVIVIDO numa Câmara Vital."}
+{"sid": 3366, "pt": "\\nVocê MORREU.\\n\\nVocê está sendo REVIVIDO numa Câmara Vital."}
+{"sid": 3367, "pt": "\\nVocê MORREU.\\nVocê está sendo REVIVIDO numa Câmara Vital.\\nSua IRMÃZINHA estará esperando LÁ FORA."}
+{"sid": 3369, "pt": "Pressione <Mapping=ShowHelp> para ver seu MAPA e receber dicas sobre seu OBJETIVO ATIVO."}
+{"sid": 3371, "pt": "\\nVocê recebeu um OBJETIVO OPCIONAL.\\n\\nVocê pode rever seus OBJETIVOS pressionando <Mapping=ShowHelp>\\ne indo à aba OBJETIVOS.\\n\\nSe quiser seguir outro OBJETIVO,\\ndefina-o como ATIVO na aba OBJETIVOS."}
+{"sid": 3372, "pt": "Você pode mudar a dificuldade a qualquer momento no MENU DE OPÇÕES."}
+{"sid": 3373, "pt": "Você pode DESATIVAR a SETA no alto da tela. Pressione <img src=Button_Start> para acessar o MENU DE OPÇÕES."}
+{"sid": 3374, "pt": "Você pode DESATIVAR a SETA no alto da tela. Pressione <Mapping=PauseGame> para acessar o MENU DE OPÇÕES."}
+{"sid": 3375, "pt": "\\nAviso!\\nVocê está prestes a deixar este nível.  Confirme que fez tudo o que queria aqui antes de passar deste ponto."}
+{"sid": 3377, "pt": "Você pode pagar para concluir um hack ou usar munição de hack automático."}
+{"sid": 3378, "pt": "Jogue PÓLIPOS HIPNÓTICOS nos inimigos para ENFURECÊ-LOS."}
+{"sid": 3379, "pt": "Você tem um diário não lido. Pressione <img src=Button_Start> para ouvi-lo."}
+{"sid": 3380, "pt": "Você tem um diário não lido. Pressione <Mapping=Use> para ouvi-lo."}
+{"sid": 3381, "pt": "ESCOLHA entre RESGATAR a Irmãzinha\\ne COLHÊ-LA.\\n\\nSe você colher, receberá o MÁXIMO de ADÃO para gastar em plasmídeos, mas ela NÃO SOBREVIVERÁ ao processo.\\n\\nSe você resgatar, receberá MENOS ADÃO, mas as Irmãzinhas podem fazer\\nisso VALER A PENA."}
+{"sid": 3389, "pt": "Pressione <Mapping=BeginFiring> para GOLPEAR com a BROCA."}
+{"sid": 3390, "pt": "Pressione <Mapping=Fire> para GOLPEAR com a BROCA."}
+{"sid": 3391, "pt": "Pressione <Mapping=BeginFiring> para quebrar o CORAL que bloqueia a PORTA."}
+{"sid": 3392, "pt": "Pressione <Mapping=Fire> para quebrar o CORAL que bloqueia a PORTA."}
+{"sid": 3393, "pt": "Pressione e segure <Mapping=BeginFiring> para um ATAQUE CONTÍNUO com a BROCA. Girar a broca consome COMBUSTÍVEL."}
+{"sid": 3394, "pt": "Pressione e segure <Mapping=Fire> para um ATAQUE CONTÍNUO com a BROCA. Girar a broca consome COMBUSTÍVEL."}
+{"sid": 3395, "pt": "Procure CÓDIGOS para portas trancadas."}
+{"sid": 3396, "pt": "Pegue o FRASCO DE PLASMÍDEO para ganhar novas HABILIDADES."}
+{"sid": 3397, "pt": "Vá até a ala de TERAPIAS DE PLASMÍDEO para encontrar um PLASMÍDEO."}
+{"sid": 3398, "pt": "Você ficou sem EVA. Encontre um DISTRIBUIDOR DE EVA para recarregar suas habilidades genéticas."}
+{"sid": 3399, "pt": "ELETRIZE um inimigo com <Mapping=UseActiveAbility> e ATAQUE logo em seguida para causar DANO CRÍTICO!\\n\\n Choque e pancada, briga encerrada!"}
+{"sid": 3400, "pt": "ELETRIZE um inimigo com <Mapping=AltFire> e ATAQUE logo em seguida para causar DANO CRÍTICO!\\n\\n Choque e pancada, briga encerrada!"}
+{"sid": 3401, "pt": "Use o Raio Elétrico no GERADOR DA SALA DA PISCINA para restaurar a energia da área."}
+{"sid": 3402, "pt": "Pressione <Mapping=UseActiveAbility> para ELETRIZAR o GERADOR com o Raio Elétrico."}
+{"sid": 3403, "pt": "Pressione <Mapping=AltFire> para ELETRIZAR o GERADOR com o Raio Elétrico."}
+{"sid": 3404, "pt": "ELETRIZE uma poça de água para FRITAR os inimigos que estiverem nela!"}
+{"sid": 3405, "pt": "Pegue a PISTOLA DE REBITES entalada embaixo da porta que sai do PÁTIO DA PONTE."}
+{"sid": 3406, "pt": "A IRMÃZONA fugiu pelo SALÃO DE BANQUETES DEMÉTER. Siga-a!"}
+{"sid": 3407, "pt": "Pegue a FERRAMENTA DE HACKEAR."}
+{"sid": 3408, "pt": "Se estiver FERIDO, encontre uma ESTAÇÃO DE SAÚDE."}
+{"sid": 3409, "pt": "Gaste seu DINHEIRO numa MÁQUINA DE VENDA."}
+{"sid": 3410, "pt": "Encontre um jeito de ABRIR a porta com TELECINESIA."}
+{"sid": 3411, "pt": "Use TELECINESIA para remover o CANO que bloqueia as ENGRENAGENS."}
+{"sid": 3412, "pt": "REBITES-ARMADILHA NUNCA disparam contra você."}
+{"sid": 3413, "pt": "Use REBITES-ARMADILHA para ajudar a derrotar os enxertados de SOFIA LAMB."}
+{"sid": 3414, "pt": "Reabasteça numa MÁQUINA DE VENDA antes de enfrentar o PAIZÃO."}
+{"sid": 3415, "pt": "Use TELECINESIA para arremessar BARRIS EXPLOSIVOS no PAIZÃO."}
+{"sid": 3416, "pt": "Use o RAIO ELÉTRICO para eletrizar o PAIZÃO quando ele passar pela água."}
+{"sid": 3417, "pt": "Pressione <Mapping=BeginFiring> para disparar a FERRAMENTA DE HACKEAR num objeto hackeável."}
+{"sid": 3418, "pt": "Pressione <Mapping=Fire> para disparar a FERRAMENTA DE HACKEAR num objeto hackeável."}
+{"sid": 3419, "pt": "As CÂMERAS disparam um ALARME se virem você.  Evite a luz vermelha.\\n\\nDISPARE sua FERRAMENTA DE HACKEAR para torná-las suas ALIADAS."}
+{"sid": 3420, "pt": "Só a Irmãzinha sabe onde encontrar os corpos de que precisa.\\n\\nProcure até achar um CADÁVER BRILHANTE. "}
+{"sid": 3421, "pt": "Há uma TORRETA adiante! \\n\\n HACKEIE esta TORRETA para torná-la sua ALIADA."}
+{"sid": 3422, "pt": "Sinclair: Vi que você ficou sem munição de hack.  Mandei mais pra você. \\n\\n Abra o TUBO PNEUMO aqui perto, tem mais munição lá dentro."}
+{"sid": 3423, "pt": "Sinclair: Vi que você ficou sem EVA.  Mandei mais pra você. \\n\\n Abra o TUBO PNEUMO perto da porta congelada, tem mais EVA lá dentro."}
+{"sid": 3424, "pt": "Use munição de rebites-armadilha para armar ARMADILHAS para os enxertados antes de pôr a irmãzinha no chão para coletar."}
+{"sid": 3425, "pt": "Você alcançou o NÍVEL 1 de pesquisa do\\nEnxertado Colosso!\\n\\nVocê está MAIS FORTE\\ne seus ATAQUES CORPO A CORPO causam mais DANO."}
+{"sid": 3426, "pt": "Você achou o código da porta: 1919"}
+{"sid": 3427, "pt": "\\n\\nVocê NÃO PODE ATIVAR a bomba carregando uma IRMÃZINHA. Leve-a a um DUTO."}
+{"sid": 3428, "pt": "Você está prestes a sair do nível. Confirme que terminou tudo o que queria fazer antes de acionar o interruptor"}
+{"sid": 3429, "pt": "VOCÊ TEM UM TEMPO PARA SE PREPARAR PARA A LUTA"}
+{"sid": 3430, "pt": "A LUTA ESTÁ COMEÇANDO!"}
+{"sid": 3431, "pt": "Aqui é Gil Alexander, falando do passado. Equipei este portão com medidas de segurança para barrar a ralé. Use esta gravação da minha senha para entrar: Fishy Fishy"}
+{"sid": 3432, "pt": "DESTRUA OS RETRANSMISSORES DE SINAL para acabar com o controle de Gil sobre a segurança. \\nEles ficam nas MÁQUINAS DE DESLIGAMENTO DE BOTS"}
+{"sid": 3433, "pt": "Lembre-se de que você pode \\nusar MÁQUINAS DE DESLIGAMENTO DE BOTS para desativar alarmes."}
+{"sid": 3434, "pt": "\\n\\n\\nCódigo da Torre de Segurança: 2673"}
+{"sid": 3435, "pt": "Sistema de segurança: processamento de prisioneiro iniciado. Temporizador de segurança ativado. Aguarde o acesso à porta."}
+{"sid": 3436, "pt": "Sistema de segurança: temporizador de segurança expirado. Pode prosseguir."}
+{"sid": 3437, "pt": "Pegue o Plasmídeo RAIO ELÉTRICO."}
+{"sid": 3438, "pt": "Eletrize o GERADOR para restaurar a energia."}
+{"sid": 3439, "pt": "Pressione <img src=Button_Back> para ver seu OBJETIVO e o MAPA."}
+{"sid": 3440, "pt": "Pressione <Mapping=ShowHelp> para ver seu OBJETIVO e o MAPA."}
+{"sid": 3441, "pt": "Restaurar a ENERGIA abriu uma nova PORTA."}
+{"sid": 3442, "pt": "Pegue a PISTOLA DE REBITES no centro da PONTE."}
+{"sid": 3443, "pt": "Você precisa de $5 para ABRIR esta PORTA."}
+{"sid": 3444, "pt": "Siga a IRMÃZONA até o Salão de Banquetes Deméter."}
+{"sid": 3445, "pt": "Use a FERRAMENTA DE HACKEAR no PAINEL DE CONTROLE DA PORTA."}
+{"sid": 3446, "pt": "Encontre a TELECINESIA para desbloquear as ENGRENAGENS DA PORTA."}
+{"sid": 3447, "pt": "Use TELECINESIA para desbloquear as ENGRENAGENS DA PORTA."}
+{"sid": 3448, "pt": "Pressione e segure <Mapping=UseActiveAbility> para PUXAR o CANO das ENGRENAGENS DA PORTA."}
+{"sid": 3449, "pt": "Pressione e segure <Mapping=AltFire> para PUXAR o CANO das ENGRENAGENS DA PORTA."}
+{"sid": 3450, "pt": "Vá até o ELEVADOR."}
+{"sid": 3451, "pt": "Aperte o BOTÃO da bilheteria para chamar TENENBAUM"}
+{"sid": 3452, "pt": "Aperte o INTERRUPTOR dentro do TREM para sair da área."}
+{"sid": 3453, "pt": "Pegue o INGRESSO do parque na MESA DO GERENTE."}
+{"sid": 3454, "pt": "Use o INGRESSO na ENTRADA DO PARQUE para abri-lo."}
+{"sid": 3455, "pt": "Encontre o JARDIM DAS COLETORAS no SALÃO DO FUTURO."}
+{"sid": 3456, "pt": "Use INCINERAR na comporta CONGELADA do trem."}
+{"sid": 3457, "pt": "Entre na CASA DE PENHORES pelo buraco no TELHADO."}
+{"sid": 3458, "pt": "Use a CÂMERA DE PESQUISA no ENXERTADO lá fora."}
+{"sid": 3459, "pt": "Procure um ENXERTADO COLOSSO fora da SALA LIMBO."}
+{"sid": 3460, "pt": "Use a INVESTIDA COM BROCA para entrar no SINCLAIR DELUXE."}
+{"sid": 3461, "pt": "Procure um INTERRUPTOR ESCONDIDO atrás do PÔSTER."}
+{"sid": 3462, "pt": "REVISTE Daniel Wales para achar o CÓDIGO."}
+{"sid": 3463, "pt": "REVISTE Simon Wales para achar a CHAVE da ESTAÇÃO DE BOMBEAMENTO."}
+{"sid": 3464, "pt": "Aproxime-se da CABINE na ESTAÇÃO DE TREM para falar com STANLEY."}
+{"sid": 3465, "pt": "Procure um PAIZÃO no JARDIM DE LAMB."}
+{"sid": 3466, "pt": "Procure um PAIZÃO na GALERIA J. FISCHER."}
+{"sid": 3467, "pt": "Procure um PAIZÃO no TEATRO TRITÃO."}
+{"sid": 3468, "pt": "Você deve DECIDIR O DESTINO da PRIMEIRA Irmãzinha num DUTO antes de lidar com uma SEGUNDA."}
+{"sid": 3469, "pt": "Aperte o INTERRUPTOR para entrar na FUTURÍSTICOS FONTAINE."}
+{"sid": 3470, "pt": "Pegue o REGISTRO para obter a SENHA DE GIL."}
+{"sid": 3471, "pt": "Use a SENHA DE VOZ para entrar."}
+{"sid": 3472, "pt": "Destrua os RETRANSMISSORES DE SINAL de Gil ligados aos PAINÉIS DE DESLIGAMENTO DE BOTS."}
+{"sid": 3473, "pt": "REVISTE o Diretor para achar a CHAVE DE LIBERAÇÃO."}
+{"sid": 3474, "pt": "Procure uma FONTE DE ADÃO na ALA PEDIÁTRICA."}
+{"sid": 3475, "pt": "Aperte o INTERRUPTOR para SINALIZAR para Eleanor"}
+{"sid": 3476, "pt": "Atire nos dois CANOS GRANDES para INUNDAR a sala."}
+{"sid": 3477, "pt": "\\n\\nSua Irmãzinha está sendo atacada por um Enxertado! Defenda-a!\\n Proteja sua Irmãzinha para que seu MULTIPLICADOR DE ADÃO não diminua."}
+{"sid": 3478, "pt": "\\n\\n\\nO objetivo das Provações do Protetor é coletar o máximo de ADÃO possível com as armas e plasmídeos fornecidos."}
+{"sid": 3479, "pt": "O objetivo das Provações do Protetor é coletar o máximo de ADÃO possível com as armas e plasmídeos fornecidos."}
+{"sid": 3480, "pt": "\\n\\n\\nLeve sua IRMÃZINHA até o CADÁVER próximo para que ela comece a coletar ADÃO."}
+{"sid": 3481, "pt": "Leve sua IRMÃZINHA até o CADÁVER próximo para que ela comece a coletar ADÃO."}
+{"sid": 3482, "pt": "\\n\\nO objetivo das Provações do Protetor é coletar o máximo de ADÃO possível com as armas e plasmídeos fornecidos.\\n\\nLeve sua IRMÃZINHA até o CADÁVER próximo para que ela comece a coletar ADÃO."}
+{"sid": 3483, "pt": "\\n\\n\\nProteja sua Irmãzinha do ATAQUE DOS ENXERTADOS para concluir a PROVAÇÃO."}
+{"sid": 3484, "pt": "Proteja sua Irmãzinha do ATAQUE DOS ENXERTADOS para concluir a PROVAÇÃO."}
+{"sid": 3485, "pt": "\\nProteja sua Irmãzinha do ATAQUE DOS ENXERTADOS para concluir a PROVAÇÃO.\\n\\nQuanto mais tempo sua Irmãzinha coletar ADÃO sem ser incomodada pelos ENXERTADOS, mais ADÃO ela coletará por segundo.\\n\\n Um MULTIPLICADOR aparecerá para indicar a rapidez da coleta."}
+{"sid": 3486, "pt": "\\n\\nQuanto mais tempo sua Irmãzinha coletar ADÃO sem ser incomodada pelos ENXERTADOS, mais ADÃO ela coletará por segundo.\\n\\n Um MULTIPLICADOR aparecerá para indicar a rapidez da coleta."}
+{"sid": 3487, "pt": "Quanto mais tempo sua Irmãzinha coletar ADÃO sem ser incomodada pelos ENXERTADOS, mais ADÃO ela coletará por segundo.\\n\\n Um MULTIPLICADOR aparecerá para indicar a rapidez da coleta."}
+{"sid": 3488, "pt": "\\n\\nVocê coleta DINHEIRO automaticamente cada vez que um inimigo MORRE.\\n\\nGaste seu dinheiro nas MÁQUINAS DE VENDA para comprar mais MUNIÇÃO, EVA e KITS DE PRIMEIROS SOCORROS."}
+{"sid": 3489, "pt": "Você coleta DINHEIRO automaticamente cada vez que um inimigo MORRE.\\n\\nGaste seu dinheiro nas MÁQUINAS DE VENDA para comprar mais MUNIÇÃO, EVA e KITS DE PRIMEIROS SOCORROS."}
+{"sid": 3490, "pt": "\\n\\n\\nUse sua FERRAMENTA DE HACKEAR para hackear máquinas como TORRETAS e ESTAÇÕES DE SAÚDE.\\n\\n TORRETAS aliadas atiram nos INIMIGOS, e ESTAÇÕES DE SAÚDE hackeadas envenenam os INIMIGOS que tentarem usá-las."}
+{"sid": 3491, "pt": "Use sua FERRAMENTA DE HACKEAR para hackear máquinas como TORRETAS e ESTAÇÕES DE SAÚDE.\\n\\n TORRETAS aliadas atiram nos INIMIGOS, e ESTAÇÕES DE SAÚDE hackeadas envenenam os INIMIGOS que tentarem usá-las."}
+{"sid": 3492, "pt": "\\n\\n\\nDesafio especial:\\nNesta provação, você não receberá DINHEIRO por matar ENXERTADOS. Use seus recursos com sabedoria!"}
+{"sid": 3493, "pt": "Nesta provação, você não receberá DINHEIRO por matar ENXERTADOS. Use seus recursos com sabedoria!"}
+{"sid": 3494, "pt": "Cuidado com a CÂMERA DE SEGURANÇA!\\nEVITE as câmeras de segurança, DESTRUA-as ou HACKEIE-as para o seu lado!"}
+{"sid": 3495, "pt": "As Irmãzinhas podem ser SALVAS ou COLHIDAS.\\n\\nSe você COLHER, recebe o MÁXIMO de ADÃO, mas a menina não sobrevive.\\n\\nDevolver uma Irmãzinha em segurança a um DUTO\\nrende menos ADÃO, mas a Dra. Tenenbaum\\npromete VALIOSAS RECOMPENSAS em troca."}
+{"sid": 3496, "pt": "Você ficou CEGO temporariamente! Desvie o olhar quando o Lanceiro usar o ATAQUE DE CLARÃO IÔNICO."}
+{"sid": 3497, "pt": "Destrua os BOTS ASPIRADORES para obter SAQUE valioso."}
+{"sid": 3498, "pt": "Encontre o CONTROLE DE ILUMINAÇÃO para acender as luzes do Covil de Minerva."}
+{"sid": 3499, "pt": "Revire a ALA EXECUTIVA em busca de uma FERRAMENTA DE HACKEAR."}
+{"sid": 3500, "pt": "Dispare a FERRAMENTA DE HACKEAR no CONTROLE DA PORTA perto do escritório de Porter."}
+{"sid": 3501, "pt": "Encontre o PLASMÍDEO RAIO ELÉTRICO para abrir a porta dos ARQUIVOS AIR-TITE."}
+{"sid": 3502, "pt": "Encontre a FERRAMENTA DE HACKEAR para abrir a porta da ROBÓTICA MCCLENDON."}
+{"sid": 3503, "pt": "Use os CONTROLES DO GUINDASTE na cabine de controle para tirar o maquinário do caminho."}
+{"sid": 3504, "pt": "Atravesse a VIGA DE METAL para chegar ao PLASMÍDEO RAIO ELÉTRICO."}
+{"sid": 3505, "pt": "Dê um choque no INTERRUPTOR FAISCANDO com o RAIO ELÉTRICO para abrir a porta dos ARQUIVOS AIR-TITE."}
+{"sid": 3506, "pt": "Desça para ter um ângulo de tiro no CONTROLE DA PORTA que impede sua entrada no DEPÓSITO DOS ARQUIVOS AIR-TITE."}
+{"sid": 3507, "pt": "Revire o DEPÓSITO DOS ARQUIVOS AIR-TITE em busca do PLASMÍDEO POÇO GRAVITACIONAL."}
+{"sid": 3508, "pt": "Jogue o POÇO GRAVITACIONAL por cima da DIVISÓRIA para puxar os RESISTORES e destrancar a PORTA."}
+{"sid": 3509, "pt": "\\nJogue o PLASMÍDEO POÇO GRAVITACIONAL por cima da DIVISÓRIA\\npara puxar os RESISTORES e destrancar a PORTA."}
+{"sid": 3510, "pt": "Vasculhe o LEITO MARINHO lá fora para achar um SINALIZADOR de batisfera."}
+{"sid": 3511, "pt": "HACKEIE o painel ou REMOVA o enxertado para fazer a eclusa funcionar."}
+{"sid": 3512, "pt": "HACKEIE o painel para voltar às Operações."}
+{"sid": 3513, "pt": "Vasculhe o ESCRITÓRIO DE WAHL em busca de PISTAS."}
+{"sid": 3514, "pt": "Examine a ESTANTE no ESCRITÓRIO DE WAHL para descobrir o CÓDIGO."}
+{"sid": 3515, "pt": "Passe pela PORTA ESCONDIDA no ESCRITÓRIO DE WAHL. Hackeie o sinalizador usando o CONSOLE DE ENTRADA MESTRE."}
+{"sid": 3516, "pt": "Derreta o GELO que bloqueia a entrada do CONTROLE CLIMÁTICO."}
+{"sid": 3517, "pt": "Derreta o GELO que cobre os CONTROLES DA TURBINA."}
+{"sid": 3518, "pt": "Use os CONTROLES DA TURBINA para reiniciar o Controle Climático e liberar o caminho para o ACESSO AO NÚCLEO DO COMPUTADOR."}
+{"sid": 3519, "pt": "Siga pelos POÇOS DE ACESSO como rota alternativa até o NÚCLEO DO COMPUTADOR."}
+{"sid": 3520, "pt": "Use a IMPRESSORA DE CÓDIGO na CABINE DE CONTROLE para imprimir o CÓDIGO DE MÁQUINA do Pensador."}
+{"sid": 3521, "pt": "Reviste WAHL em busca da CHAVE DE LIBERAÇÃO para destravar o Pensador."}
+{"sid": 3522, "pt": "Use a CHAVE DE LIBERAÇÃO de WAHL para destravar o Pensador e retomar a impressão do CÓDIGO."}
+{"sid": 3523, "pt": "Pegue o CÓDIGO impresso na IMPRESSORA do Pensador."}
+{"sid": 3524, "pt": "Encontre TENENBAUM e FUJA DE RAPTURE."}
+{"sid": 3525, "pt": "\\nTenenbaum pode lhe dar um TÔNICO BÔNUS\\nse você concluir as PROVAÇÕES DO PROTETOR!\\n\\nConclua todas as Provações e volte\\na um JARDIM DAS COLETORAS\\npara receber o TÔNICO PROTETOR MESTRE!"}
+{"sid": 3526, "pt": "\\nComo recompensa por concluir as PROVAÇÕES DO PROTETOR,\\nTenenbaum acrescentou o TÔNICO PROTETOR MESTRE\\naos Jardins das Coletoras do Covil de Minerva!\\n\\nCom o Tônico, Coletar com uma\\nIrmãzinha leva o DOBRO DO TEMPO,\\nmas rende o DOBRO DE ADÃO!"}
+{"sid": 3527, "pt": "\\nVocê encontrou o LANÇA-ARPÕES APRIMORADO!\\n\\nO APRIMORAMENTO DE ACELERAÇÃO aumenta a velocidade do arpão\\ne reduz o TEMPO ENTRE DISPAROS."}
+{"sid": 3528, "pt": "\\nVocê encontrou o LASER IÔNICO APRIMORADO!\\n\\nO APRIMORAMENTO DE INTENSIDADE aumenta o DANO\\ndo feixe do Laser iônico."}
+{"sid": 3529, "pt": "\\nVocê encontrou a ESPINGARDA APRIMORADA!\\n\\nO APRIMORAMENTO DE CAPACIDADE permite disparar\\nSEIS CARTUCHOS sem recarregar."}
+{"sid": 3530, "pt": "\\nVocê encontrou a METRALHADORA APRIMORADA!\\n\\nO aprimoramento de DANO faz cada bala atingir com mais força\\ne o de REDUÇÃO DE RECUO mantém o cano\\nfirme enquanto você atira."}
+{"sid": 3531, "pt": "\\nVocê encontrou o LANÇA-GRANADAS APRIMORADO!\\n\\nO aprimoramento de IMUNIDADE A DANO desvia o dano\\ndos SEUS PRÓPRIOS foguetes!"}
+{"sid": 3532, "pt": "\\nVocê encontrou a BROCA APRIMORADA!\\n\\nA Broca está TOTALMENTE APRIMORADA,\\ncom mais DANO, melhor CONSUMO DE COMBUSTÍVEL\\ne capaz de DESVIAR PROJÉTEIS INIMIGOS enquanto gira!"}
+{"sid": 3533, "pt": "\\nVocê encontrou a PISTOLA DE REBITES APRIMORADA!\\n\\nA CAPACIDADE DO CARREGADOR e o DANO foram aumentados!"}
+{"sid": 3534, "pt": "\\nAs Irmãzinhas que você resgatou deixaram um PRESENTE para você!\\n\\nPegue-o no JARDIM DAS COLETORAS."}
+{"sid": 3535, "pt": "Você também pode usar PRIMEIROS SOCORROS no MENU RADIAL."}
+{"sid": 3536, "pt": "Sua EVA está BAIXA. Pressione <img src=Button_X> num MENU RADIAL para usar um Hipo de EVA."}
+{"sid": 3537, "pt": "Você também pode usar HIPOS DE EVA no MENU RADIAL."}
+{"sid": 3538, "pt": "Pressione e segure <Mapping=OpenWeaponMenu> para exibir o MENU RADIAL DE ARMAS."}
+{"sid": 3539, "pt": "\\n\\nSegure <Mapping=OpenWeaponMenu> para exibir o MENU RADIAL DE ARMAS.\\n\\nEste menu pausa o jogo e permite trocar de arma imediatamente."}
+{"sid": 3540, "pt": "Use <Mapping=NextPlasmid> para alternar para o PRÓXIMO PLASMÍDEO."}
+{"sid": 3541, "pt": "Solte <Mapping=UseActiveAbility> até a metade para mover o OBJETO QUE VOCÊ SEGURA para a sua frente como ESCUDO."}
+{"sid": 3542, "pt": "''Precisa de uma carga?\\nLigue-se com o Raio Elétrico!'' \\n- Anúncio"}
+{"sid": 3543, "pt": "''Mal consegui descer vivo, mas aqui está, \\n e é real. Rapture.'' \\n- Mark Meltzer"}

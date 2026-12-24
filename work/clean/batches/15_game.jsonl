@@ -1,0 +1,565 @@
+{"sid": 2940, "en": "I guess sometimes a cloud of lead just ain't enough. Today I signed for a shipment of those new bot models from McClendon: one variety tosses lightning bolts, and the other fires a swarm of rockets. I understand we got some sensitive info bouncing around the mainframe - but, brother! Have these guys ever heard o' overkill?", "where": "shockgame [subtitlemanagerdlc] subtitles", "speaker": "Christopher di Remo"}
+{"sid": 2941, "en": "Christopher di Remo", "where": "shockgame [subtitlemanagerdlc] subtitles.Speaker"}
+{"sid": 2942, "en": "Some of the boys in the code pit whipped up a real doozy of an entertainment: monitor screen hooked into a sort of... tiny airplane cockpit, yeah? And that's swell because what shows up onscreen is an X - that's you - and bunch of Os, like a Spitfire surrounded by a squadron of Jap Zeroes.", "where": "shockgame [subtitlemanagerdlc] subtitles", "speaker": "Johan Nordhagen"}
+{"sid": 2943, "en": "Johan Nordhagen", "where": "shockgame [subtitlemanagerdlc] subtitles.Speaker"}
+{"sid": 2944, "en": "You fly your little X around and shoot'em down one after the other. Wahl caught us at it one night, called it a waste of time. I dunno. On balance, ain't it better to change what's on a screen than just to stare at it?", "where": "shockgame [subtitlemanagerdlc] subtitles", "speaker": "Johan Nordhagen"}
+{"sid": 2945, "en": "Robotic Little Sisters... Robotic Little Sisters! (hic!) Sure, Mr. Ryan, we'll take that contract. Suuuuuuure, yeah, we'll front all the R 'n' D costs, noooo problem.\\nAn', an' when the Big Daddies IGNORE the lil' robot girls in all your fancy field...(hic)... field tests... ahh, hell, what're we gonna do with a full production run of these useless things?", "where": "shockgame [subtitlemanagerdlc] subtitles", "speaker": "Jack McClendon"}
+{"sid": 2946, "en": "Jack McClendon", "where": "shockgame [subtitlemanagerdlc] subtitles.Speaker"}
+{"sid": 2947, "en": "I lived through the Blitz, Pearl - and the fall of Rapture.\\nThey took my memory, my voice - everything that made me a man. But nothing ever scared me so much as saying goodbye.", "where": "shockgame [subtitlemanagerdlc] subtitles", "speaker": "C.M. Porter"}
+{"sid": 2948, "en": "I wanted to save you. I couldn't resist trying to bring you back, the only way I knew how.\\nBut you didn't want that - I know it now. And I think I'm finally ready... to let you go your way.", "where": "shockgame [subtitlemanagerdlc] subtitles", "speaker": "C.M. Porter"}
+{"sid": 2949, "en": "I stand here, with the sun on my face... and it's almost like I can feel you smiling.\\nGoodbye, Pearl. I love you more than I've got words for.\\n\\n-Milton", "where": "shockgame [subtitlemanagerdlc] subtitles", "speaker": "C.M. Porter"}
+{"sid": 2950, "en": "Rapture\\n\\n1969", "where": "shockgame [subtitlemanagerdlc] subtitles"}
+{"sid": 2951, "en": "Some Time Later...", "where": "shockgame [subtitlemanagerdlc] subtitles"}
+{"sid": 2953, "en": "This ammo should not be used aside from shocking fluid ammos", "where": "shockgame [traceelectricityammo] description"}
+{"sid": 2954, "en": "SHOULDNOTBESEEN", "where": "shockgame [traceelectricityammo] friendlyname"}
+{"sid": 2955, "en": "Use <Mapping=LookStick> to LOOK around.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2956, "en": "Use <img src=key_MouseBase> to LOOK around.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 2957, "en": "Use <Mapping=MoveStick> to MOVE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2958, "en": "Use <Mapping=MoveForward> <Mapping=StrafeLeft> <Mapping=MoveBackward> and <Mapping=StrafeRight> to MOVE.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 2959, "en": "Press <Mapping=Duck> to CROUCH.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2963, "en": "Press <img src=Button_Y> to JUMP over obstacles.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2964, "en": "Press <Mapping=Jump> to JUMP over obstacles.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 2965, "en": "You cannot use WEAPONS or PLASMIDS underwater.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2966, "en": "Press <img src=Button_Dpad_Right> to use a FIRST AID KIT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2967, "en": "Press <Mapping=ConsumeMedHypo> to use a FIRST AID KIT.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 2968, "en": "You are WOUNDED! Find a FIRST AID KIT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2970, "en": "You are out of EVE. Find an EVE HYPO!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2971, "en": "You are LOW on EVE. Restore it by using an EVE HYPO.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2972, "en": "EVE Hypos are used AUTOMATICALLY when you run out of EVE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2973, "en": "You are LOW on EVE. EVE Hypos are used AUTOMATICALLY when you run out.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2975, "en": "Find an EVE HYPO to power your PLASMIDS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2976, "en": "You got a FIRST AID kit. When hurt, press <img src=Button_Dpad_Right> to HEAL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2977, "en": "You got a FIRST AID kit. When hurt, press <Mapping=ConsumeMedHypo> to HEAL.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 2978, "en": "You got an EVE HYPO. When you run out of EVE, you will automatically USE a hypo to restore it.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2981, "en": "You can't carry any more of this item.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2982, "en": "Some human weapons are TOO SMALL to use.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2983, "en": "Ammo scavenged from weapon.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2991, "en": "EVE GAINED from soda.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2992, "en": "EVE GAINED from fresh water.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2993, "en": "HEALTH GAINED from canned beans.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2994, "en": "HEALTH GAINED from canned fruit.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2995, "en": "HEALTH and EVE GAINED from Cure-All Elixer.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2996, "en": "HEALTH GAINED from potted meat.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2997, "en": "HEALTH GAINED from sardines.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2998, "en": "EVE GAINED from aspirin.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 2999, "en": "HEALTH GAINED from vitamins.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3000, "en": "Spend your MONEY on AMMO and supplies at a VENDING machine.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3001, "en": "You are low on health but wealthy.\\nBuy some FIRST AID at a VENDING machine.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3002, "en": "You are low on EVE but wealthy.\\nBuy some EVE HYPOS at a VENDING machine.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3003, "en": "You are low on AMMO but wealthy.\\nBuy some AMMO at a VENDING machine.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3004, "en": "You can HACK Vending Machines for cheaper prices.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3005, "en": "Press <Mapping=BeginFiring> to FIRE a weapon.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3006, "en": "Press <Mapping=Fire> to FIRE a weapon.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3007, "en": "Tap <Mapping=OpenWeaponMenu> to cycle to your NEXT WEAPON.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3008, "en": "Use <Mapping=MouseWheelDownPressed> to cycle to your NEXT WEAPON.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3009, "en": "Press <img src=Button_X> to RELOAD your weapon.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3010, "en": "Press <Mapping=HandleReload> to RELOAD your weapon.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3011, "en": "You are out of AMMO! (press <Mapping=OpenWeaponMenu> for NEXT WEAPON)", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3012, "en": "You are out of AMMO! (use <Mapping=MouseWheelDownPressed> for NEXT WEAPON)", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3013, "en": "Use <img src=Button_DPad> to CHANGE AMMO TYPE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3014, "en": "Press <Mapping=AmmoSelectionUp> to CHANGE AMMO TYPE.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3015, "en": "Press <Mapping=ZoomCycle> to ZOOM your current weapon.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3017, "en": "You have a large amount of ALTERNATE AMMO for this weapon. Use <img src=Button_DPad> to switch ammo types.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3018, "en": "You have a large amount of ALTERNATE AMMO for this weapon. Use <Mapping=AmmoSelectionUp> to switch ammo types.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3019, "en": "Press <img src=Button_B> for a quick GUN BUTT attack.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3020, "en": "Press <Mapping=GunButtAndDash> for a quick GUN BUTT attack.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3021, "en": "Upgrade your weapons at a POWER TO THE PEOPLE station.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3022, "en": "\\nYou got SPECIAL AMMO!\\n\\nPress <img src=Button_DPad> to CHANGE AMMO type.\\n\\nSpecial ammo has a variety of added effects and functions.  Pick the right ammo for the right enemy!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3023, "en": "\\nYou got SPECIAL AMMO!\\n\\nPress <Mapping=AmmoSelectionUp> to CHANGE AMMO type.\\n\\nSpecial ammo has a variety of added effects and functions.  Pick the right ammo for the right enemy!", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3024, "en": "You got the DRILL.\\n\\nPRESS <Mapping=BeginFiring> for a powerful SWING.\\n\\n Press and HOLD <Mapping=BeginFiring> to SPIN the drill for continual damage.  This uses FUEL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3025, "en": "You got the DRILL.\\n\\nPRESS <Mapping=Fire> for a powerful SWING.\\n\\n Press and HOLD <Mapping=Fire> to SPIN the drill for continual damage.  This uses FUEL.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3026, "en": "Press and hold <Mapping=BeginFiring> to SPIN the drill. Spinning the drill uses FUEL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3027, "en": "Press and hold <Mapping=Fire> to SPIN the drill. Spinning the drill uses FUEL.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3028, "en": "Tap <Mapping=BeginFiring> to SWING the drill.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3029, "en": "Tap <Mapping=Fire> to SWING the drill.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3030, "en": "Press <img src=Button_B> to PUSH BACK enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3031, "en": "Press <Mapping=GunButtAndDash> to PUSH BACK enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3032, "en": "The DRILL has RUN OUT of FUEL. TAP <Mapping=BeginFiring> for a SWING attack.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3033, "en": "The DRILL has RUN OUT of FUEL. TAP <Mapping=Fire> for a SWING attack.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3034, "en": "The DRILL is LOW on FUEL. Find more FUEL to power the DRILL SPIN.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3035, "en": "The DRILL is OUT of FUEL. FIND or PURCHASE more at a VENDING MACHINE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3036, "en": "Using DRILL DASH consumes FUEL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3037, "en": "\\nPress <img src=Button_B> while holding <Mapping=BeginFiring> to do a DRILL DASH.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3038, "en": "\\nPress <Mapping=GunButtAndDash> while holding <Mapping=Fire> to do a DRILL DASH.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3039, "en": "Press <img src=Button_B> while using the DRILL to do a DRILL DASH.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3040, "en": "Press <Mapping=GunButtAndDash> while using the DRILL to do a DRILL DASH.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3041, "en": "\\n\\n\\nPress <img src=Button_B> while holding <Mapping=BeginFiring> to do a DRILL DASH.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3042, "en": "\\n\\n\\nPress <Mapping=GunButtAndDash> while holding <Mapping=Fire> to do a DRILL DASH.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3043, "en": "The DRILL SPIN can now STOP BULLETS and REFLECT PROJECTILES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3044, "en": "The DRILL is LESS EFFECTIVE against ARMORED TARGETS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3045, "en": "You got the RIVET GUN. Press <Mapping=BeginFiring> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3046, "en": "You got the RIVET GUN. Press <Mapping=Fire> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3047, "en": "Heavy Rivet Ammo does EXTRA DAMAGE to all targets.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3048, "en": "Use Heavy Rivet Ammo against ARMORED TARGETS and tougher enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3049, "en": "Use Trap Rivet Ammo to place TRAPS onto floors, walls and objects.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3050, "en": "Trap Rivet Ammo can be used to shoot TRAPS onto floors, walls and objects.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3051, "en": "Don't shoot TRAP RIVETS directly at enemies.\\nFire them at floors and walls to set TRAPS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3052, "en": "Use TRAP RIVETS on floors and walls to set traps for your pursuers!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3053, "en": "Repeated shots from the RIVET GUN may now cause them to catch FIRE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3054, "en": "You got the MACHINE GUN. Press <Mapping=BeginFiring> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3055, "en": "You got the MACHINE GUN. Press <Mapping=Fire> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3056, "en": "Anti-Personnel Rounds do extra damage against unarmored targets.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3057, "en": "Armor-Piercing Rounds do extra damage against armored targets.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3058, "en": "Machine Gun rounds now BOUNCE off of HARD SURFACES\\nand AROUND CORNERS!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3059, "en": "You got the SHOTGUN. Press <Mapping=BeginFiring> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3060, "en": "You got the SHOTGUN. Press <Mapping=Fire> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3061, "en": "Phosphorus Buck Shotgun Ammo sticks to targets, causing fiery EXPLOSIONS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3062, "en": "Solid Slug Shotgun Ammo does ANTI-PERSONNEL damage and PENETRATES multiple soft targets.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3063, "en": "Each attack from the Shotgun now has a chance\\nto SHOCK enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3064, "en": "You got the SPEARGUN. Press <Mapping=BeginFiring> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3065, "en": "You got the SPEARGUN. Press <Mapping=Fire> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3066, "en": "Trap Spear Ammo deploys electrified TRIPWIRES from any surface.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3067, "en": "Rocket Spear Ammo attaches to targets and propels them with great force before EXPLODING.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3068, "en": "You can recover SPEARS from CORPSES and WALLS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3069, "en": "All SPEARS now shoot much faster.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3070, "en": "TRAP SPEARS can be moved using TELEKINESIS or destroyed by attacking them directly.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3071, "en": "You got the LAUNCHER. Press <Mapping=BeginFiring> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3072, "en": "You got the LAUNCHER. Press <Mapping=Fire> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3073, "en": "Heat-Seeking Rocket Ammo homes in on moving targets.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3074, "en": "Proximity Mine Ammo sets explosive traps that detonate when enemies walk near.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3075, "en": "Projectiles fired from your launcher will now FRAGMENT for additional secondary explosions.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3076, "en": "\\n\\nYou got the HACK TOOL.\\n\\nPress <Mapping=BeginFiring> to fire it at MACHINES to subvert them to your side.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3077, "en": "\\n\\nYou got the HACK TOOL.\\n\\nPress <Mapping=Fire> to fire it at MACHINES to subvert them to your side.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3078, "en": "\\n\\nTo HACK a machine, press <img src=Button_A> to stop the needle on a GREEN section of the meter to advance. WHITE will give you a nasty SHOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3079, "en": "\\n\\nTo HACK a machine, press <Mapping=Use> to stop the needle on a GREEN section of the meter to advance. WHITE will give you a nasty SHOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3080, "en": "\\n\\nTo HACK a machine, press <img src=Button_A> to stop the needle on a GREEN section of the meter to advance.\\nRED will set off an ALARM.\\nWHITE will give you a nasty SHOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3081, "en": "\\n\\nTo HACK a machine, press <Mapping=Use> to stop the needle on a GREEN section of the meter to advance.\\nRED will set off an ALARM.\\nWHITE will give you a nasty SHOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3082, "en": "\\n\\nTo HACK a machine, press <img src=Button_A> to stop the needle on a GREEN section of the meter to advance. \\nHitting the BLUE sections will award a BONUS.\\nRED will set off an ALARM.\\nWHITE will give you a nasty SHOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3083, "en": "\\n\\nTo HACK a machine, press <Mapping=Use> to stop the needle on a GREEN section of the meter to advance. \\nHitting the BLUE sections will award a BONUS.\\nRED will set off an ALARM.\\nWHITE will give you a nasty SHOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3084, "en": "\\n\\nLanding the needle in a BLUE section during a HACK will award a BONUS.\\nEach MACHINE gives a different BONUS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3085, "en": "Don't WASTE Hack Ammo - use it on NON-FRIENDLY MACHINES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3086, "en": "Sometimes you can RECOVER missed HACK AMMO\\n from WALLS and OBJECTS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3087, "en": "Auto Hack Darts INSTANTLY HACK any machines from a distance.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3088, "en": "Mini-Turret Ammo is used with the HACK TOOL to deploy friendly TURRETS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3089, "en": "\\n\\nYou got the RESEARCH  CAMERA.\\n\\nPress <Mapping=BeginFiring> while focused on an enemy to START RESEARCH on a target.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3090, "en": "\\n\\nYou got the RESEARCH  CAMERA.\\n\\nPress <Mapping=Fire> while focused on an enemy to START RESEARCH on a target.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3091, "en": "You got the ION LASER. Hold <Mapping=BeginFiring> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3092, "en": "You got the ION LASER. Hold <Mapping=Fire> to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3093, "en": "Ion Laser Thermal Cells light enemies and objects on FIRE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3094, "en": "You got ION LASER BURST AMMO!\\n\\nHold <Mapping=BeginFiring> to CHARGE UP\\n\\nRelease <Mapping=BeginFiring> when FULLY CHARGED to unleash\\na devastating BURST ATTACK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3095, "en": "You got ION LASER BURST AMMO!\\n\\nHold <Mapping=Fire> to CHARGE UP\\n\\nRelease <Mapping=Fire> when FULLY CHARGED to unleash\\na devastating BURST ATTACK.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3096, "en": "Burst Cells are only effective when fully CHARGED! Hold <Mapping=BeginFiring> to charge up, then release to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3097, "en": "Burst Cells are only effective when fully CHARGED! Hold <Mapping=Fire> to charge up, then release to fire.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3098, "en": "Use Ion Laser Thermal Ammo to light enemies and objects on FIRE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3099, "en": "Charge up Ion Laser Burst Ammo! Release when fully charged to unleash a massive burst of damage.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3100, "en": "Press <Mapping=OpenAbilityMenu> for NEXT PLASMID.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3101, "en": "Press <Mapping=NextPlasmid> for NEXT PLASMID.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3102, "en": "If your plasmids are losing effectiveness against tougher opponents, buy the improved versions from a GATHERER'S GARDEN.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3103, "en": "SWAP out your currently equipped PLASMIDS and TONICS at a GENE BANK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3104, "en": "WARNING: you have EMPTY Gene Tonic Slots! Equip your tonics at a GENE BANK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3105, "en": "WARNING: You have an EMPTY SLOT that you could put\\na PLASMID into! Equip your Plasmids at a GENE BANK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3106, "en": "WARNING: You have an EMPTY SLOT that you could put\\na GENE TONIC into.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3107, "en": "\\n\\nPress and hold <Mapping=UseActiveAbility> to GRAB objects with TELEKINESIS.\\n\\nRelease <Mapping=UseActiveAbility> to THROW them.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3108, "en": "Press and hold <Mapping=AltFire> to GRAB objects with TELEKINESIS.\\n\\nRelease <Mapping=AltFire> to THROW them.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3109, "en": "Press and hold <Mapping=UseActiveAbility> to CATCH objects thrown at you.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3110, "en": "Press and hold <Mapping=AltFire> to CATCH objects thrown at you.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3111, "en": "Press <img src=Button_X> to DROP objects held with TELEKINESIS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3112, "en": "Press <Mapping=HandleReload> to DROP objects held with TELEKINESIS.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3113, "en": "Throwing objects with Telekinesis 2 does EXTRA DAMAGE!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3114, "en": "You can pick up LIVING SPLICERS and other objects with Telekinesis 3.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3115, "en": "Press and hold <Mapping=UseActiveAbility> to GRAB small objects with TELEKINESIS, then release to THROW.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3116, "en": "Press and hold <Mapping=AltFire> to GRAB small objects with TELEKINESIS, then release to THROW.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3117, "en": "TRAP SPEARS can be disarmed using TELEKINESIS, or detonated with explosives.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3118, "en": "Press <Mapping=UseActiveAbility> to SCOUT. \\nYour consciousness is projected away from your PHYSICAL BODY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3119, "en": "Press <Mapping=AltFire> to SCOUT. \\nYour consciousness is projected away from your PHYSICAL BODY.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3120, "en": "SCOUT 2 allows you to HACK machines.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3121, "en": "You are SCOUTING. SPLICERS can't see you, but you can still use a PLASMID to get the drop on them.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3122, "en": "You can now HACK MACHINES while Scouting by approaching them and PRESSING <img src=Button_X>.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3123, "en": "You can now HACK MACHINES while Scouting by approaching them and PRESSING <Mapping=HandleReload>.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3124, "en": "Press <img src=Button_B> to RETURN to your BODY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3125, "en": "Press <Mapping=ExitScout> to RETURN to your BODY.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3126, "en": "You have RETURNED to your BODY because it was ATTACKED! Make sure you are HIDDEN before SCOUTING.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3127, "en": "You are going TOO FAR from your BODY. If you go further, you will be FORCED back to your BODY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3128, "en": "You have Scouted TOO FAR and are being FORCED BACK to your BODY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3129, "en": "You automatically RETURN to your BODY after using Plasmids. Upgrades to SCOUT will allow you to use MORE Plasmids while Scouting.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3130, "en": "Press <img src=Button_B> to stop Scouting and return to your body.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3131, "en": "Press <Mapping=ExitScout> to stop Scouting and return to your body.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3132, "en": "Press <Mapping=UseActiveAbility> to create a DECOY. Enemies will attack it instead of you!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3133, "en": "Press <Mapping=AltFire> to create a DECOY. Enemies will attack it instead of you!", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3134, "en": "Enemies now take damage when attacking your DECOY!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3135, "en": "You now RECEIVE HEALTH when an enemy attacks your DECOY!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3136, "en": "You've GAINED HEALTH from DECOY 3.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3137, "en": "Press <Mapping=UseActiveAbility> to fire a bolt of ELECTRICITY from your hand!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3138, "en": "Press <Mapping=AltFire> to fire a bolt of ELECTRICITY from your hand!", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3139, "en": "Press and hold <Mapping=UseActiveAbility> then release to shock multiple enemies with CHAIN LIGHTNING!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3140, "en": "Press and hold <Mapping=AltFire> then release to shock multiple enemies with CHAIN LIGHTNING!", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3141, "en": "Press and hold <Mapping=UseActiveAbility> for a continuous ELECTRICAL STORM!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3142, "en": "Press and hold <Mapping=AltFire> for a continuous ELECTRICAL STORM!", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3143, "en": "Press and hold <Mapping=UseActiveAbility> then release for a burst of CHAIN LIGHTNING.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3144, "en": "Press and hold <Mapping=AltFire> then release for a burst of CHAIN LIGHTNING.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3145, "en": "Press and hold <Mapping=UseActiveAbility> to charge up a LIGHTNING STORM.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3146, "en": "Press and hold <Mapping=AltFire> to charge up a LIGHTNING STORM.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3147, "en": "The enemy is already SHOCKED.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3148, "en": "Use ELECTRO BOLT on the door SWITCH to OPEN it.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3149, "en": "The ELECTRO BOLT has UNLOCKED the door.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3150, "en": "Press <Mapping=UseActiveAbility> to fire an ELECTRO BOLT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3151, "en": "Press <Mapping=AltFire> to fire an ELECTRO BOLT.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3152, "en": "Use ELECTRO BOLT to STUN enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3153, "en": "ELECTRO BOLT will STUN but do no DAMAGE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3154, "en": "Hit WATER with ELECTRO BOLT to FRY anyone in it!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3155, "en": "Hit a SHOCKED ENEMY with a MELEE ATTACK for CRITICAL DAMAGE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3156, "en": "SHOCK MACHINES with ELECTRO BOLT to DISABLE them temporarily.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3159, "en": "Press <Mapping=UseActiveAbility> to freeze enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3160, "en": "Press <Mapping=AltFire> to freeze enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3161, "en": "Press and hold <Mapping=UseActiveAbility> then release to encase enemies in an ICE BLOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3162, "en": "Press and hold <Mapping=AltFire> then release to encase enemies in an ICE BLOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3163, "en": "Press and hold <Mapping=UseActiveAbility> for a continuous ICICLE ASSAULT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3164, "en": "Press and hold <Mapping=AltFire> for a continuous ICICLE ASSAULT.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3166, "en": "SHATTER frozen enemies quickly, before they THAW.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3167, "en": "The enemy is already FROZEN.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3168, "en": "Press and hold <Mapping=UseActiveAbility> then release to encase enemies in ICE BLOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3169, "en": "Press and hold <Mapping=AltFire> then release to encase enemies in ICE BLOCK.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3170, "en": "Enemies that are encased in an ICE BLOCK are FROZEN LONGER and EASIER TO SHATTER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3171, "en": "Shattered ICE BLOCKS leave behind LOOT and FREEZE nearby ENEMIES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3172, "en": "ICE BLOCKS can be GRABBED with ADVANCED TELEKINESIS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3173, "en": "Press <Mapping=UseActiveAbility> to set enemies and objects ON FIRE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3174, "en": "Press <Mapping=AltFire> to set enemies and objects ON FIRE.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3175, "en": "Press and hold <Mapping=UseActiveAbility> then release to cause an explosive FIRE BOMB.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3176, "en": "Press and hold <Mapping=AltFire> then release to cause an explosive FIRE BOMB.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3177, "en": "Press and hold <Mapping=UseActiveAbility> for a continuous ERUPTION of fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3178, "en": "Press and hold <Mapping=AltFire> for a continuous ERUPTION of fire.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3179, "en": "Enemies set ON FIRE take CONTINUAL DAMAGE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3180, "en": "Press and hold <Mapping=UseActiveAbility> for a continuous ERUPTION of flames.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3181, "en": "Press and hold <Mapping=AltFire> for a continuous ERUPTION of flames.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3182, "en": "Use INCINERATE to melt ICE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3184, "en": "Press <Mapping=UseActiveAbility> to place a trap on the ground.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3185, "en": "Press <Mapping=AltFire> to place a trap on the ground.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3186, "en": "Equip another Plasmid and fire it at a TRAP to CHARGE it with that Plasmid.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3187, "en": "Press <Mapping=UseActiveAbility> to place a trap on the ground, walls, or ceiling.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3188, "en": "Press <Mapping=AltFire> to place a trap on the ground, walls, or ceiling.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3189, "en": "You can CHARGE your TRAPS with other PLASMIDS by equipping that Plasmid firing at it.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3190, "en": "CYCLONE TRAPS throw enemies into the air and damage them.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3191, "en": "TELEKINESIS TRAPS lift enemies into the air, leaving them HELPLESS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3192, "en": "ELECTRIC TRAPS will SHOCK enemies that walk over them.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3193, "en": "FIRE TRAPS will set enemies ON FIRE and throw them in the air.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3194, "en": "ICE TRAPS will FREEZE ENEMIES and throw them in the air.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3195, "en": "SWARM TRAPS will summon a SWARM when triggered.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3196, "en": "HYPNOTIZE TRAPS will CONFUSE enemies that trigger them.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3197, "en": "SECURITY TRAPS will tag enemies with SECURITY COMMAND.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3198, "en": "DOUBLE TRAPS do INCREASED DAMAGE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3199, "en": "Press <Mapping=UseActiveAbility> to HYPNOTIZE enemies, causing them to fight each other.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3200, "en": "Press <Mapping=AltFire> to HYPNOTIZE enemies, causing them to fight each other.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3201, "en": "Press <Mapping=UseActiveAbility>to HYPNOTIZE enemies, causing them to fight each other.\\n\\nPress and hold <Mapping=UseActiveAbility> then release to BEFRIEND smaller Splicers to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3202, "en": "Press <Mapping=AltFire> to HYPNOTIZE enemies, causing them to fight each other.\\n\\nPress and hold <Mapping=AltFire> then release to BEFRIEND smaller Splicers to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3203, "en": "Press and hold <Mapping=UseActiveAbility> then release to BEFRIEND smaller Splicers to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3204, "en": "Press and hold <Mapping=AltFire> then release to BEFRIEND smaller Splicers to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3205, "en": "Press <Mapping=UseActiveAbility>to HYPNOTIZE enemies, causing them to fight each other.\\n\\nHold <Mapping=UseActiveAbility> then release to BEFRIEND any Splicer or Big Daddy to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3206, "en": "Press <Mapping=AltFire> to HYPNOTIZE enemies, causing them to fight each other.\\n\\nHold <Mapping=AltFire> then release to BEFRIEND any Splicer or Big Daddy to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3207, "en": "Press and hold <Mapping=UseActiveAbility> then release to BEFRIEND any Splicer or Big Daddy to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3208, "en": "Press and hold <Mapping=AltFire> then release to BEFRIEND any Splicer or Big Daddy to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3209, "en": "Press and hold <Mapping=UseActiveAbility> then release to BEFRIEND all Splicers and Big Daddies to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3210, "en": "Press and hold <Mapping=AltFire> then release to BEFRIEND all Splicers and Big Daddies to fight on your side.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3211, "en": "DON'T Hypnotize SOLITARY enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3212, "en": "Target already HYPNOTIZED.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3213, "en": "Use HYPNOTIZE on ENEMIES to get them to FIGHT EACH OTHER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3214, "en": "This ENEMY will now FIGHT for YOU for a LIMITED TIME.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3215, "en": "You can only BEFRIEND smaller, living ENEMIES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3216, "en": "You CANNOT befriend HOSTILE Big Daddies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3217, "en": "This ENEMY is ALREADY befriended.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3218, "en": "Your BEFRIENDED enemy has died.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3219, "en": "DON'T ATTACK befriended enemies. They will TURN ON YOU.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3220, "en": "You can only befriend ONE enemy at a time.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3221, "en": "Press <Mapping=UseActiveAbility> to COMMAND security.\\n\\nFire at a surface to DISTRACT enemy security or WAYPOINT your own Bots.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3222, "en": "Press <Mapping=AltFire> to COMMAND security.\\n\\nFire at a surface to DISTRACT enemy security or WAYPOINT your own Bots.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3223, "en": "Press and hold <Mapping=UseActiveAbility> to SUMMON a SECURITY BOT without setting of an alarm.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3224, "en": "Press and hold <Mapping=AltFire> to SUMMON a SECURITY BOT without setting of an alarm.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3225, "en": "Press and hold <Mapping=UseActiveAbility> to SUMMON an UPGRADED security bot.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3226, "en": "Press and hold <Mapping=AltFire> to SUMMON an UPGRADED security bot.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3227, "en": "Use SECURITY COMMAND to DISTRACT bots, cameras and turrets.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3228, "en": "Press and hold <Mapping=UseActiveAbility> to SUMMON a FRIENDLY SECURITY BOT without setting off an alarm.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3229, "en": "Press and hold <Mapping=AltFire> to SUMMON a FRIENDLY SECURITY BOT without setting off an alarm.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3230, "en": "A friendly SECURITY BOT has been SUMMONED.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3231, "en": "A much stronger friendly SECURITY BOT has been SUMMONED.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3232, "en": "You cannot control more than TWO BOTS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3233, "en": "ENEMIES tagged with SECURITY COMMAND will become targets for SECURITY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3234, "en": "Enemy MACHINES tagged with SECURITY COMMAND are temporarily BLIND.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3235, "en": "SECURITY COMMAND had NO EFFECT on LONE MACHINES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3236, "en": "Use SECURITY COMMAND on enemies to cause CAMERAS and TURRETS to target them!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3237, "en": "Press <Mapping=UseActiveAbility> to release an INSECT SWARM to seek out and attack nearby enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3238, "en": "Press <Mapping=AltFire> to release an INSECT SWARM to seek out and attack nearby enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3239, "en": "Press <Mapping=UseActiveAbility> to release an INSECT SWARM.\\n\\nThe swarm will spread out to attack multiple enemies!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3240, "en": "Press <Mapping=AltFire> to release an INSECT SWARM.\\n\\nThe swarm will spread out to attack multiple enemies!", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3241, "en": "Press <Mapping=UseActiveAbility> to release an INSECT SWARM.\\n\\nEnemies killed by the swarm will become a SWARM BOMB.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3242, "en": "Press <Mapping=AltFire> to release an INSECT SWARM.\\n\\nEnemies killed by the swarm will become a SWARM BOMB.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3243, "en": "Press <Mapping=UseActiveAbility>to SUMMON ELEANOR to fight with you.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3244, "en": "Press <Mapping=AltFire> to SUMMON ELEANOR to fight with you.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3245, "en": "ELEANOR will only fight with you for a LIMITED TIME.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3246, "en": "Press <Mapping=UseActiveAbility> to throw a Gravity Well polyp.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3247, "en": "Press <Mapping=AltFire> to throw a Gravity Well polyp.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3248, "en": "Press and hold <Mapping=UseActiveAbility> then release to place a proximity-triggered Gravity Well mine.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3249, "en": "Press and hold <Mapping=AltFire> then release to place a proximity-triggered Gravity Well mine.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3250, "en": "Your Gravity Well now splashes enemies with BURNING ACID when it explodes!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3251, "en": "Press and hold <Mapping=UseActiveAbility> then release to throw a Gravity Well PROXIMITY MINE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3252, "en": "Press and hold <Mapping=AltFire> then release to throw a Gravity Well PROXIMITY MINE.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3253, "en": "This BIG DADDY does not have a LITTLE SISTER.\\nCheck before ATTACKING.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3254, "en": "You need to defeat the BIG DADDY before you can deal with the LITTLE SISTER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3255, "en": "You can only ADOPT or HARVEST the LITTLE SISTER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3256, "en": "Your Little Sister can GATHER ADAM \\nfrom a glowing ADAM corpse.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3257, "en": "You can only GATHER ADAM from glowing corpses.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3258, "en": "Use your Little Sister to Gather ADAM from a corpse, or find a VENT to drop her off.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3259, "en": "Find a GLOWING CORPSE to gather ADAM with your LITTLE SISTER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3260, "en": "Press and hold <img src=Button_X> to get your LITTLE SISTER\\n to lead you to a GLOWING CORPSE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3261, "en": "Press and hold <Mapping=HandleReload> to get your LITTLE SISTER\\n to lead you to a GLOWING CORPSE.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3262, "en": "Press and hold <img src=Button_X> to get your LITTLE SISTER\\n to lead you to a VENT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3263, "en": "Press and hold <Mapping=HandleReload> to get your LITTLE SISTER\\n to lead you to a VENT.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3264, "en": "This Little Sister can't GATHER anymore. Press and hold <img src=Button_X> to find a VENT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3265, "en": "This Little Sister can't GATHER anymore. Press and hold <Mapping=HandleReload> to find a VENT.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3266, "en": "Splicers are coming! DEFEND your Little Sister!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3267, "en": "Your Little Sister has given you some ADAM.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3268, "en": "Your Little Sister is being attacked by a Splicer! Defend her!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3269, "en": "Your LITTLE SISTER is done GATHERING. Pick her up to continue.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3270, "en": "You're leaving your Little Sister behind! Pick her up!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3271, "en": "Your Little Sister stopped gathering and came to the Vita-Chamber. Pick her up before you continue.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3272, "en": "You are going TOO FAR from your Little Sister. If you continue, she will STOP GATHERING.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3273, "en": "You have gone TOO FAR from your Little Sister, and she has STOPPED GATHERING. Head back and pick her up.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3274, "en": "You ALREADY HAVE an adopted Little Sister.\\n\\nYou have to DEAL WITH HER before you can adopt another.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3275, "en": "\\n\\nYou have ADOPTED a new LITTLE SISTER.\\n\\nPress and HOLD <img src=Button_X> to ask her to lead you to a ADAM-FILLED CORPSE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3276, "en": "\\n\\nYou have ADOPTED a new LITTLE SISTER.\\n\\nPress and HOLD <Mapping=HandleReload> to ask her to lead you to a ADAM-FILLED CORPSE.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3277, "en": "\\nYou have ADOPTED a new LITTLE SISTER.\\n\\nShe can lead you to ADAM FILLED CORPSES around Rapture\\n\\nIf you can keep her safe while she GATHERS, you will get ADAM to spend on PLASMIDS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3278, "en": "You can ADOPT this Little Sister and GATHER ADAM, or you can HARVEST her for a large amount of ADAM immediately. She will NOT SURVIVE the harvest process.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3279, "en": "Bringing a Little Sister to a VENT allows you to CHOOSE whether to RESCUE or HARVEST her.\\n\\nIf you harvest her, you get MAXIMUM ADAM to spend on Plasmids, but she will NOT SURVIVE the process. If you RESCUE her, you get LESS ADAM, but the girl will be cured.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3280, "en": "\\n\\nYour Little Sister will GATHER ADAM for you, but it takes time and ATTRACTS SPLICERS.\\n\\nKeep the Splicers away from her so that she can complete her task.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3281, "en": "You are ABANDONING your Little Sister! Head back and defend her! If you go any further, she will STOP GATHERING.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3282, "en": "You have moved TOO FAR from your Little Sister. She has STOPPED GATHERING. Go back and pick her up.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3283, "en": "You have died while your Little Sister was GATHERING ADAM. Your Little Sister is waiting outside the Vita-Chamber.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3284, "en": "PICK UP your LITTLE SISTER after exiting the VITA-CHAMBER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3285, "en": "Don't forget to PICK UP the LITTLE SISTER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3286, "en": "\\n\\n\\nYou cannot take your Little Sister UNDERWATER. Find a VENT to DEAL WITH HER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3287, "en": "\\n\\nYou cannot leave with your Little Sister! \\nFind a VENT to deal with her.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3288, "en": "\\n\\nYou have taken control of a LITTLE SISTER.\\nYou can now USE VENTS and GATHER ADAM from bodies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3289, "en": "\\n\\nThere is a LITTLE SISTER ahead.  To get the ADAM, you must deal with her BIG DADDY first.\\n\\nHe will NOT ATTACK until you do, but be prepared for a DIFFICULT FIGHT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3290, "en": "You can find the locations of LITTLE SISTERS by checking your MAP.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3291, "en": "LITTLE SISTERS gather ADAM\\nfrom CORPSES.\\n\\nPress <img src=Button_X> to place your Little Sister\\non the corpse.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3292, "en": "LITTLE SISTERS gather ADAM\\nfrom CORPSES.\\n\\nPress <Mapping=HandleReload> to place your Little Sister\\non the corpse.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3293, "en": "Your LITTLE SISTER cannot get everywhere\\non her own.\\n\\nPress <img src=Button_X> to PICK HER UP.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3294, "en": "Your LITTLE SISTER cannot get everywhere\\non her own.\\n\\nPress <Mapping=HandleReload> to PICK HER UP.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3295, "en": "The Little Sister is HEALING her Big Daddy.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3296, "en": "You have run out of TONIC SLOTS and will have to store or replace a TONIC.\\n\\nStored Tonics can be re-equipped at any GENE BANK throughout the city.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3297, "en": "Spend ADAM at a GATHERER'S GARDEN for NEW ABILITIES and UPGRADES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3298, "en": "You need to GET MORE ADAM by dealing with Little Sisters.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3300, "en": "You have not RESCUED or HARVESTED any Little Sisters in this level.\\n\\nYou need ADAM from them to become more powerful! Once you leave, you will not be able to return!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3301, "en": "You have not RESCUED or HARVESTED all the LITTLE SISTERS in this level.\\n\\nYou need ADAM from them to become more powerful. It will be very DIFFICULT to survive without getting more ADAM!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3304, "en": "\\n\\n\\nCongratulations!\\n\\nYou have found your first REWARD from the Little Ones for SAVING LITTLE SISTERS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3305, "en": "RESCUING or HARVESTING Little Sisters angers the BIG SISTERS.\\n\\nAfter a certain number, one of them will always come and HUNT YOU DOWN.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3306, "en": "The next Little Sister you HARVEST or SAVE\\nwill cause a BIG SISTER to appear\\nand HUNT YOU DOWN.\\n\\nOnce you deal with the next Little Sister\\nbe prepared to FIGHT FOR YOUR LIFE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3307, "en": "A BIG SISTER is coming for you.  Get ready for a fight.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3308, "en": "A BIG SISTER is almost here.  Prepare yourself!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3309, "en": "The BIG SISTER is still afoot, and angry with you.  Get ready.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3310, "en": "You have gained some ADAM from defeating a BIG SISTER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3311, "en": "Search the defeated BIG SISTER for ADAM.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3312, "en": "A BIG SISTER will hunt you relentlessly until you DEFEAT HER. Stand and fight!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3313, "en": "BEWARE! BIG SISTERS can DRAIN ADAM from Splicers to HEAL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3314, "en": "BEWARE! A splicer is trying to HEAL at a HEALTH STATION!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3315, "en": "A SPLICER has HEALED at a HEALTH STATION.\\nHACK them to turn them into TRAPS!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3316, "en": "The HACKED health station POISONED the splicer who tried to use it!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3317, "en": "The ARROW at the top of the screen will point the way to your current GOAL.\\nYou can turn it off from the OPTIONS MENU.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3318, "en": "The ARROW at the top of the screen will point the way to your current GOAL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3319, "en": "Press <img src=Button_Back> to check your active GOAL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3320, "en": "Press <Mapping=ShowHelp> to check your active GOAL.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3321, "en": "Press and hold <img src=Button_Back> to get a hint if you are stuck.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3322, "en": "Press and hold <Mapping=ShowHelp> to get a hint if you are stuck.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3324, "en": "\\nYou have a MULTI-PART GOAL.\\n\\nPress <Mapping=ShowHelp> and go to the GOAL tab to see all parts of the goal and switch which one is ACTIVE.\\n\\nThe ARROW and MAP will\\nguide you to your ACTIVE goal.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3327, "en": "ALARM activated! SECURITY BOTS will come for you while it is on!\\n\\nFind a BOT SHUTDOWN PANEL to turn off the ALARM.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3330, "en": "HACK enemy BOTS to make them attack your enemies!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3331, "en": "HACK enemy CAMERAS to send BOTS against your enemies!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3332, "en": "A FRIENDLY ALARM has been set off by a HACKED CAMERA.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3333, "en": "FIRE the HACK TOOL at the DOOR CONTROL panel to unlock this door.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3334, "en": "You are out of HACK DARTS. You can still hack by pressing <img src=Button_x> when near a machine.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3335, "en": "You are out of HACK DARTS. You can still hack by pressing <Mapping=HandleReload> when near a machine.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3336, "en": "You can also PROXIMITY HACK by approaching a machine and pressing <img src=Button_x>.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3337, "en": "You can also PROXIMITY HACK by approaching a machine and pressing <Mapping=HackHarvestAndExitScout>.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3338, "en": "Stopping the needle in the BLUE zone will give you a machine-specific BONUS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3339, "en": "You can FREEZE machines with WINTER BLAST to slow down the Hacking Meter.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3340, "en": "You can install TONICS to make HACKING easier.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3341, "en": "You can spend money to BUYOUT a hack.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3342, "en": "You can use AUTO-HACK DARTS to hack any machine INSTANTLY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3343, "en": "This machine is already HACKED.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3344, "en": "HACK DARTS are only effective on MACHINES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3345, "en": "You have only a limited number of needle BOUNCES before the machine SHORTS OUT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3346, "en": "HACK BONUS: Turret DAMAGE upgraded.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3347, "en": "HACK BONUS: Longer FRIENDLY ALARMS from this Security camera.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3348, "en": "HACK BONUS: The health station has dropped a FIRST AID KIT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3349, "en": "HACK BONUS: The vending machine has dropped a FREE item.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3350, "en": "HACK BONUS: Extra CASH.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3351, "en": "HACK BONUS: Security BOT DAMAGE upgraded.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3352, "en": "You CANNOT HACK more bots until the current ones are DISABLED or DESTROYED.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3353, "en": "Use the RESEARCH CAMERA on enemies BEFORE ATTACKING\\n them to unlock combat bonuses and new abilities.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3354, "en": "Use PLASMIDS and WEAPONS during RESEARCH\\nto unlock REWARDS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3355, "en": "Use the RESEARCH CAMERA to unlock damage bonuses against tougher enemies.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3356, "en": "You cannot research Little Sisters.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3357, "en": "Research on DEAD ENEMIES awards minimal progress.\\n Find a LIVE ENEMY for quicker RESEARCH PROGRESS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3358, "en": "Use a variety of PLASMIDS, WEAPONS, and\\n COMBINATIONS for speedier RESEARCH PROGRESS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3359, "en": "You can only RESEARCH each target ONCE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3361, "en": "Press <Mapping=PauseGame> to SAVE your game.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3362, "en": "Use ELECTRO BOLT on the SPARKING SWITCH.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3363, "en": "You need to find the correct KEYCODE to open this door.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3364, "en": "You entered the WRONG KEYCODE. You need to find the correct keycode to OPEN this door.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3365, "en": "If you die, you will be REVIVED at a Vita-Chamber.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3366, "en": "\\nYou have DIED.\\n\\nYou are being REVIVED at a Vita-Chamber.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3367, "en": "\\nYou have DIED.\\nYou are being REVIVED at a Vita-Chamber.\\nYour LITTLE SISTER will be waiting for you OUTSIDE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3369, "en": "Press <Mapping=ShowHelp> to check your MAP and get hints for your ACTIVE GOAL.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3371, "en": "\\nYou got an OPTIONAL GOAL.\\n\\nYou can review your GOALS by pressing <Mapping=ShowHelp>\\nand going to the GOALS tab.\\n\\nIf you want to pursue another GOAL,\\nyou can set it to be ACTIVE on the GOALS tab.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3372, "en": "Change your difficulty setting at any time in the OPTION MENU.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3373, "en": "You can TURN OFF the ARROW at the top of the screen. Press <img src=Button_Start> to access the OPTIONS MENU.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3374, "en": "You can TURN OFF the ARROW at the top of the screen. Press <Mapping=PauseGame> to access the OPTIONS MENU.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3375, "en": "\\nWarning!\\nYou're about to leave this level.  Make sure you've done everything you want here before proceeding past this point.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3377, "en": "You can override a hack with money, or use auto-hack ammo.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3378, "en": "Throw HYPNOTIC POLYPS at enemies to ENRAGE them.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3379, "en": "You have an unread diary. Press <img src=Button_Start> to play it.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3380, "en": "You have an unread diary. Press <Mapping=Use> to play it.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3381, "en": "CHOOSE whether to RESCUE the Little Sister\\nor HARVEST her.\\n\\nIf you harvest her, you get MAXIMUM ADAM to spend on plasmids, but she will NOT SURVIVE the process.\\n\\nIf you rescue her, you get LESS ADAM, but the Little Sisters may make it\\nWORTH YOUR WHILE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3389, "en": "Press <Mapping=BeginFiring> to SWING your DRILL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3390, "en": "Press <Mapping=Fire> to SWING your DRILL.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3391, "en": "Press <Mapping=BeginFiring> to smash the CORAL blocking the DOOR.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3392, "en": "Press <Mapping=Fire> to smash the CORAL blocking the DOOR.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3393, "en": "Press and hold <Mapping=BeginFiring> for a continuous DRILL ATTACK. Spinning the drill uses FUEL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3394, "en": "Press and hold <Mapping=Fire> for a continuous DRILL ATTACK. Spinning the drill uses FUEL.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3395, "en": "Look for KEYCODES to locked doors.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3396, "en": "Pick up the PLASMID VIAL to gain new ABILITIES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3397, "en": "Head to the PLASMID THERAPIES wing to find a PLASMID.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3398, "en": "You have run out of EVE. Find an EVE DISPENSER to recharge your genetic abilities.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3399, "en": "SHOCK an enemy with <Mapping=UseActiveAbility> then quickly ATTACK for CRITICAL DAMAGE!\\n\\n Shock'em and clock'em!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3400, "en": "SHOCK an enemy with <Mapping=AltFire> then quickly ATTACK for CRITICAL DAMAGE!\\n\\n Shock'em and clock'em!", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3401, "en": "Use Electro Bolt on the POOL ROOM GENERATOR to restore power to the area.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3402, "en": "Press <Mapping=UseActiveAbility> to SHOCK the GENERATOR using Electro Bolt.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3403, "en": "Press <Mapping=AltFire> to SHOCK the GENERATOR using Electro Bolt.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3404, "en": "SHOCK a pool of water to FRY any enemies caught standing in it!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3405, "en": "Pick up the RIVET GUN that is wedged under the door leading out of the BRIDGE COURTYARD.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3406, "en": "The BIG SISTER has fled through DEMETER'S BANQUET HALL. Follow her!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3407, "en": "Pick up the HACK TOOL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3408, "en": "If you are WOUNDED, find a HEALTH STATION.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3409, "en": "Spend your MONEY at a VENDING machine.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3410, "en": "Find a way to OPEN the door with TELEKINESIS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3411, "en": "Use TELEKINESIS to remove the PIPE blocking the GEARS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3412, "en": "TRAP RIVETS will NEVER fire against you.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3413, "en": "Use TRAP RIVETS to help defeat SOFIA LAMB'S splicers.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3414, "en": "Stock up at a VENDING MACHINE before facing the BIG DADDY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3415, "en": "Use TELEKINESIS to throw EXPLOSIVE BARRELS at the BIG DADDY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3416, "en": "Use ELECTROBOLT to shock the BIG DADDY when he moves through water.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3417, "en": "Press <Mapping=BeginFiring> to fire the HACK TOOL at a hackable object.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3418, "en": "Press <Mapping=Fire> to fire the HACK TOOL at a hackable object.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3419, "en": "CAMERAS will set off an ALARM if they see you.  Avoid the red light.\\n\\nFIRE your HACK TOOL to make them your ALLY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3420, "en": "Only the Little Sister knows where to find the bodies she needs.\\n\\nLook around until you find a GLOWING CORPSE. ", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3421, "en": "There is a TURRET ahead! \\n\\n HACK this TURRET to make it your ALLY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3422, "en": "Sinclair: I see you've run out of hacking ammo.  I've sent some more to you. \\n\\n Open the PNEUMO TUBE nearby, there is more ammo for you in there.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3423, "en": "Sinclair: I see you've run out of Eve.  I've sent some more to you. \\n\\n Open the PNEUMO TUBE near the frozen door, there is more Eve for you in there.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3424, "en": "Use Trap Rivet Ammo to place TRAPS for the splicers before setting down the little sister to gather.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3425, "en": "You achieved Brute Splicer research\\nTIER 1!\\n\\nYou are now STRONGER\\nand your MELEE ATTACKS do more DAMAGE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3426, "en": "You have found the code for the door: 1919", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3427, "en": "\\n\\nYou CANNOT ACTIVATE the pump while carrying a LITTLE SISTER. Take her to a VENT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3428, "en": "You are about to exit the level. Make sure you have finished everything you wanted to do before activating the switch", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3429, "en": "YOU HAVE SOME TIME TO PREPARE FOR A FIGHT", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3430, "en": "THE FIGHT IS STARTING!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3431, "en": "This is Gil Alexander, speaking to you from the past. I've fitted this gate with security measures that will keep out the riff raff. Use this recording of my password to gain access: Fishy Fishy", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3432, "en": "DESTROY HACK MODULES to remove Gil's hold on security. \\nThese are found on BOT SHUTDOWN MACHINES", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3433, "en": "Remember that you can \\nuse BOT SHUTDOWN MACHINES to disable alarms.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3434, "en": "\\n\\n\\nSecurity Tower code: 2673", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3435, "en": "Security system: Prisoner processing initiated. Safety timer engaged. Please wait for door access.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3436, "en": "Security system: Safety timer expired. Please proceed.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3437, "en": "Pick up the ELECTRO BOLT Plasmid.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3438, "en": "Shock the GENERATOR to restore power.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3439, "en": "Press <img src=Button_Back> to view your GOAL and the MAP.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3440, "en": "Press <Mapping=ShowHelp> to view your GOAL and the MAP.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3441, "en": "Restoring the POWER has opened a new DOOR.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3442, "en": "Pick up the RIVET GUN from the center of the BRIDGE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3443, "en": "You need $5 to OPEN this DOOR.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3444, "en": "Follow the BIG SISTER to the Demeter's Banquet Hall.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3445, "en": "Use the HACK TOOL on the DOOR CONTROL PANEL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3446, "en": "Find TELEKINESIS to unblock the DOOR GEARS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3447, "en": "Use TELEKINESIS to unblock the DOOR GEARS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3448, "en": "Press and Hold <Mapping=UseActiveAbility> to PULL the PIPE from the DOOR GEARS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3449, "en": "Press and Hold <Mapping=AltFire> to PULL the PIPE from the DOOR GEARS.", "where": "shockgame [trainingmessagemanager] trainingmessages.TextPC"}
+{"sid": 3450, "en": "Head to the ELEVATOR.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3451, "en": "Press the BUTTON on the ticket booth to signal TENENBAUM", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3452, "en": "Press the SWITCH inside the TRAIN to leave the area.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3453, "en": "Pick up the TICKET to the park from the MANAGER'S DESK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3454, "en": "Use the TICKET at the PARK ENTRANCE to open the park.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3455, "en": "Find the GATHERER'S GARDEN in the HALL OF THE FUTURE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3456, "en": "Use INCINERATE on the FROZEN train bulkhead.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3457, "en": "Enter the PAWN SHOP through the hole in the ROOF.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3458, "en": "Use the RESEARCH CAMERA on the SPLICER outside.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3459, "en": "Look for a BRUTE SPLICER outside the LIMBO ROOM.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3460, "en": "Use the DRILL DASH to enter the SINCLAIR DELUXE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3461, "en": "Look for a HIDDEN SWITCH behind the POSTER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3462, "en": "SEARCH Daniel Wales for the KEYCODE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3463, "en": "SEARCH Simon Wales for the KEY to the PUMP STATION.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3464, "en": "Approach the BOOTH in the TRAINSTATION to talk to STANLEY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3465, "en": "Look for a BIG DADDY in LAMB'S GARDEN.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3466, "en": "Look for a BIG DADDY in the J. FISCHER GALLERY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3467, "en": "Look for a BIG DADDY in the TRITON THEATER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3468, "en": "You must RESOLVE your FIRST Little Sister at a VENT before you can deal with a SECOND.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3469, "en": "Press the SWITCH to enter FONTAINE FUTURISTICS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3470, "en": "Pick up the LOG to get GIL'S PASSWORD.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3471, "en": "Use the VOICE PASSWORD to gain entry.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3472, "en": "Destroy Gil's SIGNAL RELAYS attacked to BOT SHUTDOWN PANELS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3473, "en": "SEARCH the Warden to find the OVERRIDE KEY.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3474, "en": "Look for an ADAM SOURCE in the PEDIATRIC WARD.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3475, "en": "Press the SWITCH to SIGNAL Eleanor", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3476, "en": "Shoot both LARGE PIPES to FLOOD the room.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3477, "en": "\\n\\nYour Little Sister is being attacked by a Splicer! Defend her!\\n Protect your Little Sister so your ADAM MULTIPLIER does not decrease.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3478, "en": "\\n\\n\\nThe goal of the Protector Trials is to gather as much ADAM as you can with the weapons and plasmids provided.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3479, "en": "The goal of the Protector Trials is to gather as much ADAM as you can with the weapons and plasmids provided.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3480, "en": "\\n\\n\\nTake your LITTLE SISTER to the nearby CORPSE so that she can begin gathering ADAM.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3481, "en": "Take your LITTLE SISTER to the nearby CORPSE so that she can begin gathering ADAM.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3482, "en": "\\n\\nThe goal of the Protector Trials is to gather as much ADAM as you can with the weapons and plasmids provided.\\n\\nTake your LITTLE SISTER to the nearby CORPSE so that she can begin gathering ADAM.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3483, "en": "\\n\\n\\nProtect your Little Sister from the SPLICER ONSLAUGHT to complete the TRIAL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3484, "en": "Protect your Little Sister from the SPLICER ONSLAUGHT to complete the TRIAL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3485, "en": "\\nProtect your Little Sister from the SPLICER ONSLAUGHT to complete the TRIAL.\\n\\nThe longer your Little Sister gathers ADAM without being disturbed by SPLICERS, the more ADAM she will gather every second.\\n\\n A MULTIPLIER will appear to indicate how quickly she is gathering.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3486, "en": "\\n\\nThe longer your Little Sister gathers ADAM without being disturbed by SPLICERS, the more ADAM she will gather every second.\\n\\n A MULTIPLIER will appear to indicate how quickly she is gathering.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3487, "en": "The longer your Little Sister gathers ADAM without being disturbed by SPLICERS, the more ADAM she will gather every second.\\n\\n A MULTIPLIER will appear to indicate how quickly she is gathering.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3488, "en": "\\n\\nYou automatically collect MONEY each time an enemy DIES.\\n\\nSpend your money at the VENDING MACHINES for more AMMO, EVE and FIRST AID KITS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3489, "en": "You automatically collect MONEY each time an enemy DIES.\\n\\nSpend your money at the VENDING MACHINES for more AMMO, EVE and FIRST AID KITS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3490, "en": "\\n\\n\\nUse your HACK TOOL to hack machines like TURRETS and HEALTH STATIONS.\\n\\n Friendly TURRETS will fire on ENEMIES, and hacked HEALTH STATIONS will poison ENEMIES who try to use them.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3491, "en": "Use your HACK TOOL to hack machines like TURRETS and HEALTH STATIONS.\\n\\n Friendly TURRETS will fire on ENEMIES, and hacked HEALTH STATIONS will poison ENEMIES who try to use them.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3492, "en": "\\n\\n\\nSpecial Challenge:\\nDuring this trial, you will not be awarded any MONEY for killing SPLICERS. Use your resources wisely!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3493, "en": "During this trial, you will not be awarded MONEY for killing SPLICERS. Use your resources wisely!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3494, "en": "Watch out for the SECURITY CAMERA!\\nAVOID security cameras, DESTROY them, or HACK them to your side!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3495, "en": "Little Sisters can either be SAVED or HARVESTED.\\n\\nIf you HARVEST you get MAXIMUM ADAM, but the girl will not survive.\\n\\nReturning a Little Sister safely to a VENT\\nawards less ADAM, but Dr. Tenenbaum\\npromises VALUABLE REWARDS in return.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3496, "en": "You have been temporarily BLINDED! Look away when the Lancer uses his ION FLASH ATTACK.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3497, "en": "Destroy VACUUM BOTS to get valuable LOOT.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3498, "en": "Find the LIGHTING CONTROL to bring the lights back on in Minerva's Den.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3499, "en": "Search the EXECUTIVE WING for a HACK TOOL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3500, "en": "Fire the HACK TOOL at the DOOR CONTROL near Porter's office.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3501, "en": "Find the ELECTRO BOLT PLASMID to open the door into the AIR-TITE ARCHIVES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3502, "en": "Find the HACK TOOL to open the door into MCCLENDON ROBOTICS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3503, "en": "Use the CRANE CONTROLS in the control booth to move the machinery out of the way.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3504, "en": "Walk across the METAL BEAM to reach the ELECTRO BOLT PLASMID.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3505, "en": "Zap the SPARKING SWITCH with ELECTRO BOLT to open the door into the AIR-TITE ARCHIVES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3506, "en": "Go DOWNSTAIRS to get a shot at the DOOR CONTROL keeping you out of the AIR-TITE ARCHIVES WAREHOUSE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3507, "en": "Search the AIR-TITE ARCHIVES WAREHOUSE for the GRAVITY WELL PLASMID.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3508, "en": "Toss the GRAVITY WELL over the DIVIDER to pull out the RESISTORS, unlocking the DOOR.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3509, "en": "\\nToss the GRAVITY WELL PLASMID over the DIVIDER\\nto pull out the RESISTORS, unlocking the DOOR.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3510, "en": "Search the SEAFLOOR OUTSIDE to find a bathysphere SIGNAL BEACON.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3511, "en": "HACK the panel or DISLODGE the splicer to get the airlock operational.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3512, "en": "HACK the panel to return to Operations.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3513, "en": "Search WAHL'S OFFICE for CLUES.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3514, "en": "Examine the BOOKCASE in WAHL'S OFFICE to determine the KEYCODE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3515, "en": "Go through the HIDDEN DOOR in WAHL'S OFFICE. Hack the signal beacon using the MASTER INPUT CONSOLE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3516, "en": "Melt the ICE barring the way into CLIMATE CONTROL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3517, "en": "Melt the ICE covering the TURBINE CONTROLS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3518, "en": "Use the TURBINE CONTROLS to reset Climate Control and clear the way to COMPUTER CORE ACCESS.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3519, "en": "Head through the ACCESS SHAFTS as an alternate route to get to the COMPUTER CORE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3520, "en": "Use the CODE PRINTER in the CONTROL BOOTH to print out The Thinker's MACHINE CODE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3521, "en": "Search WAHL for the OVERRIDE KEY to unlock The Thinker.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3522, "en": "Use WAHL's OVERRIDE KEY to unlock the Thinker and resume printing the CODE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3523, "en": "Grab the printed CODE from the Thinker's PRINTER.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3524, "en": "Meet TENENBAUM and ESCAPE RAPTURE.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3525, "en": "\\nTenenbaum can provide you with a BONUS TONIC\\nif you complete the PROTECTOR TRIALS!\\n\\nComplete all of the Trials then return\\nto a GATHERER'S GARDEN\\nto receive the MASTER PROTECTOR TONIC!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3526, "en": "\\nAs a reward for completing the PROTECTOR TRIALS\\nTenenbaum has added the MASTER PROTECTOR TONIC\\nto Gatherer's Gardens in Minerva's Den!\\n\\nThe Tonic makes Gathering with a\\nLittle Sister take TWICE AS LONG\\nbut provide TWICE AS MUCH ADAM!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3527, "en": "\\nYou found the UPGRADED SPEARGUN!\\n\\nThe ACCELERATION UPGRADE increases spear velocity\\nand decreases REFIRE TIME.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3528, "en": "\\nYou found the UPGRADED ION LASER!\\n\\nThe INTENSITY UPGRADE increases the DAMAGE OUTPUT\\nof the Ion Laser's beam.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3529, "en": "\\nYou found the UPGRADED SHOTGUN!\\n\\nThe CLIP SIZE UPGRADE allows you to fire\\nSIX SHOTGUN SHELLS without reloading.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3530, "en": "\\nYou found the UPGRADED MACHINE GUN!\\n\\nThe DAMAGE upgrade makes each bullet hit harder\\nand the RECOIL REDUCTION upgrade keeps the barrel\\nsteady while you fire.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3531, "en": "\\nYou found the UPGRADED LAUNCHER!\\n\\nThe DAMAGE IMMUNITY upgrade deflects damage\\nfrom YOUR OWN rockets!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3532, "en": "\\nYou found the UPGRADED DRILL!\\n\\nThe Drill is FULLY UPGRADED,\\ngiving it increased DAMAGE, improved FUEL CONSUMPTION\\nand causing it to DEFLECT ENEMY PROJECTILES while it spins!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3533, "en": "\\nYou found the UPGRADED RIVET GUN!\\n\\nMAGAZINE SIZE and DAMAGE OUTPUT have been increased!", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3534, "en": "\\nThe Little Sisters you rescued have left you a PRESENT!\\n\\nRetrieve it from the GATHERER'S GARDEN.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3535, "en": "You can also apply FIRST AID from the RADIAL MENU.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3536, "en": "You are LOW on EVE. Press <img src=Button_X> in a RADIAL MENU to use anEVE Hypo.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3537, "en": "You can use also EVE HYPOS from the RADIAL MENU.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3538, "en": "Press and hold <Mapping=OpenWeaponMenu> to display the WEAPON RADIAL.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3539, "en": "\\n\\nHold <Mapping=OpenWeaponMenu> to display the WEAPON RADIAL.\\n\\nThis menu pauses the game and allows you to switch immediately between weapons.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3540, "en": "Use <Mapping=NextPlasmid> to cycle to your NEXT PLASMID.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3541, "en": "Release <Mapping=UseActiveAbility> halfway to move a HELD OBJECT in front of you as a SHIELD.", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 3542, "en": "''Need a little charge?\\nGet current with Electro Bolt!'' \\n- Advertisement", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3543, "en": "''Barely made it down alive, but here it is - \\n and it's real. Rapture.'' \\n- Mark Meltzer", "where": "shockgame [trainingmessagemanager] trainingtips"}

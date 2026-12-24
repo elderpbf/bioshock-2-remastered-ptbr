@@ -1,0 +1,715 @@
+{"sid": 3546, "pt": "Pressione <Mapping=ShowHelp> para ver seu OBJETIVO e o MAPA.\\nVocê também pode pedir uma DICA se estiver perdido."}
+{"sid": 3547, "pt": "Pressione <img src=Button_Dpad_Right> para usar um KIT DE PRIMEIROS SOCORROS quando estiver FERIDO."}
+{"sid": 3548, "pt": "Pressione <Mapping=ConsumeMedHypo> para usar um KIT DE PRIMEIROS SOCORROS quando estiver FERIDO."}
+{"sid": 3549, "pt": "PLASMÍDEOS consomem EVA a cada uso.\\nColete HIPOS DE EVA para restaurar a EVA automaticamente \\nquando ela acabar."}
+{"sid": 3550, "pt": "''Os ajudantes do laboratório estão começando a chamá-los de 'Paizões'... talvez haja algo de genial nisso. \\nPares unidos... ligados por um amor que mata.'' \\n - Gil Alexander"}
+{"sid": 3551, "pt": "''Quando se perde a inocência, ela se foi para sempre. \\nUma criança é o teste de todos nós.'' - Brigid Tenenbaum"}
+{"sid": 3552, "pt": "A SETA no alto da tela\\nindica o caminho até o seu OBJETIVO atual.\\nVocê pode desligá-la no MENU DE OPÇÕES."}
+{"sid": 3553, "pt": "Pressione <Mapping=ZoomCycle> para usar o zoom\\ncom armas de longo alcance."}
+{"sid": 3554, "pt": "Encurralado?\\nPressione <img src=Button_B> para atacar com uma rápida CORONHADA."}
+{"sid": 3555, "pt": "Encurralado?\\nPressione <Mapping=GunButtAndDash> para atacar com uma rápida CORONHADA."}
+{"sid": 3556, "pt": "Gaste dinheiro para se CURAR em qualquer ESTAÇÃO DE SAÚDE."}
+{"sid": 3557, "pt": "REVISTE inimigos caídos em busca de DINHEIRO e MUNIÇÃO."}
+{"sid": 3558, "pt": "DAR CHOQUE numa poça d'água\\nFRITA quem estiver nela!"}
+{"sid": 3560, "pt": "Comidas como REFRIGERANTE e BOLO são consumidas automaticamente\\ne restauram pequenas quantidades de Saúde e EVA."}
+{"sid": 3561, "pt": "Consumir ÁLCOOL restaura um pouco de SAÚDE,\\nmas gasta um pouco de EVA."}
+{"sid": 3562, "pt": "Quando a MUNIÇÃO estiver acabando, \\nlembre-se de usar seus PLASMÍDEOS."}
+{"sid": 3563, "pt": "''Rapture está mudando. Elo por elo, a grande \\ncorrente da indústria está sendo forjada de novo com uma nova forma de \\ncapital: ADÃO.'' - Andrew Ryan"}
+{"sid": 3564, "pt": "''Os pais traziam os filhos aqui para assustá-los \\ne afastá-los da superfície. Quando saíam... \\neles não queriam mais ver o sol.'' - Brigid Tenenbaum"}
+{"sid": 3565, "pt": "Pressione <img src=Button_back> para abrir o MENU DE AJUDA\\ncom várias dicas de jogo e informações sobre o mundo."}
+{"sid": 3566, "pt": "Pressione <Mapping=ShowHelp> para abrir o MENU DE AJUDA\\ncom várias dicas de jogo e informações sobre o mundo."}
+{"sid": 3567, "pt": "Hackeie máquinas à distância com a FERRAMENTA DE HACKEAR.\\nPressione <img src=Button_X> para hackear perto de uma máquina."}
+{"sid": 3568, "pt": "Hackeie máquinas à distância com a FERRAMENTA DE HACKEAR.\\nPressione <Mapping=HackHarvestAndExitScout> para hackear perto de uma máquina."}
+{"sid": 3569, "pt": "Quer partir pra briga?\\nO GOLPE DE BROCA é o seu ATAQUE CORPO A CORPO mais poderoso\\npara combate de perto!"}
+{"sid": 3570, "pt": "Não atire REBITES-ARMADILHA direto nos inimigos.\\nDispare-os em pisos e paredes para montar ARMADILHAS mortais."}
+{"sid": 3571, "pt": "HACKEAR não pausa o jogo.\\nContinue se movendo ou procure abrigo enquanto hackeia!"}
+{"sid": 3572, "pt": "HACKEIE uma ESTAÇÃO DE SAÚDE para reduzir seu CUSTO\\ne FERIR Enxertados que tentarem se curar nela!"}
+{"sid": 3573, "pt": "Todas as ARMAS de longo alcance aceitam três TIPOS DE MUNIÇÃO.\\nUse <img src=Button_DPad> para alternar entre eles."}
+{"sid": 3574, "pt": "Todas as ARMAS de longo alcance aceitam três TIPOS DE MUNIÇÃO.\\nUse <Mapping=AmmoSelectionUp> para alternar entre eles."}
+{"sid": 3575, "pt": "TÔNICOS GENÉTICOS deixam você mais forte\\ncom novas habilidades e características.\\nFazem efeito assim que são equipados."}
+{"sid": 3576, "pt": "Gaste seu DINHEIRO numa MÁQUINA DE VENDA para comprar MUNIÇÃO, KITS DE PRIMEIROS SOCORROS, HIPOS DE EVA e outros itens."}
+{"sid": 3577, "pt": "Estações PODER PARA O POVO permitem aprimorar\\n suas armas com carregadores maiores,\\nmais dano e muito mais!"}
+{"sid": 3578, "pt": "REVISTE os recipientes por toda Rapture para achar\\nMUNIÇÃO, DINHEIRO e outros SUPRIMENTOS úteis!"}
+{"sid": 3579, "pt": "RAIO ELÉTRICO desativa temporariamente \\nCÂMERAS, TORRETAS e BOTS."}
+{"sid": 3580, "pt": "Algumas portas só abrem se você\\nHACKEAR um PAINEL DE CONTROLE DA PORTA próximo."}
+{"sid": 3581, "pt": "HACKEIE uma CÂMERA de segurança para mandar BOTS contra os inimigos em vez de contra você!"}
+{"sid": 3582, "pt": "Munição ANTIPESSOAL causa\\nDANO EXTRA em Enxertados."}
+{"sid": 3583, "pt": "Você pode encerrar um ALARME DE SEGURANÇA\\nusando um PAINEL DE DESLIGAMENTO DE BOTS."}
+{"sid": 3584, "pt": "Quando a MUNIÇÃO estiver acabando, você sempre pode usar TELECINESIA para arremessar objetos e EXPLOSIVOS nos inimigos."}
+{"sid": 3585, "pt": "Você ainda pode usar PLASMÍDEOS enquanto recarrega sua ARMA."}
+{"sid": 3586, "pt": "ALARMES de segurança enviarão bots de segurança inimigos\\naté o CRONÔMETRO chegar a zero."}
+{"sid": 3587, "pt": "O FOGO pode se espalhar para objetos e inimigos próximos."}
+{"sid": 3588, "pt": "''Minha família morou na Hooverville de St. Louis em 32... \\ne o Beco dos Miseráveis é bem pior. Mas a Dra. Lamb se importa. \\nPra ela, a gente ainda é gente.'' - Grace Holloway"}
+{"sid": 3589, "pt": "''A sobrevivência do mais forte. Essa é a regra no Beco dos Miseráveis.\\nA única regra.''  - Leo Hartwig"}
+{"sid": 3590, "pt": "Você precisa de ADÃO para comprar\\n novos PLASMÍDEOS, TÔNICOS e APRIMORAMENTOS,\\nmas ele só pode ser obtido com as IRMÃZINHAS."}
+{"sid": 3591, "pt": "Mantenha pressionado <img src=Button_X> para sua IRMÃZINHA adotada\\nguiar você até o cadáver com ADÃO mais próximo."}
+{"sid": 3592, "pt": "Mantenha pressionado <Mapping=HandleReload> para sua IRMÃZINHA adotada\\nguiar você até o cadáver com ADÃO mais próximo."}
+{"sid": 3593, "pt": "HACKEIE os BOTS enviados durante um alarme de segurança\\npara que lutem por você!"}
+{"sid": 3594, "pt": "PAIZÕES são oponentes extremamente difíceis.\\nTente bolar um plano de ataque antes de enfrentar um."}
+{"sid": 3595, "pt": "Pare o ponteiro numa ZONA AZUL ao hackear \\npara ganhar um BÔNUS diferente de cada MÁQUINA."}
+{"sid": 3596, "pt": "TÔNICOS GENÉTICOS são equipados separadamente dos PLASMÍDEOS,\\nmas você pode equipar a combinação que quiser."}
+{"sid": 3597, "pt": "ADOTE uma IRMÃZINHA para coletar ADÃO\\ndos cadáveres espalhados por Rapture."}
+{"sid": 3598, "pt": "Gaste ADÃO num JARDIM DAS COLETORAS para melhorar sua saúde e EVA."}
+{"sid": 3599, "pt": "COFRES sempre guardam itens valiosos."}
+{"sid": 3600, "pt": "Uma IRMÃZONA pode vir atrás de você\\nsempre que você COLHER ou RESGATAR uma IRMÃZINHA."}
+{"sid": 3601, "pt": "ESTILHACE inimigos congelados causando muito dano\\na eles antes que DESCONGELEM."}
+{"sid": 3602, "pt": "Você pode RESGATAR uma IRMÃZINHA adotada\\nem qualquer um dos DUTOS especiais espalhados por Rapture."}
+{"sid": 3603, "pt": "HACKEIE uma TORRETA para que atire nos seus inimigos \\nem vez de atirar em você!"}
+{"sid": 3604, "pt": "Corra para uma ESTAÇÃO DE SAÚDE quando estiver ferido.\\nOs ENXERTADOS vão fazer o mesmo!"}
+{"sid": 3605, "pt": "Enxertados Colossos são mortais de perto.\\nMantenha distância!"}
+{"sid": 3606, "pt": "Pesquisar INIMIGOS MORTOS rende pouca Pesquisa.\\nPesquise os vivos para progredir mais rápido!"}
+{"sid": 3607, "pt": "Mantenha pressionado <img src=Button_Back> para receber uma DICA sobre seu OBJETIVO ATIVO."}
+{"sid": 3608, "pt": "Mantenha pressionado <Mapping=ShowHelp> para receber uma DICA sobre seu OBJETIVO ATIVO."}
+{"sid": 3610, "pt": "ARPÕES-ARMADILHA podem ser movidos com TELECINESIA ou destruídos atirando neles diretamente."}
+{"sid": 3611, "pt": "Munição PERFURANTE causa dano extra\\nem PAIZÕES, TORRETAS, CÂMERAS \\ne BOTS DE SEGURANÇA."}
+{"sid": 3613, "pt": "RAIO ELÉTRICO 2 pode atingir vários inimigos \\ncom RELÂMPAGO EM CADEIA. Aprimore hoje!"}
+{"sid": 3614, "pt": "Alterne estas DICAS manualmente pressionando <img src=Button_LB> ou <img src=Button_RB>."}
+{"sid": 3615, "pt": "Você só consegue ADÃO das IRMÃZINHAS\\nderrotando antes o PAIZÃO delas."}
+{"sid": 3616, "pt": "HACKEIE CÂMERAS e TORRETAS distantes com segurança\\nusando a FERRAMENTA DE HACKEAR."}
+{"sid": 3618, "pt": "''O Beco das Sereias é o tipo de lugar aonde você vai matar \\numa vontade da qual tem vergonha... mesmo numa cidade sem leis.''\\n- Augustus Sinclair"}
+{"sid": 3619, "pt": "''Por baixo do mito, 'Deus' é só um nome para nosso \\ndever moral com os outros. É esse impulso que \\nune a Família.'' - Dra. Sofia Lamb"}
+{"sid": 3620, "pt": "Escolha os genes certos para a missão!\\nTroque sua seleção de PLASMÍDEOS e TÔNICOS\\nem uma máquina do BANCO GENÉTICO."}
+{"sid": 3621, "pt": "Segurando <Mapping=Fire>, pressione <img src=Button_B> para fazer uma INVESTIDA COM BROCA."}
+{"sid": 3622, "pt": "Segurando <Mapping=Fire>, pressione <Mapping=GunButtAndDash> para fazer uma INVESTIDA COM BROCA."}
+{"sid": 3623, "pt": "Os Enxertados virão correndo quando você deixar\\numa IRMÃZINHA para COLETAR. Prepare-se antes\\ne use ARMADILHAS e a SEGURANÇA a seu favor!"}
+{"sid": 3624, "pt": "Use a CÂMERA DE PESQUISA nos inimigos antes de atacá-los\\n para liberar BÔNUS DE DANO, TÔNICOS GENÉTICOS e novas HABILIDADES."}
+{"sid": 3626, "pt": "Muitos PLASMÍDEOS APRIMORADOS podem ser CARREGADOS\\npara efeitos diferentes.\\nMantenha pressionado <Mapping=UseActiveAbility> para CARREGAR."}
+{"sid": 3627, "pt": "Muitos PLASMÍDEOS APRIMORADOS podem ser CARREGADOS\\npara efeitos diferentes.\\nMantenha pressionado <Mapping=AltFire> para CARREGAR."}
+{"sid": 3628, "pt": "Use o plasmídeo HIPNOTIZAR nos inimigos para fazê-los LUTAR entre si."}
+{"sid": 3629, "pt": "Pressione <img src=Button_back> para ver seu PROGRESSO DE PESQUISA\\natual e quais RECOMPENSAS estão por vir."}
+{"sid": 3630, "pt": "Pressione <Mapping=ShowHelp> para ver seu PROGRESSO DE PESQUISA\\natual e quais RECOMPENSAS estão por vir."}
+{"sid": 3631, "pt": "Há um número limitado de \\nestações PODER PARA O POVO.\\nEscolha bem os aprimoramentos das suas armas!"}
+{"sid": 3632, "pt": "Espaços submersos podem esconder LESMAS DE ADÃO."}
+{"sid": 3633, "pt": "Quando vem atrás de você, uma IRMÃZONA\\nvai caçá-lo sem trégua.\\nÉ preciso derrotá-la para avançar."}
+{"sid": 3634, "pt": "Encontre MUNIÇÃO RARA nas máquinas AMMO BANDITO."}
+{"sid": 3635, "pt": "DARDOS DE HACK AUTOMÁTICO podem ser disparados da FERRAMENTA DE HACKEAR\\npara hackear qualquer máquina na hora."}
+{"sid": 3636, "pt": "Uma IRMÃZONA derrotada sempre pode ser revistada em busca de ADÃO."}
+{"sid": 3637, "pt": "Pare o ponteiro numa ZONA AZUL\\nao hackear uma MÁQUINA DE VENDA para ganhar um item GRÁTIS.\\nProcure no compartimento abaixo para pegá-lo."}
+{"sid": 3638, "pt": "PLASMÍDEOS podem dar a você vários novos poderes\\n e habilidades. Visite um Jardim das Coletoras\\n para comprá-los ou aprimorá-los."}
+{"sid": 3639, "pt": "Cada IRMÃZINHA só pode coletar ADÃO duas vezes\\nantes de ser levada a um DUTO."}
+{"sid": 3640, "pt": "Se um inimigo estiver INVESTINDO, você pode interromper a investida\\ncom um rápido ATAQUE CORPO A CORPO antes que ele acerte."}
+{"sid": 3641, "pt": "Você só pode equipar um número limitado de\\nTÔNICOS e PLASMÍDEOS.\\nCompre mais ESPAÇOS para aumentá-lo."}
+{"sid": 3642, "pt": "Às vezes PAIZÕES andam pelos corredores de Rapture SOZINHOS.\\nVeja se têm uma IRMÃZINHA \\nantes de atacá-los."}
+{"sid": 3643, "pt": "Pressione <img src=Button_Back> para ver seu OBJETIVO ATIVO\\nna aba Objetivos."}
+{"sid": 3644, "pt": "Pressione <Mapping=ShowHelp> para ver seu OBJETIVO ATIVO\\nna aba Objetivos."}
+{"sid": 3645, "pt": "Enxertados Colossos resistem a ELETRICIDADE e FOGO.\\nAprimore seus plasmídeos num Jardim das Coletoras para aumentar o poder deles."}
+{"sid": 3646, "pt": "Use TELECINESIA para pegar objetos \\narremessados em você pelos inimigos."}
+{"sid": 3647, "pt": "COMPRE mais ESPAÇOS DE PLASMÍDEO num\\nJARDIM DAS COLETORAS para equipar mais plasmídeos."}
+{"sid": 3648, "pt": "Aprimore sua EVA num JARDIM DAS COLETORAS \\npara usar plasmídeos por mais tempo."}
+{"sid": 3649, "pt": "Você pode usar TELECINESIA para pegar\\n um inimigo congelado num BLOCO DE GELO."}
+{"sid": 3650, "pt": "Você pode equipar VÁRIOS TÔNICOS GENÉTICOS do mesmo tipo\\npara aumentar os efeitos."}
+{"sid": 3651, "pt": "Gaste ADÃO num Jardim das Coletoras\\n para aprimorar seus PLASMÍDEOS."}
+{"sid": 3652, "pt": "Pressione <img src=Button_Back> e vá para a aba MENSAGENS\\npara ouvir de novo MENSAGENS DE RÁDIO e DIÁRIOS EM ÁUDIO."}
+{"sid": 3653, "pt": "Pressione <Mapping=ShowHelp> e vá para a aba MENSAGENS\\npara ouvir de novo MENSAGENS DE RÁDIO e DIÁRIOS EM ÁUDIO."}
+{"sid": 3654, "pt": "COMPRE mais ESPAÇOS DE TÔNICO\\nnum JARDIM DAS COLETORAS para equipar\\nmais Tônicos genéticos ao mesmo tempo."}
+{"sid": 3655, "pt": "PLASMÍDEOS, TÔNICOS e APRIMORAMENTOS novinhos em folha\\npodem ser encontrados em cada Jardim das Coletoras.  Volte sempre para conferir!"}
+{"sid": 3656, "pt": "Use Hipnotizar 1 só num grupo de inimigos.\\nUm inimigo sozinho vai simplesmente atacar você!"}
+{"sid": 3658, "pt": "Muitos PLASMÍDEOS e APRIMORAMENTOS só estão à venda num Jardim das Coletoras."}
+{"sid": 3659, "pt": "''Poder para o Povo? Ora, já conheci o povo, amigo... \\ne é um bando de macacos pelados à solta.''\\n- Augustus Sinclair"}
+{"sid": 3660, "pt": "''Vou me enxertar com Batedor e depois descer pros \\nvestiários femininos do Resort Adônis!''\\n- Tommy Hanrahan"}
+{"sid": 3661, "pt": "Máquinas teimosas te irritando?\\nInstale TÔNICOS GENÉTICOS para facilitar o HACKEAMENTO."}
+{"sid": 3662, "pt": "Alguns TÔNICOS só podem ser obtidos por meio de PESQUISA."}
+{"sid": 3663, "pt": "ARMADILHA CICLONE 2 pode ser CARREGADA com outro\\nplasmídeo, como INCINERAR!, RAJADA INVERNAL\\n ou RAIO ELÉTRICO."}
+{"sid": 3664, "pt": "Faça as CÂMERAS de segurança trabalharem para você!\\nUse o plasmídeo COMANDO DE SEGURANÇA\\nou HACKEIE as câmeras em vez de só atirar nelas."}
+{"sid": 3665, "pt": "O TERCEIRO APRIMORAMENTO DE ARMA de cada arma traz novas\\n habilidades especiais, mas só se você já comprou os dois primeiros."}
+{"sid": 3666, "pt": "Use a munição MINITORRETA da Ferramenta de hackear\\n para defender uma área dos atacantes."}
+{"sid": 3667, "pt": "Maximize seu progresso de PESQUISA usando uma variedade de PLASMÍDEOS e ARMAS."}
+{"sid": 3668, "pt": "Gaste dinheiro para CONCLUIR um hack difícil\\npressionando <img src=Button_x> durante o hack."}
+{"sid": 3669, "pt": "Gaste dinheiro para CONCLUIR um hack difícil\\npressionando <Mapping=HackHarvestAndExitScout> durante o hack."}
+{"sid": 3670, "pt": "Você ganha ADÃO sempre que COLETA com uma Irmãzinha.\\nVocê pode COLETAR duas vezes com cada uma."}
+{"sid": 3671, "pt": "Carregue HIPNOTIZAR 2 até ficar VERDE \\npara fazer amizade com um inimigo.\\nInimigos que viram aliados lutam ao seu lado por tempo limitado!"}
+{"sid": 3673, "pt": "Mande BOTS, CÂMERAS e TORRETAS inimigos contra os seus\\nINIMIGOS com o plasmídeo COMANDO DE SEGURANÇA."}
+{"sid": 3674, "pt": "RAJADA INVERNAL 2 pode congelar inimigos num BLOCO DE GELO maciço.\\nBlocos de gelo sempre soltam itens e congelam inimigos próximos quando estilhaçados."}
+{"sid": 3675, "pt": "COMANDO DE SEGURANÇA 2 permite invocar\\nBOTS ALIADOS sem disparar o alarme."}
+{"sid": 3676, "pt": "O plasmídeo ENXAME DE INSETOS envia \\num ENXAME mortal de abelhas para procurar \\ne atacar inimigos distantes ou escondidos."}
+{"sid": 3677, "pt": "Use CHAMARIZ para distrair os inimigos,\\ndeixando-os vulneráveis a ataques!"}
+{"sid": 3678, "pt": "IRMÃZONAS podem se CURAR absorvendo ADÃO\\nde Enxertados vivos e mortos. Se vir uma fugindo, vá atrás dela antes que se CURE."}
+{"sid": 3679, "pt": "O LANÇA-ARPÕES é muito eficaz a longa distância,\\nprincipalmente se você mirar na cabeça!"}
+{"sid": 3681, "pt": "Enxertados Aranha podem ser CONGELADOS ou ELETRIZADOS\\nenquanto estão em paredes ou tetos."}
+{"sid": 3682, "pt": "Lance COMANDO DE SEGURANÇA em lugares ou alvos distantes\\npara mandar seus BOTS aliados na frente."}
+{"sid": 3685, "pt": "''Evolução é ganância e medo, moldados por \\numa seleção brutal. Não precisamos de demônios externos - \\no pecado original está nos genes.'' - Dra. Sofia Lamb"}
+{"sid": 3686, "pt": "''Mais força no braço, mais luz na razão: \\nFontaine é o futuro na palma da mão!''\\n- Jingle da Futurísticos Fontaine"}
+{"sid": 3687, "pt": "Use PLASMÍDEOS e ARMAS\\nem combinações criativas\\n para progredir mais rápido na PESQUISA."}
+{"sid": 3688, "pt": "Você pode CONGELAR algumas máquinas com RAJADA INVERNAL para deixar o PONTEIRO DO HACK mais lento."}
+{"sid": 3689, "pt": "O último APRIMORAMENTO DA BROCA permite REFLETIR\\nbalas e projéteis de volta nos atacantes."}
+{"sid": 3690, "pt": "Você pode interromper a investida dos Série Alfa\\ncom um ATAQUE CORPO A CORPO logo antes de eles acertarem."}
+{"sid": 3691, "pt": "Conclua a PESQUISA de inimigos duros\\npara obter BÔNUS DE COMBATE contra eles."}
+{"sid": 3692, "pt": "HACKEIE as Minitorretas do Rumbler ou use\\nCOMANDO DE SEGURANÇA para virá-las contra ele."}
+{"sid": 3693, "pt": "ARMADILHA CICLONE 3 permite colocar ARMADILHAS em paredes e tetos."}
+{"sid": 3694, "pt": "CHAMARIZ 2 devolve o dano \\naos inimigos que atacam o chamariz."}
+{"sid": 3695, "pt": "Impeça Enxertados Houdini de se TELEPORTAR\\nELETRIZANDO-OS ou CONGELANDO-OS."}
+{"sid": 3696, "pt": "''Na casa de ponta-cabeça, o porão fica lá no telhado, \\no sótão é o chão. Na casa de ponta-cabeça, \\no achado é perdido e o perdido é achado.'' \\n- Canção da Irmãzinha"}
+{"sid": 3697, "pt": "''Utopia não é um lugar, mas um povo. \\nExistirá no momento em que formos dignos de habitá-la.''\\n- Dra. Sofia Lamb"}
+{"sid": 3698, "pt": "''O amor é só uma substância química, qualquer que seja a origem. \\nNós lhe damos significado por escolha.'' - Eleanor Lamb"}
+{"sid": 3699, "pt": "''Quem faz negócios há tanto tempo quanto eu aprende a \\nescolher a marca lendo o sinal dos tempos.''\\n- Augustus Sinclair"}
+{"sid": 3700, "pt": "Telecinesia 3 permite pegar INIMIGOS VIVOS menores."}
+{"sid": 3701, "pt": "Batedor 2 permite HACKEAR máquinas com segurança durante o reconhecimento."}
+{"sid": 3702, "pt": "CHAMARIZ 3 causa dano aos inimigos atacantes\\ne o devolve a você como SAÚDE."}
+{"sid": 3703, "pt": "Inimigos mortos por ENXAME DE INSETOS 3 viram \\nBOMBAS DE ENXAME que soltam outro\\nenxame quando inimigos passam por perto."}
+{"sid": 3704, "pt": "Solte <Mapping=UseActiveAbility> só até a metade\\nenquanto segura um objeto com Telecinesia\\n para posicioná-lo diante da mira como escudo."}
+{"sid": 3705, "pt": "Mantenha pressionados <Mapping=AltFire> e <Mapping=TKShield>\\nenquanto segura um objeto com Telecinesia\\n para posicioná-lo diante da mira como escudo."}
+{"sid": 3706, "pt": "Gaste seu DINHEIRO numa MÁQUINA DE VENDA para comprar MUNIÇÃO, KITS DE PRIMEIROS SOCORROS e HIPOS DE EVA."}
+{"sid": 3707, "pt": "Enxertados Colossos resistem a ELETRICIDADE e FOGO."}
+{"sid": 3708, "pt": "Antes de deixar sua Irmãzinha para coletar, \\nfamiliarize-se com a área.\\n\\nEncontre máquinas de venda, abrigos ou outras coisas úteis \\nANTES de a ação começar."}
+{"sid": 3709, "pt": "ENXERTADOS também usam ESTAÇÕES DE SAÚDE!\\nHackeie-as, destrua-as ou simplesmente afaste os Enxertados."}
+{"sid": 3710, "pt": "Nas Provações do Protetor, sua Irmãzinha\\n coleta mais ADÃO quanto mais tempo você mantém os Enxertados LONGE dela.\\n Fique de olho no MULTIPLICADOR DE ADÃO enquanto ela coleta."}
+{"sid": 3711, "pt": "Resgate sua Irmãzinha depressa se ela for ATACADA por um ENXERTADO.\\nSeu MULTIPLICADOR DE ADÃO cairá se ela for ameaçada por muito tempo."}
+{"sid": 3712, "pt": "Não se preocupe em saquear cadáveres.\\n Nas Provações do Protetor, você ganha DINHEIRO automaticamente\\n por cada inimigo que matar."}
+{"sid": 3713, "pt": "Lembre-se de montar ARMADILHAS e DEFESAS\\n para se proteger de ondas de atacantes."}
+{"sid": 3714, "pt": "Nem toda MUNIÇÃO está à venda no Circo das Pechinchas.\\n Procure o Ammo Bandito para MUNIÇÃO mais especializada."}
+{"sid": 3715, "pt": "Destrua uma ESTAÇÃO DE SAÚDE\\ne ganhe um Kit de primeiros socorros grátis!"}
+{"sid": 3716, "pt": "Com a FERRAMENTA DE HACKEAR, hackeie MÁQUINAS DE VENDA para ter preços menores,\\nou TORRETAS para ajudar a combater inimigos."}
+{"sid": 3717, "pt": "Use COMANDO DE SEGURANÇA 2 ou 3\\npara invocar BOTS aliados."}
+{"sid": 3718, "pt": "Hackeie TORRETAS à distância\\ncom a FERRAMENTA DE HACKEAR."}
+{"sid": 3719, "pt": "Use a munição MINITORRETA da Ferramenta de hackear\\n para ajudar a defender uma área dos atacantes."}
+{"sid": 3720, "pt": "Se você começar com a munição MINITORRETA da Ferramenta de hackear,\\n pode comprar mais numa MÁQUINA DE VENDA Ammo Bandito."}
+{"sid": 3721, "pt": "Algumas Provações têm ARMAS e PLASMÍDEOS muito limitados.\\nPense em usar combinações que você nunca tentou!"}
+{"sid": 3722, "pt": "Use o plasmídeo HIPNOTIZAR para fazer os Enxertados LUTAREM entre si!"}
+{"sid": 3723, "pt": "CHAMARIZ 3 causa dano aos inimigos atacantes\\n e o devolve a você como SAÚDE!"}
+{"sid": 3724, "pt": "''O Sr. Ryan me contratou para construir um computador capaz de manter uma cidade inteira funcionando no horário: a Rede Interpretadora de Dados Operacionais de Rapture. O povo a chama de 'O Pensador', para abreviar.'' - C.M. Porter"}
+{"sid": 3725, "pt": "''A Robótica McClendon oferece aos seus clientes o que há de mais moderno em conveniência automatizada. Visite nosso Showroom de Robótica no Covil de Minerva e peça uma demonstração hoje mesmo!'' - Propaganda"}
+{"sid": 3726, "pt": "''Seus bens definem você. Não merecem ser protegidos? \\nOs Arquivos Air-Tite oferecem a escolha mais segura \\nque você pode fazer.'' - Propaganda"}
+{"sid": 3727, "pt": "''Rapture depende d'O Pensador todos os dias! Despachando trens para os passageiros, tornando as linhas de montagem mais eficientes,\\ne mantendo o ar puro!'' - Propaganda"}
+{"sid": 3728, "pt": "CARREGUE sua MUNIÇÃO DE CÉLULA EXPLOSIVA segurando <img src=Button_RT> antes de soltá-la num inimigo!"}
+{"sid": 3729, "pt": "CARREGUE sua MUNIÇÃO DE CÉLULA EXPLOSIVA segurando <Mapping=Fire> antes de soltá-la num inimigo!"}
+{"sid": 3730, "pt": "''No pouco tempo em que fui seu mestre, O Pensador me mostrou tanta coisa. Minha visão era... limitada, antes.'' - Reed Wahl"}
+{"sid": 3731, "pt": "''Sigma... precisa ser removido da equação.'' - Reed Wahl"}
+{"sid": 3732, "pt": "Desvie o olhar quando o Lanceiro usar seu ATAQUE DE CLARÃO IÔNICO para não ficar cego temporariamente."}
+{"sid": 3733, "pt": "Há três tipos diferentes de BOTS DE SEGURANÇA no Covil de Minerva. Hackeie todos!"}
+{"sid": 3734, "pt": "Enxertados Colossos Flamejantes são imunes a DANO DE FOGO,\\nassim como Enxertados Houdini Glaciais não podem ser CONGELADOS."}
+{"sid": 3735, "pt": "Fique de olho nos BOTS ASPIRADORES - \\npodem conter itens valiosos."}
+{"sid": 3736, "pt": "POÇO GRAVITACIONAL permite lançar um pólipo superdenso que estoura, sugando inimigos e objetos para um vórtice giratório de destruição!"}
+{"sid": 3737, "pt": "Ao usar POÇO GRAVITACIONAL, mire com cuidado - \\npode ser perigoso para bots aliados!"}
+{"sid": 3738, "pt": "Carregue POÇO GRAVITACIONAL 3 para espirrar ÁCIDO ardente nos inimigos próximos!"}
+{"sid": 3739, "pt": "''A equação perfeita d'O Pensador previu \\ncada movimento seu, Sigma.'' - Reed Wahl "}
+{"sid": 3740, "pt": "Alguns ENXERTADOS resistem a certos ataques elementais. Teste PLASMÍDEOS e MUNIÇÃO diferentes nos inimigos difíceis."}
+{"sid": 3741, "pt": "''Contate seu supervisor imediatamente sobre quaisquer irregularidades descobertas nos processos do mainframe.''\\n- Evelyn Klein, Gerente de Pessoal"}
+{"sid": 3742, "pt": "Não há estações Poder para o Povo no Covil de Minerva. Versões aprimoradas das armas podem ser encontradas espalhadas pelos níveis."}
+{"sid": 3743, "pt": "Mantenha pressionado <Mapping=OpenWeaponMenu> para abrir o MENU RADIAL DE ARMAS.\\nO jogo fica pausado enquanto ele estiver aberto."}
+{"sid": 3744, "pt": "KITS DE PRIMEIROS SOCORROS e HIPOS DE EVA podem ser usados pelo MENU RADIAL quando a coisa ficar feia."}
+{"sid": 3745, "pt": "Name ArmedFriendlyName in weapons.ini"}
+{"sid": 3746, "pt": "Name UnarmedFriendlyName in weapons.ini"}
+{"sid": 3749, "pt": "Fenda de magma"}
+{"sid": 3753, "pt": "MÁQUINAS DE VENDA hackeadas têm mais itens e preços menores!\\n\\nGanhe um BÔNUS AZUL ao hackear para soltar um item grátis!"}
+{"sid": 5514, "pt": "Equipar plasmídeo 7"}
+{"sid": 5515, "pt": "Equipar plasmídeo 8"}
+{"sid": 5524, "pt": "Sair do modo Batedor"}
+{"sid": 5525, "pt": "Disparar plasmídeo"}
+{"sid": 5526, "pt": "Disparar arma"}
+{"sid": 5527, "pt": "Coronhada e investida com broca"}
+{"sid": 5528, "pt": "Recarregar arma e Sentido de Paizão"}
+{"sid": 5532, "pt": "Próximo plasmídeo"}
+{"sid": 5533, "pt": "Próxima arma"}
+{"sid": 5535, "pt": "Plasmídeo anterior"}
+{"sid": 5536, "pt": "Arma anterior"}
+{"sid": 5539, "pt": "Mostrar mapa / O que é isso?"}
+{"sid": 5542, "pt": "Escudo de telecinesia"}
+{"sid": 5545, "pt": "Boneco de Paizão"}
+{"sid": 5547, "pt": "Arquivo"}
+{"sid": 5548, "pt": "Gavetas"}
+{"sid": 5550, "pt": "Caixa registradora"}
+{"sid": 5552, "pt": "Rumbler"}
+{"sid": 5554, "pt": "Caixote de provas"}
+{"sid": 5555, "pt": "Caixote de peixes"}
+{"sid": 5558, "pt": "Geladeira"}
+{"sid": 5559, "pt": "Prateleira"}
+{"sid": 5562, "pt": "Bagagem"}
+{"sid": 5563, "pt": "Tubo de correio"}
+{"sid": 5565, "pt": "Presente"}
+{"sid": 5566, "pt": "Bolsa"}
+{"sid": 5567, "pt": "Recompensa da Irmãzinha"}
+{"sid": 5574, "pt": "Caixa de ferramentas"}
+{"sid": 5576, "pt": "Bot de segurança a laser"}
+{"sid": 5577, "pt": "Enxertado Colosso Flamejante"}
+{"sid": 5578, "pt": "Lanceiro"}
+{"sid": 5579, "pt": "PEGAR"}
+{"sid": 5580, "pt": "Enxertado Houdini Glacial"}
+{"sid": 5581, "pt": "Bot de segurança elétrico"}
+{"sid": 5582, "pt": "Bot de segurança de foguetes"}
+{"sid": 5583, "pt": "Lanceiro morto"}
+{"sid": 5584, "pt": "Cartão perfurado de acesso a Operações"}
+{"sid": 5585, "pt": "Atenciosamente, Brent."}
+{"sid": 5586, "pt": "Chave do escritório de Felix Birnbaum"}
+{"sid": 5587, "pt": "Cartão perfurado de administrador"}
+{"sid": 5588, "pt": "Lápis mastigado"}
+{"sid": 5589, "pt": "Fiapos de bolso"}
+{"sid": 5590, "pt": "Broca aprimorada"}
+{"sid": 5591, "pt": "Laser iônico aprimorado"}
+{"sid": 5592, "pt": "Lança-granadas aprimorado"}
+{"sid": 5593, "pt": "Metralhadora aprimorada"}
+{"sid": 5594, "pt": "Pistola de rebites aprimorada"}
+{"sid": 5595, "pt": "Espingarda aprimorada"}
+{"sid": 5596, "pt": "Bot aspirador"}
+{"sid": 5598, "pt": "Fechadura eletromagnética"}
+{"sid": 5599, "pt": "Resistor eletromagnético"}
+{"sid": 5600, "pt": "Cilindro"}
+{"sid": 5601, "pt": "Uma surpresa mortal está à espreita!"}
+{"sid": 5602, "pt": "Carregue o pólipo do Poço Gravitacional para criar uma armadilha de proximidade! Veja os inimigos descuidados serem arrancados do chão."}
+{"sid": 5603, "pt": "Um giro do pulso, um vórtice de destruição!"}
+{"sid": 5604, "pt": "Arremesse uma bola superdensa de fluido que cria um vácuo poderoso ao explodir! A matéria próxima é puxada para o centro e depois lançada para longe com força enorme!"}
+{"sid": 5605, "pt": "Um vórtice giratório não basta? Banhe seus inimigos com ácido ardente!"}
+{"sid": 5606, "pt": "Quando os inimigos são lançados para longe do centro do Poço Gravitacional, uma explosão de ácido potente vem em seguida e corrói a carne deles!"}
+{"sid": 5607, "pt": "Derrube todo mundo! O Paizão chegou!"}
+{"sid": 5608, "pt": "Avance com a broca, passando por cima dos inimigos. Fique de olho no combustível da broca!"}
+{"sid": 5609, "pt": "Podem vir, podem vir TODOS!"}
+{"sid": 5610, "pt": "Como você provou sua coragem nas Provações do Protetor, suas coletas demoram mais, mas dão recompensas bem maiores."}
+{"sid": 5611, "pt": "Protetor Mestre"}
+{"sid": 5612, "pt": "Munição especial para a comporta da eclusa em Minerva B"}
+{"sid": 5732, "pt": "Peixe"}
+{"sid": 5733, "pt": "COMER"}
+{"sid": 5888, "pt": "Tripé"}
+{"sid": 5889, "pt": "Berço"}
+{"sid": 5890, "pt": "Pistola quebrada"}
+{"sid": 6002, "pt": "Estação de combustível"}
+{"sid": 6003, "pt": "REABASTECER"}
+{"sid": 6012, "pt": "Voluntário"}
+{"sid": 6014, "pt": "Voltar à estação de trem"}
+{"sid": 6015, "pt": "Hackear os controles da porta"}
+{"sid": 6016, "pt": "Usar a chave no painel de controle"}
+{"sid": 6017, "pt": "Dardos hackers no Pneumo"}
+{"sid": 8655, "pt": "RESULTADO DO HACK BEM-SUCEDIDO: a porta trancada agora está destrancada."}
+{"sid": 8659, "pt": "Pneumo de escambo"}
+{"sid": 8689, "pt": "Pôster"}
+{"sid": 8690, "pt": "REMOVER"}
+{"sid": 8698, "pt": "Distribuidor"}
+{"sid": 8700, "pt": "Lesma de ADÃO"}
+{"sid": 8701, "pt": "COLETAR"}
+{"sid": 8702, "pt": "Uma dose de aspirina restaura uma quantidade moderada de EVA."}
+{"sid": 8703, "pt": "Aspirina"}
+{"sid": 8704, "pt": "Munição de hack automático"}
+{"sid": 8709, "pt": "Esta lata de feijão saboroso dá um pouco de Saúde."}
+{"sid": 8710, "pt": "Feijão enlatado"}
+{"sid": 8711, "pt": "Esta lata de fruta deliciosa dá um pouco de Saúde."}
+{"sid": 8712, "pt": "Fruta enlatada"}
+{"sid": 8714, "pt": "Um maço de cigarros dá um impulso mínimo de EVA.\\n\\nAVISO:  Pode causar complicações de saúde."}
+{"sid": 8715, "pt": "FUMAR"}
+{"sid": 8717, "pt": "BEBER"}
+{"sid": 8720, "pt": "Tome um gole do maravilhoso Cura-Tudo do Dr. Hollcroft para recuperar um pouco de Saúde e EVA."}
+{"sid": 8721, "pt": "Cura-Tudo do Dr. Hollcroft"}
+{"sid": 8722, "pt": "Um jarro de água potável restaura um pouco de EVA."}
+{"sid": 8725, "pt": "Munição de hack à distância"}
+{"sid": 8726, "pt": "Rebites de alta potência"}
+{"sid": 8728, "pt": "Uma garrafa de aguardente caseira restaura um pouco de Saúde, mas drena um pouco de EVA."}
+{"sid": 8729, "pt": "Esta lata de carne processada dá um pouco de Saúde."}
+{"sid": 8730, "pt": "Carne enlatada"}
+{"sid": 8732, "pt": "Estas sardinhas enlatadas dão um pouco de Saúde."}
+{"sid": 8734, "pt": "A explosão de cafeína de uma garrafa de refrigerante restaura um pouco de EVA."}
+{"sid": 8735, "pt": "Hop Up Cola"}
+{"sid": 8736, "pt": "Rebites"}
+{"sid": 8737, "pt": "Rebites-armadilha"}
+{"sid": 8738, "pt": "Minitorretas"}
+{"sid": 8740, "pt": "O impulso das vitaminas dá um pouco de Saúde."}
+{"sid": 8744, "pt": "EXPLOSÃO de Incinerar!"}
+{"sid": 8745, "pt": "Jato de Incinerar!"}
+{"sid": 8746, "pt": "Rajada Invernal "}
+{"sid": 8747, "pt": "Seja criativo com suas defesas!\\n\\nCarregue suas Armadilhas Ciclone com uma variedade de poderes de plasmídeos!"}
+{"sid": 8748, "pt": "Carregue suas ARMADILHAS com plasmídeos para obter efeitos variados!"}
+{"sid": 8749, "pt": "Precisa de ajuda para defender o que é seu? Dê aos intrusos uma lição inesquecível com a Armadilha Ciclone das Indústrias Ryan."}
+{"sid": 8750, "pt": "Crie ARMADILHAS que lançam Enxertados no ar e os machucam muito na queda!"}
+{"sid": 8751, "pt": "Transforme qualquer sala numa arapuca mortal com a Armadilha Ciclone 3! Carregue suas ARMADILHAS com plasmídeos para ainda mais variedade.\\n\\nOs intrusos nunca saberão o que os atingiu!"}
+{"sid": 8752, "pt": "Coloque ARMADILHAS em paredes e tetos!"}
+{"sid": 8753, "pt": "Sentindo-se sobrecarregado? Equilibre o jogo com um Chamariz mais prestativo!\\n\\nAgora seu Chamariz devolve o dano aos atacantes, minando a saúde deles enquanto atacam o cara errado! "}
+{"sid": 8754, "pt": "Cria um CHAMARIZ que desvia ataques de você e devolve o dano aos inimigos."}
+{"sid": 8755, "pt": "Inimigos na sua cola? Distraia a atenção deles com um chamariz prestativo.\\n\\nEle leva a pancada... para você não ter que levar!"}
+{"sid": 8757, "pt": "Precisa de um reforço de saúde?\\n\\nAgora seu Chamariz não só devolve o dano aos atacantes, como também devolve um pouco a você em forma de saúde!"}
+{"sid": 8758, "pt": "Cria um CHAMARIZ que desvia ataques de você, devolve o dano e o transforma em saúde para você."}
+{"sid": 8759, "pt": "ELETRIZE vários inimigos de uma vez!\\n\\nMantenha pressionado <Mapping=AltFire> para CARREGAR o RELÂMPAGO EM CADEIA!"}
+{"sid": 8760, "pt": "Atordoe vários oponentes com o poder do RELÂMPAGO EM CADEIA!"}
+{"sid": 8761, "pt": "Não seja cético, use o Raio Elétrico!\\nLembre-se: inimigos atordoados são ALTAMENTE VULNERÁVEIS a ataques corpo a corpo."}
+{"sid": 8763, "pt": "Agora todo ataque causa RELÂMPAGO EM CADEIA!\\nMantenha pressionado <Mapping=AltFire> para CARREGAR e liberar uma TEMPESTADE ELÉTRICA contínua."}
+{"sid": 8764, "pt": "Torne-se mestre da eletricidade com o poder da TEMPESTADE ELÉTRICA."}
+{"sid": 8765, "pt": "Mantenha pressionado <Mapping=AltFire> para CARREGAR um ataque de AMIZADE e ganhar um novo aliado!\\n\\n(Não dá para fazer AMIZADE com Paizões e Colossos.)"}
+{"sid": 8766, "pt": "\\nCarregue para fazer AMIZADE com Enxertados e levá-los para a sua causa!"}
+{"sid": 8767, "pt": "Confunda seus inimigos para que ataquem uns aos outros!"}
+{"sid": 8768, "pt": "\\nHipnotiza os inimigos, que atacam quem estiver por perto!"}
+{"sid": 8769, "pt": "Mantenha pressionado <Mapping=AltFire> para CARREGAR um ataque de AMIZADE que funciona em Paizões e Colossos!\\nTenha outro Paizão ao seu lado! "}
+{"sid": 8770, "pt": "\\n\\nAgora você pode fazer AMIZADE com os grandalhões!"}
+{"sid": 8771, "pt": "Ponha fogo em vários inimigos de uma vez!\\nMantenha pressionado <Mapping=AltFire> para CARREGAR uma BOMBA DE FOGO explosiva."}
+{"sid": 8772, "pt": "Ilumine a sala com a nova habilidade BOMBA DE FOGO!"}
+{"sid": 8773, "pt": "Incineração: quando algo precisa, sem dúvida, explodir em chamas, não espere, Incinere! "}
+{"sid": 8774, "pt": "Põe OBJETOS e CRIATURAS EM CHAMAS.\\nPara maiores de 12 anos."}
+{"sid": 8775, "pt": "Agora cada uso de Incinerar dispara uma BOMBA DE FOGO.\\nMantenha pressionado <Mapping=AltFire> para CARREGAR uma ERUPÇÃO contínua de chamas!"}
+{"sid": 8776, "pt": "Ponha fogo no mundo com a nova habilidade ERUPÇÃO!"}
+{"sid": 8777, "pt": "Pegue as máquinas de surpresa antes mesmo de elas verem você!\\n\\nEste aprimoramento do Batedor pode usar plasmídeos e hackear máquinas por um pequeno custo de EVA."}
+{"sid": 8778, "pt": "Seu BATEDOR invisível pode HACKEAR a segurança!"}
+{"sid": 8779, "pt": "Perigo à espreita em cada esquina?\\n\\nSonde o caminho e surpreenda seus atacantes com seus plasmídeos!\\nBateu o temor? Mande o Batedor!"}
+{"sid": 8780, "pt": "Mova-se pelo mundo como um BATEDOR invisível armado de plasmídeos!"}
+{"sid": 8781, "pt": "Pegue as máquinas de surpresa antes mesmo de elas verem você!\\n\\nEsta versão final do Batedor pode usar plasmídeos e hackear máquinas por um pequeno custo de EVA."}
+{"sid": 8782, "pt": "Batedor 3 "}
+{"sid": 8783, "pt": "Nunca seja pego sem reforços!\\n\\nMantenha pressionado <Mapping=AltFire> para INVOCAR UM BOT quando quiser, sem precisar disparar um alarme!"}
+{"sid": 8784, "pt": "Chame um amigo com a nova habilidade de INVOCAR BOTS."}
+{"sid": 8785, "pt": "Assuma o controle da Segurança de Rapture com Comando de Segurança!\\n\\nA Segurança inimiga e os bots e torretas aliados a você seguirão a bola azul e atacarão com força mortal!"}
+{"sid": 8786, "pt": "Redirecione CÂMERAS, BOTS e TORRETAS como bem quiser!"}
+{"sid": 8787, "pt": "Agora seus BOTS amigos INVOCADOS são os bots mais poderosos de Rapture!\\n\\nMantenha pressionado <Mapping=AltFire> para Invocar um BOT DE ELITE!"}
+{"sid": 8788, "pt": "Invoque BOTS APRIMORADOS com Comando de Segurança 3!"}
+{"sid": 8789, "pt": "É o Dia de Levar a Filha para o Trabalho!\\n\\nInvoque Eleanor em sua forma de Irmãzona para equilibrar as batalhas mais desiguais."}
+{"sid": 8790, "pt": "Invoque Eleanor para uma ajudinha."}
+{"sid": 8791, "pt": "Agora seus enxames se dividem em dois e saltam de alvo em alvo!"}
+{"sid": 8792, "pt": "Mantenha a sala agitada com um Enxame de Insetos mais eficaz!"}
+{"sid": 8793, "pt": "Nada esvazia uma sala como enxames de abelhas dispostas a ferroar. Perfeito para expulsar convidados indesejados!\\n\\n(Aviso: não recomendado para alérgicos.)"}
+{"sid": 8794, "pt": "Solte um enxame de INSETOS que procuram e ferroam os inimigos."}
+{"sid": 8796, "pt": "Transforme inimigos caídos em armadilhas mortais!\\n\\nAgora seus enxames farão ninhos nos corpos dos inimigos, criando BOMBAS DE ENXAME ativadas por proximidade quando inimigos passarem por perto."}
+{"sid": 8797, "pt": "Mantenha seus insetos trabalhando para você com a nova habilidade BOMBA DE ENXAME."}
+{"sid": 8798, "pt": "Arremesse objetos com mais força! Transforme o mundo em sua arma!"}
+{"sid": 8799, "pt": "Uma Telecinesia mais forte permite arremessar com mais força e causar mais dano!"}
+{"sid": 8800, "pt": "Pegue coisas grandes com a mente. Jogue nos inimigos. O que mais você precisa saber?"}
+{"sid": 8802, "pt": "Agora você pode pegar inimigos menores ainda vivos!\\n\\nMantenha pressionado <Mapping=AltFire> para movê-los diante da sua mira."}
+{"sid": 8803, "pt": "Pegue inimigos vivos e jogue-os por aí!"}
+{"sid": 8804, "pt": "Mantenha seus inimigos no gelo por ainda mais tempo!\\n\\nMantenha pressionado <Mapping=AltFire> para CARREGAR um BLOCO DE GELO congelante."}
+{"sid": 8805, "pt": "Congele seus inimigos num BLOCO DE GELO maciço!"}
+{"sid": 8807, "pt": "Congele seus inimigos no lugar. Estilhace-os em mil pedaços! "}
+{"sid": 8808, "pt": "Agora toda Rajada Invernal prende os inimigos num BLOCO DE GELO.\\n\\nMantenha pressionado <Mapping=AltFire> para carregar um ASSALTO DE GELO contínuo!"}
+{"sid": 8809, "pt": "Congele e estilhace vários inimigos com a habilidade contínua ASSALTO DE GELO!"}
+{"sid": 8810, "pt": "Você está sem DINHEIRO."}
+{"sid": 8829, "pt": "Chave genética de Gil"}
+{"sid": 8830, "pt": "Chave genética de Gil"}
+{"sid": 8831, "pt": "Planta impregnada de ADÃO"}
+{"sid": 8832, "pt": "Chave de Rapture"}
+{"sid": 8833, "pt": "Seu equipamento"}
+{"sid": 8834, "pt": "Antídoto da Irmãzinha"}
+{"sid": 8835, "pt": "Chave de liberação de segurança"}
+{"sid": 8836, "pt": "Chave de liberação de Stanley"}
+{"sid": 8837, "pt": "Seringa"}
+{"sid": 8839, "pt": "Chave de liberação de Grace"}
+{"sid": 8840, "pt": "Cata-vento"}
+{"sid": 8841, "pt": "Chave do cortiço"}
+{"sid": 8842, "pt": "Chave de Sinclair"}
+{"sid": 8843, "pt": "Ingresso"}
+{"sid": 8845, "pt": "Chave do escritório de Daniel"}
+{"sid": 8846, "pt": "Chave de controle da bomba"}
+{"sid": 8886, "pt": "Default AIWeapon Name"}
+{"sid": 8887, "pt": "Porrete de brutamontes"}
+{"sid": 8888, "pt": "COLETAR ADÃO"}
+{"sid": 8889, "pt": "Minitorreta"}
+{"sid": 8890, "pt": "Granada"}
+{"sid": 8892, "pt": "Duto"}
+{"sid": 8893, "pt": "CHAMAR UMA IRMÃZINHA"}
+{"sid": 8895, "pt": "TOMAR"}
+{"sid": 8896, "pt": "Tommy Gun"}
+{"sid": 8898, "pt": "Set in AI.ini Security Bot (Dormant)"}
+{"sid": 8899, "pt": "Set in AI.ini Security Bot (Deactivated)"}
+{"sid": 8900, "pt": "REATIVAR"}
+{"sid": 8902, "pt": "Alyssa"}
+{"sid": 8903, "pt": "Casey"}
+{"sid": 8904, "pt": "Waldo"}
+{"sid": 8905, "pt": "Geoffrey"}
+{"sid": 8906, "pt": "Raymond"}
+{"sid": 8907, "pt": "David"}
+{"sid": 8908, "pt": "Zachary"}
+{"sid": 8909, "pt": "Melissa"}
+{"sid": 8910, "pt": "Annie"}
+{"sid": 8911, "pt": "Erin"}
+{"sid": 8912, "pt": "Emily"}
+{"sid": 8913, "pt": "Stuart"}
+{"sid": 8914, "pt": "Jacques"}
+{"sid": 8915, "pt": "Jeeves"}
+{"sid": 8916, "pt": "Jordan"}
+{"sid": 8917, "pt": "Marcus"}
+{"sid": 8918, "pt": "Willard"}
+{"sid": 8919, "pt": "Jimmy"}
+{"sid": 8920, "pt": "Jenny"}
+{"sid": 8921, "pt": "Jean-Paul"}
+{"sid": 8922, "pt": "Mitzi"}
+{"sid": 8923, "pt": "Tommy"}
+{"sid": 8924, "pt": "Rebecca"}
+{"sid": 8925, "pt": "Spot"}
+{"sid": 8926, "pt": "Ogburn"}
+{"sid": 8927, "pt": "Harvey"}
+{"sid": 8928, "pt": "Patches"}
+{"sid": 8929, "pt": "Bubba"}
+{"sid": 8930, "pt": "Frederique"}
+{"sid": 8931, "pt": "Armando"}
+{"sid": 8932, "pt": "Melanie"}
+{"sid": 8933, "pt": "Albert"}
+{"sid": 8934, "pt": "Diego"}
+{"sid": 8935, "pt": "Edward"}
+{"sid": 8936, "pt": "Ruth"}
+{"sid": 8937, "pt": "Dusty"}
+{"sid": 8938, "pt": "Rachel"}
+{"sid": 8939, "pt": "Steven"}
+{"sid": 8940, "pt": "Scoops"}
+{"sid": 8941, "pt": "Tynan"}
+{"sid": 8942, "pt": "Karla"}
+{"sid": 8943, "pt": "Eva"}
+{"sid": 8944, "pt": "Buddy"}
+{"sid": 8945, "pt": "Slim"}
+{"sid": 8946, "pt": "Benjamin"}
+{"sid": 8947, "pt": "Phineas"}
+{"sid": 8948, "pt": "Michael"}
+{"sid": 8949, "pt": "Stretch"}
+{"sid": 8950, "pt": "Buzz"}
+{"sid": 8951, "pt": "Clyde"}
+{"sid": 8952, "pt": "Blinky"}
+{"sid": 8953, "pt": "Pinky"}
+{"sid": 8954, "pt": "Mario"}
+{"sid": 8955, "pt": "PJ"}
+{"sid": 8956, "pt": "Kyle"}
+{"sid": 8957, "pt": "Dione"}
+{"sid": 8958, "pt": "Kim"}
+{"sid": 8959, "pt": "Leonard"}
+{"sid": 8960, "pt": "Roseanna"}
+{"sid": 8961, "pt": "Gloria"}
+{"sid": 8962, "pt": "Gigi"}
+{"sid": 8963, "pt": "Tobey"}
+{"sid": 8964, "pt": "Garrett"}
+{"sid": 8965, "pt": "Emmy"}
+{"sid": 8966, "pt": "Martin"}
+{"sid": 8967, "pt": "Ada"}
+{"sid": 8968, "pt": "Wayde"}
+{"sid": 8969, "pt": "Kenneth"}
+{"sid": 8970, "pt": "Whitney"}
+{"sid": 8971, "pt": "Thoroughgood"}
+{"sid": 8972, "pt": "Conor"}
+{"sid": 8973, "pt": "Charles"}
+{"sid": 8974, "pt": "Julian"}
+{"sid": 8975, "pt": "Garth"}
+{"sid": 8976, "pt": "Scotty"}
+{"sid": 8977, "pt": "Monte"}
+{"sid": 8978, "pt": "Candace"}
+{"sid": 8979, "pt": "Richard"}
+{"sid": 8980, "pt": "Randy"}
+{"sid": 8981, "pt": "Howie"}
+{"sid": 8982, "pt": "Josh"}
+{"sid": 8983, "pt": "Dean"}
+{"sid": 8984, "pt": "Mack"}
+{"sid": 8985, "pt": "Hogarth"}
+{"sid": 8986, "pt": "Madeline"}
+{"sid": 8987, "pt": "Dallas"}
+{"sid": 8988, "pt": "Clarke"}
+{"sid": 8989, "pt": "Mathieu"}
+{"sid": 8990, "pt": "Sean"}
+{"sid": 8991, "pt": "Aaron"}
+{"sid": 8992, "pt": "Alfonso"}
+{"sid": 8993, "pt": "Jasper"}
+{"sid": 8994, "pt": "Leigh"}
+{"sid": 8995, "pt": "Alexander"}
+{"sid": 8996, "pt": "BOTS DE SEGURANÇA hackeados são aliados e atacarão seus inimigos.\\n\\nGanhe um BÔNUS AZUL ao hackear para aumentar o dano deles."}
+{"sid": 8997, "pt": "Bot destruído"}
+{"sid": 8998, "pt": "Câmera de segurança destruída"}
+{"sid": 8999, "pt": "FriendlyName not configured in AI.ini for this AI"}
+{"sid": 9000, "pt": "COLETAR ARPÕES"}
+{"sid": 9001, "pt": "Reparar"}
+{"sid": 9002, "pt": "TORRETAS hackeadas são aliadas e atacarão seus inimigos.\\n\\nGanhe um BÔNUS AZUL ao hackear para aumentar o dano delas."}
+{"sid": 9003, "pt": "Torreta destruída"}
+{"sid": 9004, "pt": "Escombros"}
+{"sid": 9005, "pt": "Munição penetrante de metralhadora"}
+{"sid": 9007, "pt": "Pew Pew"}
+{"sid": 9008, "pt": "Bot de segurança de elite"}
+{"sid": 9009, "pt": "Prisioneiro"}
+{"sid": 9011, "pt": "Gorila de elite"}
+{"sid": 9012, "pt": "Enxertado Colosso de elite"}
+{"sid": 9013, "pt": "Cidadão de Rapture"}
+{"sid": 9014, "pt": "Torreta de foguetes"}
+{"sid": 9015, "pt": "Torreta de submetralhadora"}
+{"sid": 9016, "pt": "CÂMERAS hackeadas trabalham para você, avistando inimigos e mandando Bots de Segurança atrás deles.\\n\\nGanhe um BÔNUS AZUL ao hackear para um alarme aliado mais longo!"}
+{"sid": 9017, "pt": "Câmera destruída"}
+{"sid": 9019, "pt": "Um Hipo de EVA restaura sua EVA até a capacidade máxima atual."}
+{"sid": 9021, "pt": "Um Kit de primeiros socorros contém vários agentes de cura projetados para regenerar tecidos em nível genético.\\n\\nUsá-lo restaura sua SAÚDE até a capacidade máxima atual."}
+{"sid": 9024, "pt": "Chave genética"}
+{"sid": 9025, "pt": "TABELAS DE BUTIM NÃO CONFIGURADAS"}
+{"sid": 9026, "pt": "REPORTAR COMO BUG"}
+{"sid": 9030, "pt": "Cartomante"}
+{"sid": 9033, "pt": "Jornal"}
+{"sid": 9035, "pt": "Item de coleção narrativo"}
+{"sid": 9041, "pt": "Destruir a terceira válvula"}
+{"sid": 9042, "pt": "Entrada de moedas"}
+{"sid": 9043, "pt": "INSERIR 5 DÓLARES"}
+{"sid": 9045, "pt": "ABRAÇAR"}
+{"sid": 9046, "pt": "Cindy Meltzer"}
+{"sid": 9047, "pt": "Controle da eclusa"}
+{"sid": 9048, "pt": "ACIONAR"}
+{"sid": 9049, "pt": "LIGAR O TREM"}
+{"sid": 9050, "pt": "Cansado de viver garimpando munição? Corrida Armamentista ajuda você a achar aquelas balas extras que escapariam."}
+{"sid": 9051, "pt": "Você consegue aproveitar mais munição de corpos e recipientes."}
+{"sid": 9052, "pt": "Corrida Armamentista"}
+{"sid": 9053, "pt": "Útil em qualquer situação perigosa, Carapaça Blindada 2 oferece proteção automática extra contra os tombos e arranhões da vida. Não seja molenga, use Carapaça Blindada 2 agora mesmo!"}
+{"sid": 9054, "pt": "Reduz ainda mais todo o dano físico."}
+{"sid": 9056, "pt": "Broca Vampira cura seu corpo e sua mente enquanto você perfura! Sugue a saúde dos inimigos com a Broca Vampira!"}
+{"sid": 9057, "pt": "Você ganha pequenas quantidades de SAÚDE e EVA ao causar dano com a BROCA."}
+{"sid": 9058, "pt": "Broca Vampira"}
+{"sid": 9059, "pt": "Por que ficar na rotina chata para desencorajar inimigos incômodos? Use este tônico para uma surpresa ardente, chocante ou gelada!"}
+{"sid": 9060, "pt": "Você emite uma rajada aleatória de FOGO, GELO ou ELETRICIDADE ao ser atingido por ataques corpo a corpo, ferindo todos ao redor."}
+{"sid": 9061, "pt": "Tempestade Elemental"}
+{"sid": 9062, "pt": "Às vezes o preço anunciado é só uma sugestão. Valorize ainda mais suas máquinas de venda hackeadas com Hacker Econômico!"}
+{"sid": 9063, "pt": "Os preços das máquinas de venda HACKEADAS ficam AINDA MAIS BAIXOS."}
+{"sid": 9064, "pt": "Hacker Econômico"}
+{"sid": 9065, "pt": "As Indústrias Ryan acrescentam ainda mais valor às suas defesas pessoais com o tônico Máquinas Mortais! Qualquer bot ou torreta sob seu controle causará ainda mais dano aos parasitas que vierem atrás do que é seu."}
+{"sid": 9066, "pt": "Seus bots e torretas hackeados causam mais dano."}
+{"sid": 9067, "pt": "Máquinas Mortais"}
+{"sid": 9074, "pt": "Na Rapture de hoje, há água por toda parte. Aproveite os problemas de manutenção com o tônico Fonte da Juventude e deixe a água levar embora suas preocupações."}
+{"sid": 9075, "pt": "Ficar na água restaura lentamente SAÚDE e EVA."}
+{"sid": 9076, "pt": "Fonte da Juventude"}
+{"sid": 9077, "pt": "Aproveite ainda mais o tempo com sua Irmãzinha, com Pai Orgulhoso.  As Irmãzinhas que trabalham para você coletarão um pouco mais de ADÃO de cada cadáver."}
+{"sid": 9078, "pt": "Suas Irmãzinhas adotadas coletam um pouco mais de ADÃO."}
+{"sid": 9079, "pt": "Pai Orgulhoso"}
+{"sid": 9080, "pt": "Se suas pequenas ajudantes são sempre interrompidas ao coletar, mande-as se apressar com nosso tônico Pai Exigente!"}
+{"sid": 9081, "pt": "As Irmãzinhas coletam ADÃO mais depressa."}
+{"sid": 9082, "pt": "Pai Exigente"}
+{"sid": 9086, "pt": "Quando você só precisa de um pouco de espaço, o Golpe Atordoante ajuda. Acerte os inimigos com a coronha para jogá-los alguns passos para trás."}
+{"sid": 9087, "pt": "Faz o ataque corpo a corpo rápido de todas as suas armas empurrar os inimigos, fazendo-os cambalear"}
+{"sid": 9088, "pt": "TÔNICO CORTADO"}
+{"sid": 9089, "pt": "Útil em qualquer situação perigosa, Carapaça Blindada oferece proteção automática contra os tombos e arranhões da vida. Não seja molenga, use Carapaça Blindada agora mesmo!"}
+{"sid": 9091, "pt": "Carapaça Blindada"}
+{"sid": 9092, "pt": "Você é um mestre do hack? Mostre sua habilidade e hackeie na hora!"}
+{"sid": 9093, "pt": "Cair numa zona de BÔNUS AZUL encerra um hack na hora."}
+{"sid": 9094, "pt": "Hacker Apressado"}
+{"sid": 9095, "pt": "As Indústrias Ryan preparam uma recepção calorosa para seus inimigos com Tempestade de Fogo! Ponha fogo nos inimigos quando atacarem."}
+{"sid": 9096, "pt": "Você emite uma rajada de FOGO ao ser atingido por ataques corpo a corpo, ferindo todos ao redor."}
+{"sid": 9097, "pt": "Tempestade de Fogo"}
+{"sid": 9098, "pt": "Dê um gelo nos seus inimigos. Este tônico congela seus inimigos no lugar, literalmente!"}
+{"sid": 9099, "pt": "Você emite uma rajada de GELO ao ser atingido por ataques corpo a corpo, com chance de CONGELAR inimigos."}
+{"sid": 9100, "pt": "Tempestade de Gelo "}
+{"sid": 9104, "pt": "Quem precisa de armas quando se tem uma broca e poder de plasmídeos quase ilimitado?"}
+{"sid": 9105, "pt": "Reduz bastante o custo dos plasmídeos, mas limita as armas à Broca, à Ferramenta de hackear e à Câmera."}
+{"sid": 9106, "pt": "Perfurador de Plasmídeos"}
+{"sid": 9107, "pt": "Reduz bastante o custo dos plasmídeos, mas limita as armas à Broca, à Ferramenta de hackear e à Câmera."}
+{"sid": 9108, "pt": "Especialista em Broca"}
+{"sid": 9110, "pt": "Você NÃO SOFRE DANO de ELETRICIDADE. Você causa mais DANO ao usar ataques ELÉTRICOS."}
+{"sid": 9112, "pt": "Não deixe que pegar fogo estrague seu dia! Com o tônico Esponja Elemental, você ganha um bônus quando seus inimigos usam os elementos."}
+{"sid": 9113, "pt": "Quando você sofre dano de ataques elementais, ganha um pouco de EVA."}
+{"sid": 9114, "pt": "Esponja Elemental "}
+{"sid": 9115, "pt": "Às vezes você quer mais do que ver os inimigos queimarem vivos. Às vezes quer roubar também a preciosa força vital deles. Vampiro Elemental torna isso possível.  É dando... que se recebe."}
+{"sid": 9116, "pt": "Seus jatos elementais de Nível 3 sugam SAÚDE dos inimigos."}
+{"sid": 9117, "pt": "Vampiro Elemental"}
+{"sid": 9118, "pt": "Nestes tempos frenéticos, quem tem tempo para ficar hackeando? Gaste um pouco de EVA e nunca mais precise hackear!"}
+{"sid": 9119, "pt": "Seus hacks têm sucesso automático, mas custam um pouco de EVA."}
+{"sid": 9120, "pt": "TÔNICO CORTADO "}
+{"sid": 9121, "pt": "Às vezes você precisa de um extra no bolso para atravessar estes tempos difíceis. Estoque Hipos de EVA para usar plasmídeos por mais tempo com Especialista em EVA!"}
+{"sid": 9122, "pt": "Você pode carregar mais um HIPO DE EVA."}
+{"sid": 9123, "pt": "Especialista em EVA "}
+{"sid": 9127, "pt": "Na maravilhosa era genética de hoje, você provavelmente sente que nunca tem EVA suficiente à mão. Com Economizador de EVA 2, sua EVA vai render ainda mais que antes!"}
+{"sid": 9128, "pt": "Plasmídeos gastam ainda menos EVA."}
+{"sid": 9129, "pt": "Economizador de EVA 2"}
+{"sid": 9133, "pt": "Deixe seus inimigos no frio com a Broca Congelante!"}
+{"sid": 9134, "pt": "Você CONGELA os inimigos por AINDA MAIS tempo e todos os ataques de BROCA têm mais chance de CONGELAR o alvo."}
+{"sid": 9135, "pt": "Você CONGELA os inimigos por MAIS tempo e todos os ataques de BROCA têm chance de CONGELAR o alvo."}
+{"sid": 9136, "pt": "Broca Congelante"}
+{"sid": 9137, "pt": "Converta Lesmas de ADÃO em mais SAÚDE e EVA ao colher."}
+{"sid": 9138, "pt": "Colher uma Irmãzinha concede SAÚDE e EVA."}
+{"sid": 9139, "pt": "Com Delícia do Hacker 2, seu corpo converte a corrente alterada de uma máquina hackeada em um poderoso agente de cura. Hackeou, sarou!"}
+{"sid": 9140, "pt": "Toda vez que você HACKEIA algo, ganha um pouco mais de SAÚDE e EVA."}
+{"sid": 9145, "pt": "As máquinas de hoje em dia. Parece que, quando você vira as costas, tudo está menor e mais chato de mexer.  Dê um basta nessa bobagem moderna com Hack Fácil! Ele aumenta todas as barras de sucesso!"}
+{"sid": 9146, "pt": "As zonas de sucesso do hack ficam um pouco maiores."}
+{"sid": 9147, "pt": "Hack Fácil"}
+{"sid": 9148, "pt": "Sem pressa! Com Hacker Cuidadoso 2, as máquinas se movem bem mais devagar, dando a você tempo de sobra para subverter seu funcionamento interno."}
+{"sid": 9149, "pt": "O ponteiro do hack se move mais devagar."}
+{"sid": 9150, "pt": "Hacker Cuidadoso 2"}
+{"sid": 9151, "pt": "Sem pressa! Com Hacker Cuidadoso, as máquinas se movem um pouco mais devagar, dando a você tempo de sobra para subverter seu funcionamento interno."}
+{"sid": 9152, "pt": "O ponteiro do hack se move um pouco mais devagar."}
+{"sid": 9153, "pt": "Hacker Cuidadoso"}
+{"sid": 9154, "pt": "Religar máquinas complexas às vezes leva mais tempo do que você tem. Com Hack Rápido, seus hacks ficam um pouco mais curtos!"}
+{"sid": 9155, "pt": "O hack tem menos etapas."}
+{"sid": 9156, "pt": "Hack Rápido"}
+{"sid": 9157, "pt": "Quando seus bots de segurança levam um tiro por você, deixe-os em plena forma de novo com ainda menos EVA!"}
+{"sid": 9158, "pt": "Repare ainda mais os bots aliados interagindo com eles."}
+{"sid": 9159, "pt": "Quando seus amigos da segurança levam um tiro por você, deixe-os em plena forma de novo com um pouco de EVA!"}
+{"sid": 9160, "pt": "Repare (e nomeie) bots e torretas aliados interagindo com eles."}
+{"sid": 9161, "pt": "Faz-Tudo"}
+{"sid": 9162, "pt": "Tem boa mira? Aproveite ao máximo sua pontaria com o tônico Caçador de Cabeças: os tiros na cabeça do inimigo serão ainda mais mortais!"}
+{"sid": 9163, "pt": "Seus tiros na cabeça causam mais dano."}
+{"sid": 9164, "pt": "Caçador de Cabeças"}
+{"sid": 9165, "pt": "Aproveite ao máximo os fartos serviços médicos de Rapture. Com Cura-Tudo, você estará em plena forma sempre que visitar uma Estação de Saúde."}
+{"sid": 9166, "pt": "As ESTAÇÕES DE SAÚDE também reabastecem sua EVA."}
+{"sid": 9167, "pt": "Cura-Tudo"}
+{"sid": 9168, "pt": "Tire ainda mais proveito do seu investimento em Pesquisa com Observador Atento 2. Leve sua análise além do que você jamais imaginou!"}
+{"sid": 9169, "pt": "Aumenta ainda mais os bônus de pesquisa, permitindo progredir mais rápido na pesquisa."}
+{"sid": 9170, "pt": "Observador Atento 2"}
+{"sid": 9171, "pt": "Tire mais proveito do seu investimento em Pesquisa com Observador Atento. Leve sua análise além do que você jamais imaginou!"}
+{"sid": 9172, "pt": "Aumenta os bônus de pesquisa, permitindo progredir mais rápido na pesquisa."}
+{"sid": 9173, "pt": "Observador Atento"}
+{"sid": 9174, "pt": "Por que enfrentar inimigos de frente? Broca Sorrateira permite aproveitar ao máximo as oportunidades quando seu antagonista está distraído."}
+{"sid": 9175, "pt": "Silencia seus passos e aumenta o DANO dos ataques corpo a corpo contra oponentes DESATENTOS, especialmente com o golpe da BROCA."}
+{"sid": 9176, "pt": "Broca Sorrateira"}
+{"sid": 9181, "pt": "Kits de PRIMEIROS SOCORROS dão ainda mais SAÚDE."}
+{"sid": 9182, "pt": "Os tombos e arranhões da vida às vezes parecem insuportáveis. Volte ao jogo com um pouco mais de poder de cura no bolso!"}
+{"sid": 9183, "pt": "Você pode carregar mais um KIT DE PRIMEIROS SOCORROS."}
+{"sid": 9185, "pt": "Deixe-os sangrando com nosso novo tônico.  Quando você acertar seus inimigos, eles continuarão perdendo saúde com o tempo!"}
+{"sid": 9186, "pt": "Seus ataques físicos fazem inimigos orgânicos sangrarem, perdendo saúde com o tempo."}
+{"sid": 9187, "pt": "Nestes tempos perigosos, nunca é demais ser um pouco mais rápido. Lembre-se: você não precisa correr mais que o Enxertado enlouquecido, só mais que o seu vizinho!"}
+{"sid": 9188, "pt": "Você se move um pouco mais rápido."}
+{"sid": 9189, "pt": "Impulso Esportivo"}
+{"sid": 9190, "pt": "Conheça melhor seus inimigos! Com Rolo Estendido, você terá mais tempo de qualidade com cada alvo de pesquisa."}
+{"sid": 9191, "pt": "As sessões de pesquisa duram um pouco mais."}
+{"sid": 9192, "pt": "Rolo Estendido"}
+{"sid": 9193, "pt": "É um mestre da pesquisa? Com Pesquisa de Dano, aproveite ao máximo os bônus de dano que você desbloqueou!"}
+{"sid": 9194, "pt": "Aumenta o valor dos bônus de dano da pesquisa."}
+{"sid": 9196, "pt": "Mantenha as máquinas fora de combate quando der choque nelas. Equipe Curto-Circuito 2 e seus choques elétricos deixarão as máquinas desligadas de vez!"}
+{"sid": 9197, "pt": "Seus ataques elétricos desativam dispositivos de segurança permanentemente."}
+{"sid": 9198, "pt": "Curto-Circuito 2"}
+{"sid": 9199, "pt": "Cansado de dar choque em torretas e bots várias vezes? Equipe Curto-Circuito e seus choques elétricos manterão as máquinas fora de combate por muito mais tempo!"}
+{"sid": 9200, "pt": "Seus ataques elétricos desativam dispositivos de segurança por muito mais tempo."}
+{"sid": 9201, "pt": "Curto-Circuito "}
+{"sid": 9202, "pt": "Cansado de ser pego de emboscada por bots e torretas? Equipe Evasão de Segurança para ter um tempinho a mais para sair do campo de visão deles."}
+{"sid": 9203, "pt": "Câmeras e torretas demoram mais para ver você."}
+{"sid": 9204, "pt": "Evasão de Segurança"}
+{"sid": 9205, "pt": "Prefere briga de punhos a tiroteio? Com Potência da Broca 2, você será mestre do corpo a corpo!"}
+{"sid": 9206, "pt": "Sua broca causa ainda mais dano quando você a gira ou golpeia com ela."}
+{"sid": 9207, "pt": "Potência da Broca 2"}
+{"sid": 9208, "pt": "Prefere resolver no corpo a corpo? Com Potência da Broca, seus ataques de broca causam mais dano!"}
+{"sid": 9209, "pt": "Sua broca causa mais dano quando você a gira ou golpeia com ela."}
+{"sid": 9210, "pt": "Potência da Broca "}
+{"sid": 9211, "pt": "Que som é mais agourento que um alarme de segurança tagarelando? Com Alarmes Curtos 2 equipado, os alarmes se calam ainda mais depressa."}
+{"sid": 9212, "pt": "Reduz ainda mais a DURAÇÃO dos ALARMES das câmeras."}
+{"sid": 9214, "pt": "Que som é mais agourento que um alarme de segurança tagarelando? Com Alarmes Curtos equipado, você estará fora de perigo num piscar de olhos."}
+{"sid": 9217, "pt": "As Indústrias Ryan apresentam o que há de mais novo em genética dissuasória de guerra. Tempestade Elétrica faz de você uma bobina de Tesla ambulante, fulminando qualquer um que seja tolo o bastante para atacá-lo. "}
+{"sid": 9218, "pt": "Você emite uma rajada de ELETRICIDADE ao ser atingido, dando choque em todos ao redor."}
+{"sid": 9219, "pt": "Tempestade Elétrica "}
+{"sid": 9220, "pt": "Uma torreta ou bot hackeado pode ser seu melhor amigo. Faça essa amizade durar mais com o novo tônico Máquinas Resistentes das Indústrias Ryan!"}
+{"sid": 9221, "pt": "Hackear uma torreta ou bot aumenta a saúde máxima da máquina."}
+{"sid": 9222, "pt": "Máquinas Resistentes "}
+{"sid": 9223, "pt": "Veja seus dólares renderem ainda mais com Especialista em Máquinas de Venda 2.  Aproveite preços de pechincha em todas as máquinas de venda de Rapture."}
+{"sid": 9224, "pt": "Reduz ainda mais os PREÇOS nas MÁQUINAS DE VENDA."}
+{"sid": 9226, "pt": "Aproveite um desconto especial em todas as máquinas de venda de Rapture."}
+{"sid": 9229, "pt": "Inferno Ambulante, o plasmídeo mais quente de Rapture!"}
+{"sid": 9231, "pt": "Inferno Ambulante"}
+{"sid": 9232, "pt": "Isto é disparado por um Rebite-armadilha quando ele é acionado.  Você nunca deveria ver este texto."}
+{"sid": 9233, "pt": "Aumento de dano da broca"}
+{"sid": 9234, "pt": "Trados nas laterais da Broca aumentam o dano.\\n\\nO aumento de dano vale tanto para o giro da Broca quanto para os ataques corpo a corpo com ela."}
+{"sid": 9235, "pt": "O dano já foi aprimorado."}
+{"sid": 9236, "pt": "Aprimoramento do refletor da broca"}
+{"sid": 9237, "pt": "Um grande dínamo eletromagnético é movido pela rotação da Broca.\\n\\nProjéteis recebidos serão refletidos de volta nos atacantes enquanto a Broca estiver girando."}
+{"sid": 9238, "pt": "O refletor da broca já foi aprimorado."}
+{"sid": 9239, "pt": "Eficiência de combustível da broca"}
+{"sid": 9240, "pt": "Bicos de resfriamento lubrificam a Broca, reduzindo a velocidade de consumo de combustível."}
+{"sid": 9241, "pt": "A eficiência de combustível da broca já foi aprimorada."}
+{"sid": 9242, "pt": "Aprimoramento de bomba de fragmentação do lança-granadas"}
+{"sid": 9243, "pt": "Munições adicionais são rosqueadas em cada projétil, provocando explosões secundárias num raio amplo.\\n\\nPerfeito para limpar uma sala!"}
+{"sid": 9244, "pt": "Aprimoramento de bomba de fragmentação do lança-granadas já aplicado."}
+{"sid": 9245, "pt": "Imunidade a dano do lança-granadas"}
+{"sid": 9246, "pt": "Um defletor moldado impede o dano de área dos seus próprios explosivos."}
+{"sid": 9247, "pt": "A imunidade a dano do lança-granadas já foi aplicada."}
+{"sid": 9248, "pt": "Tamanho do carregador do lança-granadas"}
+{"sid": 9249, "pt": "Uma caixa de munição maior significa mais estrago pelo mesmo preço.\\n\\nTambém aumenta a quantidade de cada tipo de munição que você pode carregar."}
+{"sid": 9250, "pt": "O carregador do lança-granadas já foi aprimorado."}
+{"sid": 9252, "pt": "Canos reforçados permitem maior pressão na boca e mais dano."}
+{"sid": 9254, "pt": "Redução de recuo da metralhadora"}
+{"sid": 9255, "pt": "Um cilindro estabilizador reduz o coice da Metralhadora, resultando em tiros mais precisos."}
+{"sid": 9256, "pt": "O recuo da metralhadora já foi reduzido."}
+{"sid": 9257, "pt": "Aprimoramento de ricochete da metralhadora"}
+{"sid": 9258, "pt": "Um campo elétrico de alta densidade impede que os tiros se desfaçam no primeiro impacto, fazendo-os ricochetear."}
+{"sid": 9259, "pt": "O ricochete da metralhadora já foi aprimorado."}
+{"sid": 9260, "pt": "Aumento de dano da pistola de rebites"}
+{"sid": 9261, "pt": "Um mecanismo de disparo de maior pressão proporciona mais penetração e dano."}
+{"sid": 9262, "pt": "Aprimoramento térmico da pistola de rebites"}
+{"sid": 9263, "pt": "Um mecanismo interno de aquecimento deixa os rebites em brasa antes de serem disparados.\\n\\nCUIDADO: pode incendiar seres vivos em tiros repetidos."}
+{"sid": 9264, "pt": "O aprimoramento térmico da pistola de rebites já foi aplicado."}
+{"sid": 9265, "pt": "Tamanho do carregador da pistola de rebites"}
+{"sid": 9266, "pt": "Um carregador maior aumenta a capacidade, resultando em 50% mais tiros antes de recarregar."}
+{"sid": 9267, "pt": "O tamanho do carregador já foi aprimorado."}
+{"sid": 9269, "pt": "Um cano serrado aumenta o dano de todos os tipos de munição."}
+{"sid": 9270, "pt": "O dano da espingarda já foi aprimorado."}
+{"sid": 9271, "pt": "Tamanho do carregador da espingarda"}
+{"sid": 9272, "pt": "Um mecanismo de revólver duplo permite 6 tiros antes de recarregar."}
+{"sid": 9273, "pt": "O carregador da espingarda já foi aprimorado."}
+{"sid": 9274, "pt": "Aprimoramento Tesla da espingarda"}
+{"sid": 9275, "pt": "A energia cinética do disparo carrega vários dínamos, gerando aleatoriamente um choque elétrico."}
+{"sid": 9276, "pt": "A espingarda já tem o aprimoramento Tesla."}
+{"sid": 9277, "pt": "Aumento de dano do lança-arpões"}
+{"sid": 9278, "pt": "Um mecanismo rotativo dá giro aos arpões, resultando em mais penetração e dano."}
+{"sid": 9279, "pt": "O dano do lança-arpões já foi aprimorado."}
+{"sid": 9280, "pt": "Aprimoramento de aceleração do lança-arpões"}
+{"sid": 9281, "pt": "Uma mola de disparo reforçada e um cano retrabalhado permitem que o arpão viaje bem mais rápido e reduzem o tempo entre disparos.\\n\\nOs arpões chegarão aos alvos muito mais depressa e prenderão inimigos a distâncias maiores."}
+{"sid": 9282, "pt": "O aprimoramento de aceleração do lança-arpões já foi aplicado."}
+{"sid": 9283, "pt": "Aumento de zoom do lança-arpões"}
+{"sid": 9284, "pt": "Uma mira adicional proporciona mais zoom, permitindo mirar com precisão milimétrica."}
+{"sid": 9285, "pt": "O zoom do lança-arpões já foi aprimorado."}

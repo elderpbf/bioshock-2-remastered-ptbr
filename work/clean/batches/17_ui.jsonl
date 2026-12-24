@@ -1,0 +1,398 @@
+{"sid": 2, "en": "BioShock 2: Legacy Edition (Exiting)", "where": "bioshock2 [general] exit"}
+{"sid": 3, "en": "BioShock 2: Legacy Edition (Running)", "where": "bioshock2 [general] run"}
+{"sid": 4, "en": "BioShock 2: Legacy Edition", "where": "bioshock2 [general] product"}
+{"sid": 34, "en": "There is not enough available space on the HDD. At least %i MB of free space is required to create data. Please exit the game and create enough free space to continue.", "where": "engine [hud] harddrivehastoolittlespace"}
+{"sid": 86, "en": "activated", "where": "engine [inventory] m_activated"}
+{"sid": 87, "en": "selected", "where": "engine [inventory] m_selected"}
+{"sid": 88, "en": "deactivated", "where": "engine [inventory] m_deactivated"}
+{"sid": 92, "en": "left the game.", "where": "engine [gameinfo] leftmessage"}
+{"sid": 96, "en": "entered the game.", "where": "engine [gameinfo] enteredmessage"}
+{"sid": 104, "en": "has no ammo.", "where": "engine [weapon] messagenoammo"}
+{"sid": 168, "en": "GreyMinus", "where": "engine [keynames] greyminus"}
+{"sid": 169, "en": "GreyPlus", "where": "engine [keynames] greyplus"}
+{"sid": 217, "en": "(unbound)", "where": "engine [flashguicontroller] unboundkeytext"}
+{"sid": 248, "en": "3D Stereo Vision", "where": "engine [pcoptionsdata] stereovision"}
+{"sid": 249, "en": "Horizontal FOV Lock", "where": "engine [pcoptionsdata] horizontalfovlock"}
+{"sid": 252, "en": "Mouse Sensitivity", "where": "engine [pcoptionsdata] mousesensitivity"}
+{"sid": 261, "en": "Pro Logic", "where": "engine [pcoptionsdata] speakermodes"}
+{"sid": 280, "en": "Helmet HUD Graphic", "where": "engine [pcoptionsdata] helmet"}
+{"sid": 286, "en": "Controller Sensitivity", "where": "engine [pcoptionsdata] sensitivity"}
+{"sid": 294, "en": "Performance Mode", "where": "engine [pcoptionsdata] performancemode"}
+{"sid": 296, "en": "Raising Rapture", "where": "engine [pcoptionsdata] rivetgunskins"}
+{"sid": 297, "en": "Chen Lin Custom", "where": "engine [pcoptionsdata] shotgunskins"}
+{"sid": 298, "en": "Drill", "where": "engine [pcoptionsdata] drill"}
+{"sid": 299, "en": "Rivet Gun", "where": "engine [pcoptionsdata] rivetgun"}
+{"sid": 314, "en": "A sign-in change has occurred. All current unsaved progress will be lost. You will now be returned to the title screen.", "where": "gfwl [windowslive] signinchangedmessage"}
+{"sid": 315, "en": "The connection to Game For Windows LIVE has been lost. ", "where": "gfwl [windowslive] networkdisconnectedmessage"}
+{"sid": 316, "en": "Duplicate login detected. All current unsaved progress will be lost. ", "where": "gfwl [windowslive] duplicateloginmessage"}
+{"sid": 317, "en": "You haven't loged into LIVE. You must log in LIVE if you want to download content. Do you want to log in?", "where": "gfwl [windowslive] accessmarketmessage"}
+{"sid": 324, "en": "Level 1 Reward", "where": "gui [charactersheet] level1reward"}
+{"sid": 325, "en": "Level 2 Reward", "where": "gui [charactersheet] level2reward"}
+{"sid": 326, "en": "Level 3 Reward", "where": "gui [charactersheet] level3reward"}
+{"sid": 327, "en": "Level 4 Reward", "where": "gui [charactersheet] level4reward"}
+{"sid": 329, "en": "Level", "where": "gui [charactersheet] leveltext"}
+{"sid": 330, "en": "Research Complete", "where": "gui [charactersheet] levelcomplete"}
+{"sid": 331, "en": "current research", "where": "gui [charactersheet] currentresearch"}
+{"sid": 333, "en": "No Research footage has been taken yet.", "where": "gui [charactersheet] noresearchtaken"}
+{"sid": 334, "en": "Show Hint", "where": "gui [charactersheet] showhint"}
+{"sid": 335, "en": "Sacrifice Myself", "where": "gui [choicemovie] sacrificemyself"}
+{"sid": 336, "en": "Save Myself", "where": "gui [choicemovie] savemyself"}
+{"sid": 339, "en": "SWITCH WEAPON       (HOLD TO ACTIVATE SELECTION RADIAL)", "where": "gui [controlscontainer] switchweapon"}
+{"sid": 341, "en": "SWITCH PLASMID       (HOLD TO ACTIVATE SELECTION RADIAL)", "where": "gui [controlscontainer] switchtoplasmid"}
+{"sid": 348, "en": "MELEE", "where": "gui [controlscontainer] melee"}
+{"sid": 350, "en": "MOVE", "where": "gui [controlscontainer] move"}
+{"sid": 351, "en": "LOOK", "where": "gui [controlscontainer] look"}
+{"sid": 352, "en": "PRESS / CROUCH", "where": "gui [controlscontainer] crouch"}
+{"sid": 353, "en": "PRESS / ZOOM", "where": "gui [controlscontainer] zoom"}
+{"sid": 354, "en": "controls - DEFAULT", "where": "gui [controlscontainer] controlsdefault"}
+{"sid": 355, "en": "Change Control Scheme", "where": "gui [controlscontainer] changecontrolscheme"}
+{"sid": 356, "en": "Save and close screen", "where": "gui [controlscontainer] saveandclosescreen"}
+{"sid": 358, "en": "controls - Alternate 1", "where": "gui [controlscontainer] controlsalternate1"}
+{"sid": 359, "en": "controls - Alternate 2", "where": "gui [controlscontainer] controlsalternate2"}
+{"sid": 360, "en": "controls - Alternate 3", "where": "gui [controlscontainer] controlsalternate3"}
+{"sid": 362, "en": "CLOSE", "where": "gui [craftingstation] close"}
+{"sid": 365, "en": "Select An Upgrade (This machine will be disabled after the upgrade is applied)", "where": "gui [craftingstation] selectone"}
+{"sid": 368, "en": "Product Name", "where": "gui [craftingstation] name"}
+{"sid": 370, "en": "Select An Upgrade\\r(This machine will be disabled \\rafter the upgrade is applied)", "where": "gui [craftingstation2] selectone"}
+{"sid": 372, "en": "SKIP", "where": "gui [cutscenecontainer] skip"}
+{"sid": 373, "en": "Exit Demo", "where": "gui [demoend] democontinue"}
+{"sid": 374, "en": "Continue", "where": "gui [demostart] democontinue"}
+{"sid": 375, "en": "START MINERVA'S DEN", "where": "gui [dlc4_title] startminerva"}
+{"sid": 384, "en": "Start/Fire", "where": "gui [dlcgame] firetext"}
+{"sid": 385, "en": "Exit", "where": "gui [dlcgame] exittext"}
+{"sid": 386, "en": "THE ADONIS BATHS", "where": "gui [dlcmenu] levname1"}
+{"sid": 387, "en": "ATLANTIC EXPRESS TRAIN UPKEEP", "where": "gui [dlcmenu] levname2"}
+{"sid": 388, "en": "PAUPER'S DROP MARKET", "where": "gui [dlcmenu] levname3"}
+{"sid": 389, "en": "SIMON WALES' CHURCH", "where": "gui [dlcmenu] levname4"}
+{"sid": 390, "en": "FOLLY OF DIONYSUS", "where": "gui [dlcmenu] levname5"}
+{"sid": 391, "en": "PERSEPHONE CELLBLOCK F", "where": "gui [dlcmenu] levname6"}
+{"sid": 392, "en": "It took dedication, smarts and plain old moxie, but you've finally made it big in Rapture. Now that you're on top, you deserve to relax in style! Visit the Adonis Luxury Resort's swimming pools and private saunas, or take the fast track to self-improvement with Plasmid Therapy.", "where": "gui [dlcmenu] map1"}
+{"sid": 393, "en": "Quick but cautious is the order of the day behind the scenes of The Atlantic Express. Just like the trains they repair, our maintenance staff exemplifies our uncompromising attitudes toward safety. Atlantic Express, Rapture's Fastest Way to Travel!", "where": "gui [dlcmenu] map2"}
+{"sid": 394, "en": "Deep down in the heart of Pauper's Drop is a little spot the locals call Market Square. If you're hungry, looking for an ADAM fix, or just need a dry bed for the night, the Market's got what you're looking for. Stop on by... but watch your back.", "where": "gui [dlcmenu] map3"}
+{"sid": 395, "en": "Feeling lost? Directionless? Alone, perhaps? Are you a compassionate soul, run ragged by the Rapture rat race? Fear not, my child, for you have a place in the flock of Father Simon Wales. Join the Rapture Family, and start down the true path to salvation.", "where": "gui [dlcmenu] map4"}
+{"sid": 396, "en": "Old traumas run deep. Doctor Sofia Lamb invites you to Dionysus Park, a place where we might cast off the shackles of the Self through communion with art, nature, and play. When you are ready to meet the new you, give yourself over to the Folly of Dionysus.", "where": "gui [dlcmenu] map5"}
+{"sid": 397, "en": "The Parasite eats away at the city, desiring reward without investment, and tearing down works it could never create. Voices of dissent and subversion erode the will of the individual. Progress towards groundbreaking genetic therapies is impeded by a lack of willing test subjects. Persephone Penal Colony, in opposition to the Parasite, offers solutions.", "where": "gui [dlcmenu] map6"}
+{"sid": 398, "en": "TEXT Map 7", "where": "gui [dlcmenu] map7"}
+{"sid": 399, "en": "TEXT Map 8", "where": "gui [dlcmenu] map8"}
+{"sid": 400, "en": "TEXT Map 9", "where": "gui [dlcmenu] map9"}
+{"sid": 401, "en": "TEXT Map 10", "where": "gui [dlcmenu] map10"}
+{"sid": 402, "en": "One star needed for next Trial unlock", "where": "gui [dlcmenu] trialunlocktext1"}
+{"sid": 403, "en": "Two stars needed for next Trial unlock", "where": "gui [dlcmenu] trialunlocktext2"}
+{"sid": 404, "en": "Three stars needed for next Trial unlock", "where": "gui [dlcmenu] trialunlocktext3"}
+{"sid": 405, "en": "Four stars needed for next Trial unlock", "where": "gui [dlcmenu] trialunlocktext4"}
+{"sid": 406, "en": "Five stars needed for next Trial unlock", "where": "gui [dlcmenu] trialunlocktext5"}
+{"sid": 407, "en": "Six stars needed for next Trial unlock", "where": "gui [dlcmenu] trialunlocktext6"}
+{"sid": 408, "en": "Finish all Trials to unlock Bonus Trials", "where": "gui [dlcmenu] trialunlocktext7"}
+{"sid": 409, "en": "Bonus Trial unlocked!", "where": "gui [dlcmenu] trialunlocktext8"}
+{"sid": 410, "en": "VIEW TRIAL PROGRESS", "where": "gui [dlcmenu] progresstext"}
+{"sid": 411, "en": "VIEW INSTRUCTIONS", "where": "gui [dlcmenu] instructionsbuttext"}
+{"sid": 412, "en": "PROTECTOR TRIALS", "where": "gui [dlcmenu] header_screen1"}
+{"sid": 414, "en": "new CONTENT has been unlocked in THE  progress menu !", "where": "gui [dlcmenu] newunlockeditemtext"}
+{"sid": 415, "en": "TRIAL INSTRUCTIONS", "where": "gui [dlcmenu] header_instruct"}
+{"sid": 416, "en": "Protect your Little Sister from Splicers while she gathers ADAM. The longer she gathers without being interrupted, the higher her ADAM Multiplier climbs. Keep her safe for maximum ADAM!\\r\\rYou earn a grade for completing each trial based on how much ADAM you gathered. You will also earn a score for completing each trial. The more ADAM you collect, the better your score. You will automatically collect money by killing attackers in the Protector Trials. Spend your money at vending machines for first aid kits, EVE hypos and ammo. \\r\\rSuccessfully complete a trial to unlock Stars. Collect Stars to unlock additional trials and rewards in the Progress Menu. View the Progress Menu from the Protector Trials Menu or after completing a Trial.\\r", "where": "gui [dlcmenu] trialinstructions"}
+{"sid": 417, "en": "Prepare for the BioShock 2 Protector Trials!", "where": "gui [dlcmenu] trialtitle"}
+{"sid": 418, "en": "WEAPONS: Rivet Gun, Shotgun, Machine Gun", "where": "gui [dlcmenu] map1easywep"}
+{"sid": 419, "en": "PLASMIDS: Incinerate! 1, Electro Bolt 1, Insect Swarm 1", "where": "gui [dlcmenu] map1easyplas"}
+{"sid": 420, "en": "TONICS: Armored Shell", "where": "gui [dlcmenu] map1easyton"}
+{"sid": 421, "en": "WEAPONS: Drill, Rivet Gun", "where": "gui [dlcmenu] map1medwep"}
+{"sid": 422, "en": "PLASMIDS: Electro Bolt 1, Decoy 2", "where": "gui [dlcmenu] map1medplas"}
+{"sid": 423, "en": "WEAPONS: Shotgun, Speargun", "where": "gui [dlcmenu] map1hardwep"}
+{"sid": 424, "en": "PLASMIDS: Hypnotize 1", "where": "gui [dlcmenu] map1hardplas"}
+{"sid": 425, "en": "WEAPONS: All", "where": "gui [dlcmenu] mapbonuswep"}
+{"sid": 426, "en": "PLASMIDS: All", "where": "gui [dlcmenu] mapbonusplas"}
+{"sid": 427, "en": "WEAPONS: Machine Gun, Hack Tool", "where": "gui [dlcmenu] map2easywep"}
+{"sid": 428, "en": "PLASMIDS: Security Command 2", "where": "gui [dlcmenu] map2easyplas"}
+{"sid": 429, "en": "TONICS: Handyman", "where": "gui [dlcmenu] map2easyton"}
+{"sid": 430, "en": "WEAPONS: Rivet Gun, Grenade Launcher, Speargun", "where": "gui [dlcmenu] map2medwep"}
+{"sid": 431, "en": "PLASMIDS: Electro Bolt 1, Cyclone Trap 2, Decoy 2", "where": "gui [dlcmenu] map2medplas"}
+{"sid": 432, "en": "WEAPONS: Drill", "where": "gui [dlcmenu] map2hardwep"}
+{"sid": 433, "en": "PLASMIDS: Insect Swarm 1", "where": "gui [dlcmenu] map2hardplas"}
+{"sid": 434, "en": "TONICS: Armored Shell, Drill Vampire, Drill Power", "where": "gui [dlcmenu] map2hardton"}
+{"sid": 435, "en": "WEAPONS: Rivet Gun, Speargun, Shotgun", "where": "gui [dlcmenu] map3easywep"}
+{"sid": 436, "en": "PLASMIDS: Cyclone Trap 1, Decoy 2", "where": "gui [dlcmenu] map3easyplas"}
+{"sid": 437, "en": "TONICS: Fountain of Youth, Head Hunter", "where": "gui [dlcmenu] map3easyton"}
+{"sid": 438, "en": "PLASMIDS: Incinerate! 2, Winter Blast 2", "where": "gui [dlcmenu] map3medplas"}
+{"sid": 439, "en": "TONICS: Ice Storm", "where": "gui [dlcmenu] map3medton"}
+{"sid": 440, "en": "WEAPONS: Drill, Hack Tool", "where": "gui [dlcmenu] map3hardwep"}
+{"sid": 441, "en": "PLASMIDS: Insect Swarm 2, Security Command 2", "where": "gui [dlcmenu] map3hardplas"}
+{"sid": 442, "en": "WEAPONS: Drill, Grenade Launcher", "where": "gui [dlcmenu] map4easywep"}
+{"sid": 443, "en": "PLASMIDS: Telekinesis 2, Decoy 2", "where": "gui [dlcmenu] map4easyplas"}
+{"sid": 444, "en": "WEAPONS: Speargun, Hack Tool", "where": "gui [dlcmenu] map4medwep"}
+{"sid": 445, "en": "WEAPONS: Machine Gun", "where": "gui [dlcmenu] map4hardwep"}
+{"sid": 446, "en": "PLASMIDS: Cyclone Trap 2, Incinerate! 2", "where": "gui [dlcmenu] map4hardplas"}
+{"sid": 447, "en": "TONICS: Fire Storm", "where": "gui [dlcmenu] map4hardton"}
+{"sid": 448, "en": "WEAPONS: Machine Gun, Grenade Launcher", "where": "gui [dlcmenu] map5easywep"}
+{"sid": 449, "en": "PLASMIDS: Electro Bolt 2, Incinerate! 2", "where": "gui [dlcmenu] map5easyplas"}
+{"sid": 450, "en": "WEAPONS: Rivet Gun, Shotgun, Speargun", "where": "gui [dlcmenu] map5medwep"}
+{"sid": 451, "en": "PLASMIDS: Decoy 2, Hypnotize 1", "where": "gui [dlcmenu] map5medplas"}
+{"sid": 452, "en": "WEAPONS: None", "where": "gui [dlcmenu] map5hardwep"}
+{"sid": 453, "en": "PLASMIDS: Electro Bolt 3, Incinerate! 3, Cyclone Trap 3, Decoy 3", "where": "gui [dlcmenu] map5hardplas"}
+{"sid": 454, "en": "TONICS: Elemental Vampire, Elemental Sponge, Fountain of Youth, Elemental Storm", "where": "gui [dlcmenu] map5hardton"}
+{"sid": 455, "en": "WEAPONS: Grenade Launcher, Hack Tool", "where": "gui [dlcmenu] map6easywep"}
+{"sid": 456, "en": "PLASMIDS: Incinerate! 2, Telekinesis 2", "where": "gui [dlcmenu] map6easyplas"}
+{"sid": 457, "en": "TONICS: Armored Shell 2", "where": "gui [dlcmenu] map6easyton"}
+{"sid": 458, "en": "WEAPONS: Drill, Shotgun", "where": "gui [dlcmenu] map6medwep"}
+{"sid": 459, "en": "PLASMIDS: Winter Blast 2, Cyclone Trap 2", "where": "gui [dlcmenu] map6medplas"}
+{"sid": 460, "en": "TONICS: Armored Shell, Freezing Drill, Ice Storm", "where": "gui [dlcmenu] map6medton"}
+{"sid": 461, "en": "WEAPONS: Rivet Gun, Speargun", "where": "gui [dlcmenu] map6hardwep"}
+{"sid": 462, "en": "PLASMIDS: Electro Bolt 2, Decoy 2", "where": "gui [dlcmenu] map6hardplas"}
+{"sid": 463, "en": "TONICS: Armored Shell, Head Hunter, EVE Link, EVE Expert", "where": "gui [dlcmenu] map6hardton"}
+{"sid": 464, "en": "TRIAL 1", "where": "gui [dlcmenu] diffeasy"}
+{"sid": 465, "en": "TRIAL 2", "where": "gui [dlcmenu] diffnorm"}
+{"sid": 466, "en": "TRIAL 3", "where": "gui [dlcmenu] diffhard"}
+{"sid": 467, "en": "BONUS TRIAL", "where": "gui [dlcmenu] diffimpossible"}
+{"sid": 468, "en": "THE adonis BATHS", "where": "gui [dlcmenu] header_map2"}
+{"sid": 469, "en": "atlantic express TRAIN UPKEEP", "where": "gui [dlcmenu] header_map3"}
+{"sid": 470, "en": "pauper's drop market", "where": "gui [dlcmenu] header_map4"}
+{"sid": 471, "en": "simon wales' church", "where": "gui [dlcmenu] header_map5"}
+{"sid": 472, "en": "folly of dionysus", "where": "gui [dlcmenu] header_map6"}
+{"sid": 473, "en": "persephone CELLBLOCK F", "where": "gui [dlcmenu] header_map7"}
+{"sid": 474, "en": "LEVEL NAME", "where": "gui [dlcmenu] header_map8"}
+{"sid": 475, "en": "OVERALL GRADE", "where": "gui [dlcmenu] overallscore"}
+{"sid": 476, "en": "TOTAL ADAM", "where": "gui [dlcmenu] totaladam"}
+{"sid": 477, "en": "STARS UNLOCKED:", "where": "gui [dlcmenu] starsunlocked"}
+{"sid": 478, "en": "ALL TIME BEST GRADE", "where": "gui [dlcmenu] bestscore"}
+{"sid": 479, "en": "YOU HAVE EXPIRED!", "where": "gui [dlcmenu] youdied"}
+{"sid": 480, "en": "you made it!", "where": "gui [dlcmenu] youwon"}
+{"sid": 481, "en": "SAVING CONTENT.\\nPLEASE DON'T TURN OFF YOUR CONSOLE", "where": "gui [dlcmenu] dlcsavingtext"}
+{"sid": 482, "en": "TRIAL results", "where": "gui [dlcmenu] header_screen4"}
+{"sid": 483, "en": "TRIAL SELECTION", "where": "gui [dlcmenu] dlcexit"}
+{"sid": 484, "en": "RETRY", "where": "gui [dlcmenu] dlcretry"}
+{"sid": 485, "en": "View progress", "where": "gui [dlcmenu] dlcprogress"}
+{"sid": 486, "en": "LAUNCH TRAILER: The BioShock 2 launch trailer set the tone for the game in the weeks before its launch.", "where": "gui [dlcmenu] unlockedtext1"}
+{"sid": 487, "en": "CHARACTERS 1: Concept art adding to the already-rich ecology of Big Daddies and the 'angels' sought by Little Sisters.", "where": "gui [dlcmenu] unlockedtext2"}
+{"sid": 488, "en": "CHARACTERS 2: Father Simon Wales, an early version of Eleanor and a concept for the Little Brother (which didn't make it into BioShock 2).", "where": "gui [dlcmenu] unlockedtext3"}
+{"sid": 489, "en": "OPENING ANIMATIC 1: An early idea for the beginning of BioShock 2.", "where": "gui [dlcmenu] unlockedtext4"}
+{"sid": 490, "en": "DECORATION: Rapture's Art Deco aesthetic is reflected even in the details.", "where": "gui [dlcmenu] unlockedtext5"}
+{"sid": 491, "en": "ENVIRONMENT PAINTINGS: Concept paintings to inspire some areas in BioShock 2, as well as paintings used in the skyboxes.", "where": "gui [dlcmenu] unlockedtext6"}
+{"sid": 492, "en": "HARVESTING ANIMATIC: A proposed cutscene detailing how the player had earlier harvested their bonded Little Sister.", "where": "gui [dlcmenu] unlockedtext7"}
+{"sid": 493, "en": "RYAN AMUSEMENTS: Ideas for the animatronics eventually found in The Journey to the Surface.", "where": "gui [dlcmenu] unlockedtext8"}
+{"sid": 494, "en": "FINE ART: Original paintings found throughout Rapture in BioShock 2.", "where": "gui [dlcmenu] unlockedtext9"}
+{"sid": 495, "en": "RESCUING ANIMATIC: A proposed cut scene detailing how the player had earlier saved their bonded Little Sister.", "where": "gui [dlcmenu] unlockedtext10"}
+{"sid": 496, "en": "PUBLICITY RENDERS: High-resolution images of Subject Delta and the Big Sister were used on magazine covers and pull-out posters.", "where": "gui [dlcmenu] unlockedtext11"}
+{"sid": 497, "en": "MINERVA'S DEN: A preview of Minerva's Den, home to Rapture Central Computing.", "where": "gui [dlcmenu] unlockedtext12"}
+{"sid": 498, "en": "OPENING ANIMATIC 2: An early idea for a diver stumbling upon Rapture as a way to open BioShock 2.", "where": "gui [dlcmenu] unlockedtext13"}
+{"sid": 499, "en": "tRIAl PROGRESS", "where": "gui [dlcmenu] header_screen6"}
+{"sid": 500, "en": "SAVING CONTENT. PLEASE DON'T TURN OFF THE PlayStation®4 SYSTEM", "where": "gui [dlcmenu] dlcsavingtextorbis"}
+{"sid": 501, "en": "SAVING CONTENT. PLEASE DON'T TURN OFF YOUR COMPUTER.", "where": "gui [dlcmenu] dlcsavingtextpc"}
+{"sid": 502, "en": "START PROTECTOR TRIALS", "where": "gui [dlc_title] starttrials"}
+{"sid": 507, "en": "Your father was teriffied the world would try to steal the secrets of his city.", "where": "gui [endingmovieharvestedgatherers] badending5"}
+{"sid": 541, "en": "Reveal hidden tiles by selecting them and pressing A. Once revealed, tiles can be swapped by pressing A again.", "where": "gui [hacking] hiddentext"}
+{"sid": 566, "en": "Increase Flow Speed", "where": "gui [hackingpc] speedflowtext"}
+{"sid": 574, "en": "XXX", "where": "gui [hudpc] hudtake"}
+{"sid": 577, "en": "harvest", "where": "gui [hudpc] hudmurder"}
+{"sid": 578, "en": "Adopt", "where": "gui [hudpc] hudsave"}
+{"sid": 581, "en": "Buyout", "where": "gui [hudpc] hackbuyout"}
+{"sid": 582, "en": "B -", "where": "gui [hudpc] bkey"}
+{"sid": 584, "en": "Abort", "where": "gui [hudpc] hackabort"}
+{"sid": 588, "en": "Body Researched!", "where": "gui [hudpc] bodyresearched"}
+{"sid": 590, "en": "Insufficient Funds!", "where": "gui [hudpc] insufficientfunds"}
+{"sid": 594, "en": "Drill Fuel", "where": "gui [hudpc] ammodrillfuel"}
+{"sid": 595, "en": "USE EVE HYPO NOW", "where": "gui [hudpc] radialuseevetext"}
+{"sid": 596, "en": "USE FIRST AID KIT NOW", "where": "gui [hudpc] radialusehealthtext"}
+{"sid": 600, "en": "Gathering ADAM\\r", "where": "gui [hudpc] gatheringadam"}
+{"sid": 601, "en": "Gathers", "where": "gui [hudpc] gathers"}
+{"sid": 605, "en": "Receiving Radio Broadcast...", "where": "gui [hudpc] optionallogstext"}
+{"sid": 606, "en": "<img src=Button_Back>  WHAT IS THIS?", "where": "gui [hudpc] whatisthis"}
+{"sid": 612, "en": "text text text text text", "where": "gui [ingamemanual] descriptiontitle"}
+{"sid": 617, "en": "RESEARCH", "where": "gui [ingamemanual] manualresearchtext"}
+{"sid": 619, "en": "Previous", "where": "gui [ingamemanual] previous"}
+{"sid": 620, "en": "Scroll", "where": "gui [ingamemanual] scrolltext"}
+{"sid": 621, "en": "Return to Game", "where": "gui [ingamemanual] returntogame"}
+{"sid": 622, "en": "Next", "where": "gui [ingamemanual] next"}
+{"sid": 628, "en": "CART GARAGE", "where": "gui [maps] 3-arcadia_langfordsoffice"}
+{"sid": 636, "en": "FONTAINE FUTURISTICS", "where": "gui [maps_abyss] aby-fontainefuturistics"}
+{"sid": 637, "en": "OFFICES", "where": "gui [maps_abyss] aby-offices"}
+{"sid": 638, "en": "TRAIN STATION", "where": "gui [maps_abyss] aby-trainstation"}
+{"sid": 639, "en": "LAB AIRLOCK", "where": "gui [maps_abyss] aby-labairlock"}
+{"sid": 641, "en": "SECURITY", "where": "gui [maps_abyss] aby-security"}
+{"sid": 642, "en": "THEATER", "where": "gui [maps_abyss] aby-theater"}
+{"sid": 643, "en": "SHOWERS", "where": "gui [maps_abyss] aby-showers"}
+{"sid": 644, "en": "ADAM RESEARCH LABORATORY", "where": "gui [maps_abyss] aby-adamresearchlab"}
+{"sid": 645, "en": "LIVE TEST FACILITY", "where": "gui [maps_abyss] aby-livetestfacility"}
+{"sid": 647, "en": "AMMO\\rBANDITO", "where": "gui [maps_abyss] ammobandito"}
+{"sid": 648, "en": "VENT", "where": "gui [maps_abyss] vent"}
+{"sid": 649, "en": "LITTLE\\rSISTER", "where": "gui [maps_abyss] littlesister"}
+{"sid": 650, "en": "MCCLENDON ROBOTICS", "where": "gui [maps_dlc4_minerva_a] mina_robotics"}
+{"sid": 651, "en": "ROBOTICS WORKSHOP", "where": "gui [maps_dlc4_minerva_a] mina_robotworkshop"}
+{"sid": 652, "en": "ROBOTICS SHOWROOM", "where": "gui [maps_dlc4_minerva_a] mina_robotshowroom"}
+{"sid": 653, "en": "ARCHIVES WAREHOUSE", "where": "gui [maps_dlc4_minerva_a] mina_warehousebalcony"}
+{"sid": 654, "en": "AIR-TITE ARCHIVES", "where": "gui [maps_dlc4_minerva_a] mina_archives"}
+{"sid": 655, "en": "RAPTURE CENTRAL COMPUTING", "where": "gui [maps_dlc4_minerva_a] mina_rcc"}
+{"sid": 656, "en": "BOARDROOM", "where": "gui [maps_dlc4_minerva_a] mina_boardroom"}
+{"sid": 657, "en": "OFFICE OF C.M. PORTER", "where": "gui [maps_dlc4_minerva_a] mina_execporter"}
+{"sid": 658, "en": "ENTRY WAY", "where": "gui [maps_dlc4_minerva_b] minb_entryway"}
+{"sid": 659, "en": "AIRLOCK", "where": "gui [maps_dlc4_minerva_b] minb_airlock"}
+{"sid": 660, "en": "PROGRAMMING", "where": "gui [maps_dlc4_minerva_b] minb_programming"}
+{"sid": 661, "en": "OFFICE OF REED WAHL", "where": "gui [maps_dlc4_minerva_b] minb_reedroom"}
+{"sid": 662, "en": "CORE ACCESS", "where": "gui [maps_dlc4_minerva_b] minb_coreaccess"}
+{"sid": 663, "en": "CLIMATE CONTROL", "where": "gui [maps_dlc4_minerva_b] minb_ventilation"}
+{"sid": 664, "en": "BATHYSPHERE DOCK", "where": "gui [maps_dlc4_minerva_c] minc_bathdock"}
+{"sid": 665, "en": "COMPUTER CORE", "where": "gui [maps_dlc4_minerva_c] minc_compcore"}
+{"sid": 666, "en": "ACCESS SHAFTS", "where": "gui [maps_dlc4_minerva_c] minc_accessshaft"}
+{"sid": 667, "en": "EXAMINATION ROOMS", "where": "gui [maps_eden] edn-examinationroom"}
+{"sid": 668, "en": "THERAPY ENTRANCE", "where": "gui [maps_eden] edn-therapyentrance"}
+{"sid": 669, "en": "CELL BLOCKS", "where": "gui [maps_eden] edn-cellblocks"}
+{"sid": 670, "en": "LAMB'S OFFICE", "where": "gui [maps_eden] edn-lambsoffice"}
+{"sid": 671, "en": "MAIN ATRIUM", "where": "gui [maps_eden] edn-mainatrium"}
+{"sid": 672, "en": "QUARANTINE ROOM", "where": "gui [maps_eden] edn-quarantineroom"}
+{"sid": 673, "en": "JOURNEY TO THE SURFACE", "where": "gui [maps_education] edu-journeytothesurface"}
+{"sid": 674, "en": "MUSEUM ENTRANCE", "where": "gui [maps_education] edu-museumentrance"}
+{"sid": 675, "en": "EL DORADO", "where": "gui [maps_education] edu-eldorado"}
+{"sid": 676, "en": "HALL OF THE FUTURE", "where": "gui [maps_education] edu-hallofthefuture"}
+{"sid": 678, "en": "TRITON THEATER", "where": "gui [maps_gallery] gal-tritontheater"}
+{"sid": 679, "en": "COHEN'S COLLECTION", "where": "gui [maps_gallery] gal-cohen'scollection"}
+{"sid": 680, "en": "PARK", "where": "gui [maps_gallery] gal-park"}
+{"sid": 681, "en": "OCEAN ENTRANCE", "where": "gui [maps_gallery] gal-oceanentrance"}
+{"sid": 682, "en": "IMAGO FINE ARTS", "where": "gui [maps_gallery] gal-imagofinearts"}
+{"sid": 683, "en": "J.FISCHER GALLERY", "where": "gui [maps_gallery] gal-jfischergallery"}
+{"sid": 684, "en": "BASEMENT STORAGE", "where": "gui [maps_gallery] gal-basementstorage"}
+{"sid": 685, "en": "THE SINCLAIR DELUXE TENEMENTS", "where": "gui [maps_ghetto] get-thesinclairdeluxetenements"}
+{"sid": 686, "en": "TOWN SQUARE", "where": "gui [maps_ghetto] get-townsquare"}
+{"sid": 688, "en": "DINER", "where": "gui [maps_ghetto] get-diner"}
+{"sid": 689, "en": "THE LIMBO ROOM ENTRANCE", "where": "gui [maps_ghetto] get-thelimboroomentrance"}
+{"sid": 690, "en": "THE LIMBO ROOM", "where": "gui [maps_ghetto] get-thelimboroom"}
+{"sid": 691, "en": "LAUNDRY ROOM", "where": "gui [maps_gulag] gul-laundryroom"}
+{"sid": 692, "en": "ADMINISTRATION OFFICES", "where": "gui [maps_gulag] gul-administrationoffices"}
+{"sid": 693, "en": "DOCKING PLATFORM", "where": "gui [maps_gulag] gul-dockingplatform"}
+{"sid": 694, "en": "SOLITARY", "where": "gui [maps_gulag] gul-solitary"}
+{"sid": 695, "en": "HOLDING", "where": "gui [maps_gulag] gul-holding"}
+{"sid": 696, "en": "CAFETERIA", "where": "gui [maps_gulag] gul-cafeteria"}
+{"sid": 697, "en": "PEDIATRIC WARD", "where": "gui [maps_gulag] gul-pediatricward"}
+{"sid": 698, "en": "THERAPY", "where": "gui [maps_gulag] gul-therapy"}
+{"sid": 699, "en": "BLOCK D", "where": "gui [maps_gulag] gul-blockd"}
+{"sid": 700, "en": "BLOCK C", "where": "gui [maps_gulag] gul-blockc"}
+{"sid": 701, "en": "BLOCK B", "where": "gui [maps_gulag] gul-blockb"}
+{"sid": 702, "en": "BLOCK A", "where": "gui [maps_gulag] gul-blocka"}
+{"sid": 703, "en": "WARD A", "where": "gui [maps_gulag] gul-warda"}
+{"sid": 704, "en": "WARD B", "where": "gui [maps_gulag] gul-wardb"}
+{"sid": 705, "en": "INFIRMARY", "where": "gui [maps_gulag] gul-infirmary"}
+{"sid": 707, "en": "PLAZA HEDONE", "where": "gui [maps_redlight] red-plazahedone"}
+{"sid": 708, "en": "THE PINK PEARL", "where": "gui [maps_redlight] red-thepinkpearl"}
+{"sid": 709, "en": "MAINTENANCE AREA", "where": "gui [maps_redlight] red-maintenancearea"}
+{"sid": 710, "en": "MERMAID LOUNGE", "where": "gui [maps_redlight] red-mermaidlounge"}
+{"sid": 711, "en": "LITTLE EDEN PLAZA", "where": "gui [maps_redlight] red-littleedenplaza"}
+{"sid": 712, "en": "DIONYSUS PARK ENTRANCE", "where": "gui [maps_redlight] red-dionysusparkentrance"}
+{"sid": 713, "en": "PUMP CONTROL SUBSTATION 5", "where": "gui [maps_redlight] red-pumpcontrolsubstation5"}
+{"sid": 714, "en": "SECRET LAB", "where": "gui [maps_redlight] red-secretlab"}
+{"sid": 715, "en": "LITTLE SISTER ORPHANAGE", "where": "gui [maps_redlight] red-littlesisterorphanage"}
+{"sid": 716, "en": "SECURITY OFFICE", "where": "gui [maps_welcomeback] wel-securityoffice"}
+{"sid": 717, "en": "WORKSHOP 6A", "where": "gui [maps_welcomeback] wel-workshop6a"}
+{"sid": 718, "en": "WORKSHOP 6B", "where": "gui [maps_welcomeback] wel-workshop6b"}
+{"sid": 719, "en": "SWITCHING HUB", "where": "gui [maps_welcomeback] wel-switchinghub"}
+{"sid": 720, "en": "DRAFTING ROOM", "where": "gui [maps_welcomeback] wel-draftingroom"}
+{"sid": 749, "en": "The 2K Account you are attempting to link is already linked to another Nintendo Account. Please via accounts.2k.com and unlink that account, then try again.", "where": "gui [pause] accountalreadylinkedbodynx"}
+{"sid": 750, "en": "The 2K Account you are attempting to link is already linked to another Account on PlayStation™Network. Please via accounts.2k.com and unlink that account, then try again.", "where": "gui [pause] accountalreadylinkedbodyps"}
+{"sid": 751, "en": "The 2K Account you are attempting to link is already linked to another Xbox Live Profile. Please via accounts.2k.com and unlink that account, then try again.", "where": "gui [pause] accountalreadylinkedbodyxbox"}
+{"sid": 782, "en": "Controls", "where": "gui [pause] mainscreencontrols"}
+{"sid": 783, "en": "RESUME Game", "where": "gui [pause] mainscreenresume"}
+{"sid": 784, "en": "Quit to Main Menu", "where": "gui [pause] mainscreenquittomain"}
+{"sid": 785, "en": "RETURN TO GAME", "where": "gui [pause] returntogame"}
+{"sid": 786, "en": "LEFT/RIGHT - ADJUST", "where": "gui [pause] changevalue"}
+{"sid": 787, "en": "PAUSE MENU", "where": "gui [pause] header_pause"}
+{"sid": 789, "en": "Quit to the main menu? Unsaved progress will be lost.\\r\\r", "where": "gui [pause] quittomainconfirmtext"}
+{"sid": 790, "en": "CHANGE STORAGE DEVICE", "where": "gui [pause] savetomemorycardtext"}
+{"sid": 791, "en": "Overwrite existing save? Previously saved progress will be lost.", "where": "gui [pause] overwritesaveconfirmtext"}
+{"sid": 792, "en": "Delete saved game? Saved progress will be lost.", "where": "gui [pause] deletesaveconfirmtext2"}
+{"sid": 793, "en": "Load saved game?  Unsaved progress will be lost.\\r", "where": "gui [pause] deletesaveconfirmtext"}
+{"sid": 794, "en": "SCROLL LIST", "where": "gui [pause] scroll list"}
+{"sid": 795, "en": "Single Player Options", "where": "gui [pause] singleplayeroptions"}
+{"sid": 796, "en": "General Options", "where": "gui [pause] generaloptions"}
+{"sid": 800, "en": "DEBUG MENU", "where": "gui [pause] header_options"}
+{"sid": 803, "en": "Credits", "where": "gui [pause] frontendcredits"}
+{"sid": 805, "en": "LAUNCH HELP", "where": "gui [pause] xboxlaunchhelp"}
+{"sid": 807, "en": "Start Game", "where": "gui [pause] titlesingleplayer"}
+{"sid": 808, "en": "multiplayer", "where": "gui [pause] titlemultiplayer"}
+{"sid": 811, "en": "Customize Controls", "where": "gui [pause] customizecontrols"}
+{"sid": 819, "en": "THIS CHANGE WILL NOT TAKE EFFECT UNTIL IN GAME", "where": "gui [pause] ingamewarning"}
+{"sid": 820, "en": "Select Profile", "where": "gui [pause] xboxselectprofile"}
+{"sid": 821, "en": "Changing the difficulty can affect your Achievements.  Continue?", "where": "gui [pause] achievementwarningmessagetext"}
+{"sid": 822, "en": "Changing the difficulty can affect your Trophies.  Continue?", "where": "gui [pause] trophywarningmessagetext"}
+{"sid": 837, "en": "Changing the difficulty can affect your achievements.  Continue?", "where": "gui [pausepc] achievementwarningmessagetext"}
+{"sid": 838, "en": "Resume game", "where": "gui [pausepc] mainscreenresume"}
+{"sid": 840, "en": "Load", "where": "gui [pausepc] mainscreenload"}
+{"sid": 841, "en": "Quit to Windows", "where": "gui [pausepc] mainscreenquittowindows"}
+{"sid": 842, "en": "pause menu", "where": "gui [pausepc] header_pause"}
+{"sid": 845, "en": "Delete Saved Game?", "where": "gui [pausepc] deletesavegameconfirmtext"}
+{"sid": 846, "en": "Overwrite Saved Game?", "where": "gui [pausepc] overwritesavegameconfirmtext"}
+{"sid": 849, "en": "Performing the Graphics Change You requested. This may cause BioShock 2 to pause temporarily, Please Wait.\\r\\r", "where": "gui [pausepc] graphicschangingtext"}
+{"sid": 861, "en": "PRESS NEW KEY FOR BINDING!", "where": "gui [pausepc] bindingwarning"}
+{"sid": 862, "en": "downloadable content", "where": "gui [pausepc] header_dlc"}
+{"sid": 866, "en": "STUB OPTIONS 10", "where": "gui [pausepc] header_stuboptions10"}
+{"sid": 867, "en": "New Game", "where": "gui [pausepc] frontendnewgame"}
+{"sid": 868, "en": "Load Game", "where": "gui [pausepc] frontendloadgame"}
+{"sid": 869, "en": "Quit to Windows?\\r\\r", "where": "gui [pausepc] exittowindowsmainmenuconfirmtext"}
+{"sid": 870, "en": "Quit to Multiplayer?\\r\\r", "where": "gui [pausepc] exittompconfirmation"}
+{"sid": 871, "en": "Quit to Multiplayer", "where": "gui [pausepc] exittomultiplayer"}
+{"sid": 872, "en": "Single Player", "where": "gui [pausepc] frontendsingleplayer"}
+{"sid": 873, "en": "Downloadable Content", "where": "gui [pausepc] downloadablecontent"}
+{"sid": 874, "en": "play downloadable content", "where": "gui [pausepc] playdlc"}
+{"sid": 875, "en": "Press <img src=Key_Delete>, <img src=Button_Y> to delete a save", "where": "gui [pausepc] deletesavegametext"}
+{"sid": 876, "en": "The 2K Account you are attempting to link is already linked to another Epic Account. Please via accounts.2k.com and unlink that account, then try again.", "where": "gui [pausepc] accountalreadylinkedbodyepic"}
+{"sid": 877, "en": "The 2K Account you are attempting to link is already linked to another Steam Account. Please via accounts.2k.com and unlink that account, then try again.", "where": "gui [pausepc] accountalreadylinkedbodysteam"}
+{"sid": 879, "en": "Are you sure you want to unlink your 2K Account? Unlinking your account may impact game functionality and eligibility for 2K rewards and special offers. For more information, please visit 2K Support at support.2k.com.", "where": "gui [pausepc] unlinkaccountbody"}
+{"sid": 880, "en": "DOWNLOADABLE CONTENT", "where": "gui [pausepc] frontenddlc"}
+{"sid": 882, "en": "Keep this resolution?  Reverting changes in:", "where": "gui [pcoptionstemp] changeresolutionmessagetext"}
+{"sid": 886, "en": "Press DELETE \\rto delete a save", "where": "gui [pcoptionstemp] deletesavegametext"}
+{"sid": 889, "en": "LEFT/RIGHT OR CLICK TO ADJUST", "where": "gui [pcoptionstemp] changevalue"}
+{"sid": 890, "en": "Graphics\\rOptions", "where": "gui [pcoptionstemp] header_stuboptions1"}
+{"sid": 891, "en": "STUB OPTIONS 5", "where": "gui [pcoptionstemp] header_stuboptions5"}
+{"sid": 892, "en": "Microsoft Gaming Services Not Found", "where": "gui [gdkmessages] microsoftgdknotfoundtitle"}
+{"sid": 893, "en": "Microsoft Gaming Services Out-of-Date", "where": "gui [gdkmessages] microsoftgdkneedsupdatetitle"}
+{"sid": 894, "en": "Gaming Services Repair Tool", "where": "gui [gdkmessages] microsoftgdknotfoundorneedsupdatemessage"}
+{"sid": 895, "en": "Microsoft Gaming Services Reported Unknown Error", "where": "gui [gdkmessages] microsoftgdkunknownerrortitle"}
+{"sid": 896, "en": "Microsoft Xbox Services Reported Unknown Error", "where": "gui [gdkmessages] microsoftxboxservicesunknownerrortitle"}
+{"sid": 901, "en": "Tonics", "where": "gui [plasmidequipstation] tonics"}
+{"sid": 902, "en": "Stored Plasmids:", "where": "gui [plasmidequipstation] storedplasmids"}
+{"sid": 903, "en": "Stored Tonics:", "where": "gui [plasmidequipstation] storedtonics"}
+{"sid": 904, "en": "CLEAR SLOT", "where": "gui [plasmidequipstation] clearslot"}
+{"sid": 906, "en": "Customize", "where": "gui [plasmidequipstation] step1"}
+{"sid": 907, "en": "Replace", "where": "gui [plasmidequipstation] step2"}
+{"sid": 909, "en": "Choose", "where": "gui [plasmidequipstationpc] choose"}
+{"sid": 910, "en": "Current Track:", "where": "gui [plasmidequipstationpc] selectedtrack"}
+{"sid": 911, "en": "Gene Tonics", "where": "gui [plasmidequipstationpc] headertonics"}
+{"sid": 912, "en": "Select Slot", "where": "gui [plasmidequipstationpc] step2"}
+{"sid": 913, "en": "PRESS <img src=Key_Space> TO CONTINUE", "where": "gui [plasmidtrainingcontainer] training_close"}
+{"sid": 914, "en": "PRESS <img src=Button_A> TO CONTINUE", "where": "gui [plasmidtrainingcontainer] training_close_console"}
+{"sid": 915, "en": "No Plasmids to use in new slot.", "where": "gui [plasminow] description"}
+{"sid": 919, "en": "EQUIP", "where": "gui [plasminow] equip"}
+{"sid": 922, "en": "PLACE IN SLOT", "where": "gui [plasminowpc] plasminowconfirm"}
+{"sid": 925, "en": "Bioshock 2", "where": "gui [progressbar] bioshock2"}
+{"sid": 926, "en": "START LEVEL", "where": "gui [progressbar] startlevel"}
+{"sid": 927, "en": "PRESS <img src=Key_SPACE> TO CONTINUE", "where": "gui [progressbar] continue"}
+{"sid": 928, "en": "You can SAVE your game from the PAUSE menu.", "where": "gui [progressbar] nowloadingtext"}
+{"sid": 929, "en": "saving content.", "where": "gui [progressbar_abyss] savingtext"}
+{"sid": 930, "en": "persephone", "where": "gui [progressbar_eden] eden"}
+{"sid": 931, "en": "saving content", "where": "gui [progressbar_eden] savingtext"}
+{"sid": 932, "en": "INNER persephone", "where": "gui [progressbar_gulag] gulag"}
+{"sid": 933, "en": "MINERVA'S DEN", "where": "gui [progressbar_minerva_a] minervaa"}
+{"sid": 934, "en": "OPERATIONS", "where": "gui [progressbar_minerva_b] minervab"}
+{"sid": 935, "en": "THE THINKER", "where": "gui [progressbar_minerva_c] minervac"}
+{"sid": 936, "en": "center", "where": "gui [progressbar_prelude-2] loadingtext.align"}
+{"sid": 937, "en": "Rapture: 1958", "where": "gui [progressbar_prelude] prelude1958"}
+{"sid": 938, "en": "TEN YEARS LATER", "where": "gui [progressbar_prelude] prelude1968"}
+{"sid": 939, "en": "The Atlantic Express", "where": "gui [progressbar_prelude] welcomeback"}
+{"sid": 940, "en": "Siren Alley", "where": "gui [progressbar_prelude] redlight"}
+{"sid": 941, "en": "lamb", "where": "gui [progressbar_prelude] eden"}
+{"sid": 942, "en": "Atlantic Express TRAIN UPKEEP", "where": "gui [progressbar_welcomebackmaintenance] dlc_map2"}
+{"sid": 945, "en": "PRESS / \\rZOOM", "where": "gui [ps4controlscontainer] zoom"}
+{"sid": 946, "en": "Saving content.\\nPlease don't turn off the console.", "where": "gui [savebar] nowsavingtext"}
+{"sid": 947, "en": "Saving content.\\nPlease don't turn off the PlayStation®4 system.", "where": "gui [savebar] nowsavingtextorbis"}
+{"sid": 948, "en": "Saving content.\\nPlease don't turn off the computer.", "where": "gui [savebar] nowsavingtextpc"}
+{"sid": 949, "en": "Saving content.\\nPlease don't turn off the Nintendo Switch™ console.", "where": "gui [savebar] nowsavingtextnx"}
+{"sid": 1032, "en": "Down A Floor", "where": "gui [sharedlibrary] downafloor"}
+{"sid": 1033, "en": "Up A Floor", "where": "gui [sharedlibrary] upafloor"}
+{"sid": 1035, "en": "Goal Info", "where": "gui [sharedlibrary] goaltext"}
+{"sid": 1037, "en": "Hide Info", "where": "gui [sharedlibrary] hidegoaltext"}
+{"sid": 1038, "en": "Hide Hint", "where": "gui [sharedlibrary] hidehint"}
+{"sid": 1039, "en": "No Tonics to use in new slot.", "where": "gui [tonicnow] description"}
+{"sid": 1040, "en": "NEW RESEARCH        LEVEL REACHED!", "where": "gui [warning] newresearch"}
+{"sid": 1043, "en": "NEW TONIC -", "where": "gui [warning] newphysicaltonic"}
+{"sid": 1048, "en": "NEW TONIC SLOT UNLOCKED!", "where": "gui [warning] newtonicslot"}
+{"sid": 1051, "en": "Your maximum health has been increased, allowing you to take more hits without being sent to a  Vita-Chamber.", "where": "gui [warning] healthtextbox"}
+{"sid": 1053, "en": "You can now carry more EVE in your body, allowing you to use more Plasmids before having to reload with an EVE Hypo.", "where": "gui [warning] evetextbox"}
+{"sid": 1057, "en": "TONICS COLLECTED", "where": "gui [warning] tonicscollected"}
+{"sid": 1093, "en": "By logging in with your 2K Account, you've unlocked the following Weapon Skin for BioShock 2:", "where": "gui [promopopup] accountlinkingbody"}
+{"sid": 1095, "en": "By opting in to receive newsletters and promotional messages related to the BioShock franchise from 2K and its affiliates, you've unlocked the following Weapon Skins for BioShock 2:", "where": "gui [promopopup] newslettersignupbody"}
+{"sid": 3768, "en": "You may change these options from the game's ''Preferences'' window later, if you wish.", "where": "startup [iddialog_configpagedetail] idc_detailnote"}
+{"sid": 3769, "en": "The Unreal Engine is starting up for the first time.  If you experience any problems, please read the release notes in the ''Programs / Unreal Tournament'' section of the Windows ''Start'' menu.", "where": "startup [iddialog_configpagefirsttime] idc_prompt"}

@@ -1,0 +1,569 @@
+{"sid": 6848, "en": "Daddy is Forever", "where": "levelspecific_edu [edu_s_lsis_findadam_06] friendlyname"}
+{"sid": 6849, "en": "Um, hi...my name is Lucy. I'm back with mama Tennem-baum now because you saved me. And I just wanted to say - thank you thank you thank you!", "where": "levelspecific_edu [edu_s_sls2_save_02] entry"}
+{"sid": 6850, "en": "Lucy", "where": "levelspecific_edu [edu_s_sls2_save_02] creatorfriendlyname"}
+{"sid": 6851, "en": "Lucy Thanks You", "where": "levelspecific_edu [edu_s_sls2_save_02] friendlyname"}
+{"sid": 6852, "en": "Dreaming Rapture", "where": "levelspecific_edu [questobject_dioramaswitcha] friendlyname"}
+{"sid": 6853, "en": "PLAY AUDIO TOUR", "where": "levelspecific_edu [questobject_dioramaswitcha] useverbtext"}
+{"sid": 6854, "en": "Traveling the Distance", "where": "levelspecific_edu [questobject_dioramaswitchb] friendlyname"}
+{"sid": 6855, "en": "Laying the Foundation", "where": "levelspecific_edu [questobject_dioramaswitchc] friendlyname"}
+{"sid": 6856, "en": "Rapture Grows", "where": "levelspecific_edu [questobject_dioramaswitchd] friendlyname"}
+{"sid": 6857, "en": "Maintenance Door Access", "where": "levelspecific_edu [questobject_maintenancedoorswitch_skel] friendlyname"}
+{"sid": 6858, "en": "OPEN ALL DOORS", "where": "levelspecific_edu [questobject_maintenancedoorswitch_skel] useverbtext"}
+{"sid": 6859, "en": "The Farmer Tills...", "where": "levelspecific_edu [questobject_rideresetswitcha] friendlyname"}
+{"sid": 6860, "en": "RESTART SCENE", "where": "levelspecific_edu [questobject_rideresetswitcha] useverbtext"}
+{"sid": 6861, "en": "An Artist Strives...", "where": "levelspecific_edu [questobject_rideresetswitchc] friendlyname"}
+{"sid": 6862, "en": "Your Parents Sought...", "where": "levelspecific_edu [questobject_rideresetswitchd] friendlyname"}
+{"sid": 6863, "en": "From the Desk of Andrew Ryan", "where": "levelspecific_edu [questobject_ryandeskswitcha] friendlyname"}
+{"sid": 6864, "en": "Security Override Switch", "where": "levelspecific_edu [questobject_securityoverrideswitch] friendlyname"}
+{"sid": 6865, "en": "INSERT KEY", "where": "levelspecific_edu [questobject_securityoverrideswitch] useverbtext"}
+{"sid": 6866, "en": "Ticket Machine", "where": "levelspecific_edu [questobject_ticketmachine] friendlyname"}
+{"sid": 6867, "en": "INSERT TICKET", "where": "levelspecific_edu [questobject_ticketmachine] useverbtext"}
+{"sid": 6868, "en": "Doorbell", "where": "levelspecific_gal [doorbuzzer] friendlyname"}
+{"sid": 6870, "en": "But Doctor Lamb showed me that I got a duty to <b> the common man</b> , not Ryan. I feel like praying, and I ain't said two words to God since I was in short pants!", "where": "levelspecific_gal [gal_l_4l11_twnkltoes_01] entry"}
+{"sid": 6872, "en": "Conversion", "where": "levelspecific_gal [gal_l_4l11_twnkltoes_01] friendlyname"}
+{"sid": 6873, "en": "A Ladylike Defense", "where": "levelspecific_gal [gal_l_agns_log_11] friendlyname"}
+{"sid": 6874, "en": "Oh Stanley. He was sweet but insubstantial, like boardwalk candy-floss.", "where": "levelspecific_gal [gal_l_ava_log_02] entry"}
+{"sid": 6875, "en": "It amuses me to let him wallow in this fantasy of me...to watch his marriage unravel in its pursuit.", "where": "levelspecific_gal [gal_l_ava_log_02] entry"}
+{"sid": 6876, "en": "I am reduced to vicarious transgressions now; this city has indulged every taste every taste I care to imagine.", "where": "levelspecific_gal [gal_l_ava_log_02] entry"}
+{"sid": 6877, "en": "The lure of the flesh is dead for me. I have done it all, and had it done.", "where": "levelspecific_gal [gal_l_ava_log_02] entry"}
+{"sid": 6878, "en": "Always, the numbness returns.", "where": "levelspecific_gal [gal_l_ava_log_02] entry"}
+{"sid": 6879, "en": "Gallery", "where": "levelspecific_gal [gal_l_ava_log_02] relevantlevel"}
+{"sid": 6880, "en": "Ava Tate", "where": "levelspecific_gal [gal_l_ava_log_02] creatorfriendlyname"}
+{"sid": 6881, "en": "Done It All", "where": "levelspecific_gal [gal_l_ava_log_02] friendlyname"}
+{"sid": 6882, "en": "I spoke to Father Wales at last...he says that Sofia Lamb offers me redemption - I need only show that I am willing to break with Ryan forever. An act of faith from she whose very name is sin.", "where": "levelspecific_gal [gal_l_ava_log_03] entry"}
+{"sid": 6883, "en": "I must have myself erased in the same wy I have done to so many. Tonight, at the party, they will raise the curtain, and <i> voila</i> - I will be gone.", "where": "levelspecific_gal [gal_l_ava_log_03] entry"}
+{"sid": 6884, "en": "I have left enough of a trail for Stanley that he can betray me to Ryan...and soon, I will be with Doctor Lamb.", "where": "levelspecific_gal [gal_l_ava_log_03] entry"}
+{"sid": 6885, "en": "In my dreams, it is like going home.", "where": "levelspecific_gal [gal_l_ava_log_03] entry"}
+{"sid": 6886, "en": "Voila", "where": "levelspecific_gal [gal_l_ava_log_03] friendlyname"}
+{"sid": 6887, "en": "The BEAST is the <b> chase</b> , shallow and untroubled. He is at home in his own skin, because his soul <b> is</b> his surface.", "where": "levelspecific_gal [gal_l_ava_log_04] entry"}
+{"sid": 6888, "en": "It is the MAN who ascribes a deeper meaning to his actions - ashamed of the raw instinct beneath.", "where": "levelspecific_gal [gal_l_ava_log_04] entry"}
+{"sid": 6889, "en": "Duality", "where": "levelspecific_gal [gal_l_ava_log_04] friendlyname"}
+{"sid": 6890, "en": "My guests...I despise them. As libertines aspirant, they are so puerile...their taboos so tame.", "where": "levelspecific_gal [gal_l_ava_log_05] entry"}
+{"sid": 6891, "en": "If only they knew where I came from. The notorious Ava Tate - milking goats with the Old Order Mennonites, back in Quebec.", "where": "levelspecific_gal [gal_l_ava_log_05] entry"}
+{"sid": 6892, "en": "Was it worse, there? With the stink, and the hypocrisy? With my father, and his God-fearing facade that vanishes...in the dark?", "where": "levelspecific_gal [gal_l_ava_log_05] entry"}
+{"sid": 6893, "en": "I do not know. I have fallen so far to hurt them...to mock them. But part of me misses washing their feet.", "where": "levelspecific_gal [gal_l_ava_log_05] entry"}
+{"sid": 6894, "en": "Back in Quebec", "where": "levelspecific_gal [gal_l_ava_log_05] friendlyname"}
+{"sid": 6895, "en": "The BEAST is a body. He seeks joy in all forms, merely because he can.", "where": "levelspecific_gal [gal_l_ava_log_07] entry"}
+{"sid": 6896, "en": "It is the MAN who makes a demon of pleasure, a thing outside himself. It is the MAN, therefore, who sees <b> others</b> as depraved.", "where": "levelspecific_gal [gal_l_ava_log_07] entry"}
+{"sid": 6897, "en": "Externalization", "where": "levelspecific_gal [gal_l_ava_log_07] friendlyname"}
+{"sid": 6898, "en": "The BEAST is <b> impulse</b> , proud and easily goaded into savage redress - but it is honor, not malice, that drives him.", "where": "levelspecific_gal [gal_l_ava_log_08] entry"}
+{"sid": 6899, "en": "It is the MAN who clings to the pretense of <b> justice</b> , who seeks a higher motive for his every urge.", "where": "levelspecific_gal [gal_l_ava_log_08] entry"}
+{"sid": 6900, "en": "It is the MAN, therefore, who bears a grudge.", "where": "levelspecific_gal [gal_l_ava_log_08] entry"}
+{"sid": 6901, "en": "Scorekeeping", "where": "levelspecific_gal [gal_l_ava_log_08] friendlyname"}
+{"sid": 6902, "en": "From Ryan to Sinclair...and from Sinclair to me. Madamoiselle 'Sofia Lamb' is to vanish from Rapture without a trace.", "where": "levelspecific_gal [gal_l_ava_log_09] entry"}
+{"sid": 6903, "en": "My people find every photo, every news clipping, every advert...and blot her out. We circulate a lie about how she returned to the surface with a new name, a new face.", "where": "levelspecific_gal [gal_l_ava_log_09] entry"}
+{"sid": 6904, "en": "But here, alone...I review her speeches, he journals...even as I burn them, I find myself...curious. Wanting.", "where": "levelspecific_gal [gal_l_ava_log_09] entry"}
+{"sid": 6905, "en": "Could it be there is still hope for my soul?", "where": "levelspecific_gal [gal_l_ava_log_09] entry"}
+{"sid": 6906, "en": "I Find Myself Curious", "where": "levelspecific_gal [gal_l_ava_log_09] friendlyname"}
+{"sid": 6907, "en": "The BEAST is the now. For him, past and future are mere words, and so are weightless. The Jungle teaches him the thrill of chance - life and limb may be forfeit with one fatal twist. All else, he survives.", "where": "levelspecific_gal [gal_l_ava_log_12] entry"}
+{"sid": 6908, "en": "It is the MAN who is haunted by tomorrow's hopes, and who regrets his yesterday.", "where": "levelspecific_gal [gal_l_ava_log_12] entry"}
+{"sid": 6909, "en": "Continuity", "where": "levelspecific_gal [gal_l_ava_log_12] friendlyname"}
+{"sid": 6910, "en": "Rapture should have been my Happy Hunting Ground. First it was my parties...DeSade was a plodding bungler, devoid of the imagination necessary to ink the acts I have known. But it all grew so stale, no matter what I tried.", "where": "levelspecific_gal [gal_l_ava_log_14] entry"}
+{"sid": 6911, "en": "Then ADAM came...to be <b><i> anyone</b></i> ...one day, a princess of the orient on the hunt for a new concubine. The next, a virgin Dutch boy, desperate to survive. ", "where": "levelspecific_gal [gal_l_ava_log_14] entry"}
+{"sid": 6912, "en": "To defy God and his absurdist edicts...but even of splicing, I grew weary...", "where": "levelspecific_gal [gal_l_ava_log_14] entry"}
+{"sid": 6913, "en": "Happy Hunting Ground", "where": "levelspecific_gal [gal_l_ava_log_14] friendlyname"}
+{"sid": 6914, "en": "This entire place has gone bonkers! It's the Wild West down here; everybody carrying guns, shooting anyone that looks at them wrong. But there's profit to be made in the Wild West if you're sharp - and brother, I'm a stiletto. My money's on ADAM. It's got just the right blend of scarcity and desirability to drive market prices through the roof.", "where": "levelspecific_gal [gal_l_bank_log_01] entry"}
+{"sid": 6915, "en": "Abram Weisz", "where": "levelspecific_gal [gal_l_bank_log_01] creatorfriendlyname"}
+{"sid": 6916, "en": "Banking on ADAM", "where": "levelspecific_gal [gal_l_bank_log_01] friendlyname"}
+{"sid": 6917, "en": "While I bide my time here, responsibly preparing for Rapture's impending financial apocalypse, some of these nimrods are still clinging to the economic naivete of legal tender. I saw a couple of thugs dashing into the Imago Gallery with their arms full of ladies' purses. The fools don't realize that those Andrew Ryan notes are going to see more use as toilet paper than currency once this all settles down.", "where": "levelspecific_gal [gal_l_bank_log_08] entry"}
+{"sid": 6918, "en": "Purse-Cutters", "where": "levelspecific_gal [gal_l_bank_log_08] friendlyname"}
+{"sid": 6920, "en": "A Gift from Billy", "where": "levelspecific_gal [gal_l_bily_log_06] friendlyname"}
+{"sid": 6922, "en": "Billy Needs a Father", "where": "levelspecific_gal [gal_l_dlrs_log_10] friendlyname"}
+{"sid": 6925, "en": "Falling Into Place", "where": "levelspecific_gal [gal_l_font_jack_01] friendlyname"}
+{"sid": 6928, "en": "Growing Up", "where": "levelspecific_gal [gal_l_gilp_bsisidea_01] friendlyname"}
+{"sid": 6932, "en": "Dionysus Park's Weakness", "where": "levelspecific_gal [gal_l_kate_log_02] friendlyname"}
+{"sid": 6933, "en": "Dr. Alexander has agreed to accept both measures of the New Utopian project. He will become a kind of ascended chimera, host to all the minds of Rapture, accessing their DNA via the ADAM we have gathered.", "where": "levelspecific_gal [gal_l_lamb_log_03] entry"}
+{"sid": 6934, "en": "And, deriving from Suchong's work, I have developed an alternative set of behavioral constraints; Dr. Alexander will literally live to promote the common good...his love and loyalty will be spread evenly between the entire human race.", "where": "levelspecific_gal [gal_l_lamb_log_03] entry"}
+{"sid": 6935, "en": "I have aspired to that for my whole life.", "where": "levelspecific_gal [gal_l_lamb_log_03] entry"}
+{"sid": 6936, "en": "But each Saturday, I read the other players... and I pick a man who will benefit the most from victory. By the final hand, I ensure that he takes home my entire stake, <b><i> and</b></i> that of the others.", "where": "levelspecific_gal [gal_l_lamb_poker_01] entry"}
+{"sid": 6937, "en": "Learning Poker", "where": "levelspecific_gal [gal_l_lamb_poker_01] friendlyname"}
+{"sid": 6940, "en": "A Spy", "where": "levelspecific_gal [gal_l_lamb_spies_01] friendlyname"}
+{"sid": 6941, "en": "Awareness of <b><i> self </b></i> is no miracle, Eleanor...it is a trick of the gene, an endless inner refrain, asking: ''What's in it for me?''", "where": "levelspecific_gal [gal_l_lamb_toeleanor_03] entry"}
+{"sid": 6944, "en": "Lost and Found", "where": "levelspecific_gal [gal_l_mark_log_01] friendlyname"}
+{"sid": 6946, "en": "Lamb's Time is Over", "where": "levelspecific_gal [gal_l_ryan_lambinstreets_01] friendlyname"}
+{"sid": 6950, "en": "Lamb's Idea of Art", "where": "levelspecific_gal [gal_l_ryan_log_15] friendlyname"}
+{"sid": 6952, "en": "A Plan", "where": "levelspecific_gal [gal_l_stan_log_01] friendlyname"}
+{"sid": 6954, "en": "Keeping it Secret", "where": "levelspecific_gal [gal_l_stan_log_02] friendlyname"}
+{"sid": 6956, "en": "Lamb bought my frustrated novelist act... she's even sponsorin' me to ink it while I'm here. Except my story's all about <b> her</b> ... and I don't think she's gonna like the way it ends.", "where": "levelspecific_gal [gal_l_stan_log_03] entry"}
+{"sid": 6957, "en": "Patronage", "where": "levelspecific_gal [gal_l_stan_log_03] friendlyname"}
+{"sid": 6958, "en": "Ryan's goons are sweating me to prove this place is a closet commune, but I need time. And Lamb's kid keeps staring me down like she <b><i> knows</b></i> that I'm a phony<b><i> .</b></i>", "where": "levelspecific_gal [gal_l_stan_log_04] entry"}
+{"sid": 6959, "en": "I keep thinking of Johnny Topside, though. Took real guts to find Rapture like he did... makes it easier not to crack if I sort of... imagine that <b><i> I'm him</b></i> .", "where": "levelspecific_gal [gal_l_stan_log_04] entry"}
+{"sid": 6960, "en": "Gotta Keep it Together", "where": "levelspecific_gal [gal_l_stan_log_04] friendlyname"}
+{"sid": 6962, "en": "And all of it is right here in the Park galleries, open to the public. Lamb ain't even chargin' for it... and in Rapture that's just... <b><i> brazen</b></i> , like some kinda naturist camp where everybody wears pope hats and nothing else!", "where": "levelspecific_gal [gal_l_stan_log_05] entry"}
+{"sid": 6964, "en": "Lamb Flouts the System", "where": "levelspecific_gal [gal_l_stan_log_05] friendlyname"}
+{"sid": 6967, "en": "The City on Poseidon's Floor", "where": "levelspecific_gal [gal_l_stan_log_06] friendlyname"}
+{"sid": 6968, "en": "Douglas McDougal", "where": "levelspecific_gal [gal_l_tmgr_log_13] creatorfriendlyname"}
+{"sid": 6969, "en": "Holed Up in the Triton", "where": "levelspecific_gal [gal_l_tmgr_log_13] friendlyname"}
+{"sid": 6971, "en": "Attention: Subject Delta has drained and infiltrated Dionysus Park. His death is our rebirth -- the life of the People's Daughter is in <i> your</i> hands!", "where": "levelspecific_gal [gal_p_lamb_basement_05] entry"}
+{"sid": 6972, "en": "Subject Delta is in Dionysus Park", "where": "levelspecific_gal [gal_p_lamb_basement_05] friendlyname"}
+{"sid": 6973, "en": "Subject Delta... I have known for years of Stanley's betrayal here, and had forgiven him. But in compromising Eleanor <b><i> now</b></i> ... he seals his fate. ", "where": "levelspecific_gal [gal_p_lamb_rtrn2stan_03] entry"}
+{"sid": 6975, "en": "Your Enemy As Well", "where": "levelspecific_gal [gal_p_lamb_rtrn2stan_03] friendlyname"}
+{"sid": 6976, "en": "When mother was taken away, Stanley was left in charge of Dionysus Park... he spent all her money, threw these mad parties -- it was like he was <i> trying </i> to ruin her...", "where": "levelspecific_gal [gal_r_bsis_1stlsreslv_01a] entry"}
+{"sid": 6977, "en": "Stanley's Charge", "where": "levelspecific_gal [gal_r_bsis_1stlsreslv_01a] friendlyname"}
+{"sid": 6978, "en": "Father, this ADAM you've found contains memories from all the bodies here. Normally, only a Little Sister can see them... but I can show you what Stanley's trying to hide... When mother was taken away, Stanley was left in charge of Dionysus Park... he spent all her money, threw these mad parties -- it was like he was <i> trying </i> to ruin her...", "where": "levelspecific_gal [gal_r_bsis_1stlsreslv_01b] entry"}
+{"sid": 6979, "en": "What Stanley Was Hiding", "where": "levelspecific_gal [gal_r_bsis_1stlsreslv_01b] friendlyname"}
+{"sid": 6980, "en": "That's me, there... I confronted Stanley -- said I'd tell mother what he had done. He panicked -- took me away and <i> sold</i> me to an orphanage. I tried to fight back... I remember biting his hand, but...", "where": "levelspecific_gal [gal_r_bsis_2ndlsreslv_01] entry"}
+{"sid": 6981, "en": "Father... he's the <b><i> reason</b></i> I was turned into a Little Sister...", "where": "levelspecific_gal [gal_r_bsis_2ndlsreslv_01] entry"}
+{"sid": 6982, "en": "Tattletale's Fate", "where": "levelspecific_gal [gal_r_bsis_2ndlsreslv_01] friendlyname"}
+{"sid": 6984, "en": "Desperate Stanley", "where": "levelspecific_gal [gal_r_bsis_3rdlsreslv_01] friendlyname"}
+{"sid": 6986, "en": "Mother's Telling the Truth", "where": "levelspecific_gal [gal_r_bsis_rtrn2stan_05] friendlyname"}
+{"sid": 6988, "en": "Dionysus Park Was My Home", "where": "levelspecific_gal [gal_r_lamb_findstan_02] friendlyname"}
+{"sid": 6990, "en": "No ADAM For Myself", "where": "levelspecific_gal [gal_r_lamb_get3ls_13] friendlyname"}
+{"sid": 6991, "en": "ADAM <i> is </i> Rapture, Delta! The finest minds of Paradise in a single, sublime mosaic. <b><i> Eleanor</b></i> . Consider the genius you deny her with every drop stolen.<i>", "where": "levelspecific_gal [gal_r_lamb_get3ls_14] entry"}
+{"sid": 6992, "en": "ADAM is Rapture", "where": "levelspecific_gal [gal_r_lamb_get3ls_14] friendlyname"}
+{"sid": 6994, "en": "Plans for Eleanor", "where": "levelspecific_gal [gal_r_lamb_get3ls_15] friendlyname"}
+{"sid": 6996, "en": "Someone in the Security Booth", "where": "levelspecific_gal [gal_r_sinc_carouselrm_03] friendlyname"}
+{"sid": 6999, "en": "Check Out the Security Booth", "where": "levelspecific_gal [gal_r_sinc_carouselrm_03b] friendlyname"}
+{"sid": 7000, "en": "Dionysus Park. The place used to be the private playground o' one  Ava-Marie Tate .Ava was Rapture's mad queen o' the silver screen. Propaganda, picture shows, cartoons...even Andy Ryan went to that crazy canuck when his public image needed a little spit-shine.Woman had an antique carousel smuggled down here from her home town... just to tell the world that 'nobody says no to Ava.'But the parties - ( whistles ) - stuff o' legend, kid. Ava's annual masked ball...(Chuckles) Let's just say she made the guests sign a waiver.", "where": "levelspecific_gal [gal_r_sinc_loading_01] entry"}
+{"sid": 7001, "en": "Just Have to Make it Through", "where": "levelspecific_gal [gal_r_sinc_motive_01] friendlyname"}
+{"sid": 7003, "en": "History of Dionysus Park", "where": "levelspecific_gal [gal_r_sinc_plrentrlvl_01] friendlyname"}
+{"sid": 7004, "en": "Well, chief - I'm glad you've arrived. We're up here in the train station, and it's locked down like all the others. And boy, it looks like this place was underwater for quite some time.", "where": "levelspecific_gal [gal_r_sinc_quest01_01] entry"}
+{"sid": 7005, "en": "However, ah...we heard music upstairs.<b><i> Somebody's alive</b></i> in here now...", "where": "levelspecific_gal [gal_r_sinc_quest01_01] entry"}
+{"sid": 7006, "en": "See if you can find out who.", "where": "levelspecific_gal [gal_r_sinc_quest01_01] entry"}
+{"sid": 7007, "en": "Someone is Alive Here", "where": "levelspecific_gal [gal_r_sinc_quest01_01] friendlyname"}
+{"sid": 7008, "en": "Hm. Better check it out, kid - this loon probably has the override key to the station here.", "where": "levelspecific_gal [gal_r_sinc_quest01_04] entry"}
+{"sid": 7009, "en": "Better Check it Out", "where": "levelspecific_gal [gal_r_sinc_quest01_04] friendlyname"}
+{"sid": 7010, "en": "Our boy there's locked up good and tight in that projection booth. And he sounds like he's gone ten kindsa loopy. I... think you're gonna have to play along to get the override key.", "where": "levelspecific_gal [gal_r_sinc_quest03_02] entry"}
+{"sid": 7011, "en": "Stanley is in the Booth", "where": "levelspecific_gal [gal_r_sinc_quest03_02] friendlyname"}
+{"sid": 7012, "en": "Looks like you got Stanley's footage. Now to find the next o' those party guests he wants you to get on film.", "where": "levelspecific_gal [gal_r_sinc_quest03_10] entry"}
+{"sid": 7013, "en": "Find the Next Guest for Stanle", "where": "levelspecific_gal [gal_r_sinc_quest03_10] friendlyname"}
+{"sid": 7014, "en": "Uh, do mine eyes deceive, or was that...our Stanley in there, runnin' off before the hostilities?", "where": "levelspecific_gal [gal_r_sinc_quest03_11] entry"}
+{"sid": 7015, "en": "Was That Stanley?", "where": "levelspecific_gal [gal_r_sinc_quest03_11] friendlyname"}
+{"sid": 7016, "en": "Well, Stanley's little expose is one step closer to bein' made...I don't know if he's gonna like it, though.", "where": "levelspecific_gal [gal_r_sinc_quest03_14] entry"}
+{"sid": 7017, "en": "Stanley's Project", "where": "levelspecific_gal [gal_r_sinc_quest03_14] friendlyname"}
+{"sid": 7018, "en": "Yep, that was definitely Stanley back there. High as a kite an' relivin' his own past. That boy gives me the screamin' mimis.", "where": "levelspecific_gal [gal_r_sinc_quest03_15] entry"}
+{"sid": 7019, "en": "Yep, that was definitely Stanley back there. High as a kite an' relivin' his own past. That boy gives me the heebie jeebies.", "where": "levelspecific_gal [gal_r_sinc_quest04_03] entry"}
+{"sid": 7020, "en": "That little fink is up ahead. Get his override key... and if you should feel like bleedin' him for the trouble, I certainly won't gainsay ya. Let me open that door for ya.", "where": "levelspecific_gal [gal_r_sinc_quest06_04] entry"}
+{"sid": 7021, "en": "That Little Fink", "where": "levelspecific_gal [gal_r_sinc_quest06_04] friendlyname"}
+{"sid": 7022, "en": "If there was ever a man who brought it on himself. Now, get that override key, chief.", "where": "levelspecific_gal [gal_r_sinc_quest06_11] entry"}
+{"sid": 7023, "en": "Brought it On Himself", "where": "levelspecific_gal [gal_r_sinc_quest06_11] friendlyname"}
+{"sid": 7024, "en": "Next stop - Fontaine Headquarters! The end of the line. Come on back and get this train underway!", "where": "levelspecific_gal [gal_r_sinc_quest07_01] entry"}
+{"sid": 7025, "en": "Next Stop: Fontaine HQ", "where": "levelspecific_gal [gal_r_sinc_quest07_01] friendlyname"}
+{"sid": 7026, "en": "Who is Johnny Topside", "where": "levelspecific_gal [gal_r_sinc_story_02] friendlyname"}
+{"sid": 7027, "en": "See, now this is why Lamb's commie ideas just don't cut the mustard with me. Power to the people? Hmph. I'm well acquainted with the people in question and they're a pack o' shaved monkeys run amok...", "where": "levelspecific_gal [gal_r_sinc_story_03] entry"}
+{"sid": 7028, "en": "Power to the People?", "where": "levelspecific_gal [gal_r_sinc_story_03] friendlyname"}
+{"sid": 7029, "en": "You're lookin' a little green around the gills, sir...each time I'm expectin' that we've lost ya to some kinda brain fever.", "where": "levelspecific_gal [gal_r_sinc_story_08] entry"}
+{"sid": 7030, "en": "We gotta get you out to Fontaine HQ on the double.", "where": "levelspecific_gal [gal_r_sinc_story_08] entry"}
+{"sid": 7031, "en": "Green Around the Gills", "where": "levelspecific_gal [gal_r_sinc_story_08] friendlyname"}
+{"sid": 7032, "en": "Find the Little Sisters", "where": "levelspecific_gal [gal_r_sinc_trainstatn_02] friendlyname"}
+{"sid": 7034, "en": "Head Back to the Train Station", "where": "levelspecific_gal [gal_r_sinc_trnnag_01] friendlyname"}
+{"sid": 7035, "en": "Keep Looking for Little Sisters", "where": "levelspecific_gal [gal_r_stan_1stlsreslv_02] friendlyname"}
+{"sid": 7037, "en": "Johnny Topside", "where": "levelspecific_gal [gal_r_stan_1stlsreslv_03] friendlyname"}
+{"sid": 7038, "en": "Unlocked the Train", "where": "levelspecific_gal [gal_r_stan_3rdlsreslv_02] friendlyname"}
+{"sid": 7039, "en": "Well, hello boys. The name's Stan Poole -- <i> Rapture Tribune</i> . Quality paper... before the locals stopped readin' and started findin' other uses for it. Anyway, I'm looking to cut a deal, fellas. Come by the train station, I'm here in the booth.", "where": "levelspecific_gal [gal_r_stan_carouselrm_04] entry"}
+{"sid": 7040, "en": "My Situation", "where": "levelspecific_gal [gal_r_stan_findstan_01] friendlyname"}
+{"sid": 7041, "en": "You ever hear that dead men tell no tales? Well, in Rapture, a stiff can say <b><i> plenty.</i>", "where": "levelspecific_gal [gal_r_stan_findstan_01a] entry"}
+{"sid": 7042, "en": "</b> Little Sisters are already startin' to poke around for ADAM in here... and they got a way of <i> remembering </i> things the corpse mighta seen... things I don't think Lamb needs to know.", "where": "levelspecific_gal [gal_r_stan_findstan_01a] entry"}
+{"sid": 7043, "en": "Keeping it Quiet", "where": "levelspecific_gal [gal_r_stan_findstan_01a] friendlyname"}
+{"sid": 7045, "en": "But when Lamb vanished, circumstances... uh, got away from me. Things happened. Things she does <i> not </i> need to know.", "where": "levelspecific_gal [gal_r_stan_get3ls_01] entry"}
+{"sid": 7046, "en": "A Mole With Secrets", "where": "levelspecific_gal [gal_r_stan_get3ls_01] friendlyname"}
+{"sid": 7047, "en": "Get the Little Sister", "where": "levelspecific_gal [gal_r_stan_get3ls_02] friendlyname"}
+{"sid": 7048, "en": "Put Her to Work", "where": "levelspecific_gal [gal_r_stan_get3ls_03] friendlyname"}
+{"sid": 7049, "en": "Little Sister in Lamb's Garden", "where": "levelspecific_gal [gal_r_stan_get3ls_04] friendlyname"}
+{"sid": 7050, "en": "I'm pretty sure I caught sight of a Little Sister in Ava's garden. ", "where": "levelspecific_gal [gal_r_stan_get3ls_04a] entry"}
+{"sid": 7051, "en": "Fight the Big Daddy", "where": "levelspecific_gal [gal_r_stan_get3ls_05] friendlyname"}
+{"sid": 7052, "en": "Little Sister in the Triton Theater", "where": "levelspecific_gal [gal_r_stan_get3ls_06] friendlyname"}
+{"sid": 7053, "en": "Little Sister in Cohen's Collection", "where": "levelspecific_gal [gal_r_stan_get3ls_06a] friendlyname"}
+{"sid": 7054, "en": "Little Sister Near the Carousel", "where": "levelspecific_gal [gal_r_stan_get3ls_06b] friendlyname"}
+{"sid": 7056, "en": "Kill Him and Get Her", "where": "levelspecific_gal [gal_r_stan_get3ls_07] friendlyname"}
+{"sid": 7058, "en": "I saw a Little Sis out in the main atrium... near the statues. Twin Lady statues. Now <i> that</i> reminds me of a story unfit for print!", "where": "levelspecific_gal [gal_r_stan_get3ls_08] entry"}
+{"sid": 7059, "en": "Little Sister Near the Statues", "where": "levelspecific_gal [gal_r_stan_get3ls_08] friendlyname"}
+{"sid": 7060, "en": "Little Sister in the Fischer Gallery", "where": "levelspecific_gal [gal_r_stan_get3ls_08a] friendlyname"}
+{"sid": 7062, "en": "Get the Little Sisters!", "where": "levelspecific_gal [gal_r_stan_get3ls_10] friendlyname"}
+{"sid": 7064, "en": "Two More Little Sisters", "where": "levelspecific_gal [gal_r_stan_get3ls_11] friendlyname"}
+{"sid": 7065, "en": "One More Little Sister", "where": "levelspecific_gal [gal_r_stan_get3ls_12] friendlyname"}
+{"sid": 7066, "en": "Jeez-oh-man, I...I recognize you! You're Johnny Topside! You're that explorer from the surface who found Rapture all on your own!", "where": "levelspecific_gal [gal_r_stan_quest01_03] entry"}
+{"sid": 7067, "en": "Wow! Well listen, the name's Stanley. Just you come on over to the Triton Theater, Johnny. The truth awaits you!", "where": "levelspecific_gal [gal_r_stan_quest01_03] entry"}
+{"sid": 7068, "en": "Stanley", "where": "levelspecific_gal [gal_r_stan_quest01_03] creatorfriendlyname"}
+{"sid": 7069, "en": "You're Johnny Topside!", "where": "levelspecific_gal [gal_r_stan_quest01_03] friendlyname"}
+{"sid": 7070, "en": "Now, take a seat, Johnny - or, or, or stand, standing is fine. It's uh, more heroic, I guess. Now, just take a good hard look at this!", "where": "levelspecific_gal [gal_r_stan_quest02_01] entry"}
+{"sid": 7071, "en": "Standing is Heroic", "where": "levelspecific_gal [gal_r_stan_quest02_01] friendlyname"}
+{"sid": 7072, "en": "See that? That's you! Now, do you see what they did? They just erased you from Rapture history, Johnny, like you never found us at all! And they dragged you away to some d-d-dungeon without so much as a howdy-do!", "where": "levelspecific_gal [gal_r_stan_quest02_02] entry"}
+{"sid": 7073, "en": "Johnny Topside Erased", "where": "levelspecific_gal [gal_r_stan_quest02_02] friendlyname"}
+{"sid": 7074, "en": "And do you know who's responsible? Well sir, I'll tell you. <b><i> Ava-Marie Tate</b></i> . That's right. Andrew Ryan's B-Baroness of Bullpucky. Now for the kicker.", "where": "levelspecific_gal [gal_r_stan_quest02_03a] entry"}
+{"sid": 7075, "en": "Ava is Responsible", "where": "levelspecific_gal [gal_r_stan_quest02_03a] friendlyname"}
+{"sid": 7076, "en": "Now, do you know what they did to you, Johnny? They just erased you from Rapture history, like you never found us at all! And they dragged you away to some spy dungeon without so much as a howdy-do!", "where": "levelspecific_gal [gal_r_stan_quest02_03b] entry"}
+{"sid": 7077, "en": "And do you know who's responsible? Well sir, I'll tell you. <b><i> Ava-Marie Tate</b></i> . That's right. Andrew Ryan's B-Baroness of Bullpucky. Come into the Theater, I'll show ya.", "where": "levelspecific_gal [gal_r_stan_quest02_03b] entry"}
+{"sid": 7078, "en": "That's uh...that's all I've got so far. But Ava's throwing one of her...parties next door and brother, you wouldn't believe the kind of sick, sick things they do there!", "where": "levelspecific_gal [gal_r_stan_quest02_05] entry"}
+{"sid": 7079, "en": "They know my face in there, and already gave me the boot! But you - if you sneak in and use that camera of yours to capture the scandal, I can expose Ava once and for all!", "where": "levelspecific_gal [gal_r_stan_quest02_05] entry"}
+{"sid": 7080, "en": "Expose Ava", "where": "levelspecific_gal [gal_r_stan_quest02_05] friendlyname"}
+{"sid": 7081, "en": "Look for the rooms where they watch her filthy movies. That's...that's <b><i> where it all goes on</b></i> .", "where": "levelspecific_gal [gal_r_stan_quest03_01a] entry"}
+{"sid": 7082, "en": "Propaganda Screenings", "where": "levelspecific_gal [gal_r_stan_quest03_01a] friendlyname"}
+{"sid": 7083, "en": "Look for the rooms with needles lying out on platters. That's...that's <b><i> where it all goes on</b></i> .", "where": "levelspecific_gal [gal_r_stan_quest03_01b] entry"}
+{"sid": 7084, "en": "Needles on Platters", "where": "levelspecific_gal [gal_r_stan_quest03_01b] friendlyname"}
+{"sid": 7085, "en": "Now, no cameras are allowed without Ava's say so, because of all the filthy splicing...and the touching, and the...<b><i> nuzzling</b></i> and what-not.", "where": "levelspecific_gal [gal_r_stan_quest03_02] entry"}
+{"sid": 7086, "en": "You get someone on film, and they may get a little riled.", "where": "levelspecific_gal [gal_r_stan_quest03_02] entry"}
+{"sid": 7087, "en": "Dangers of Documentary", "where": "levelspecific_gal [gal_r_stan_quest03_02] friendlyname"}
+{"sid": 7088, "en": "But journalism is a manly art, Johnny. For honest-to-gosh men like us. Do what I do, and just bite the first one who gets near you. Oh, they'll think twice the next time, yessiree!", "where": "levelspecific_gal [gal_r_stan_quest03_03] entry"}
+{"sid": 7089, "en": "Manly Art of Journalism", "where": "levelspecific_gal [gal_r_stan_quest03_03] friendlyname"}
+{"sid": 7090, "en": "Looks like Ava's guests are hiding, Johnny. You gotta trick them into thinking you're one of them! See those party favors they've left out in the open? Go ahead...use one - show 'em you're on the level!", "where": "levelspecific_gal [gal_r_stan_quest03_04] entry"}
+{"sid": 7091, "en": "Blending In", "where": "levelspecific_gal [gal_r_stan_quest03_04] friendlyname"}
+{"sid": 7092, "en": "Come on now, Johnny, every journalist has to get his hands dirty - right up to the elbow! What's a little <b><i> poke</b></i> between you and the truth?", "where": "levelspecific_gal [gal_r_stan_quest03_05] entry"}
+{"sid": 7093, "en": "Dirty Hands", "where": "levelspecific_gal [gal_r_stan_quest03_05] friendlyname"}
+{"sid": 7094, "en": "Come on now, just a little splice and they'll accept you!", "where": "levelspecific_gal [gal_r_stan_quest03_06] entry"}
+{"sid": 7095, "en": "Just a Little Splice", "where": "levelspecific_gal [gal_r_stan_quest03_06] friendlyname"}
+{"sid": 7096, "en": "Start your camera recording the most filthy thing in the room!", "where": "levelspecific_gal [gal_r_stan_quest03_07] entry"}
+{"sid": 7097, "en": "Start Recording Filth", "where": "levelspecific_gal [gal_r_stan_quest03_07] friendlyname"}
+{"sid": 7098, "en": "Come on, use that camera and capture the action!", "where": "levelspecific_gal [gal_r_stan_quest03_08] entry"}
+{"sid": 7099, "en": "Capture the Action", "where": "levelspecific_gal [gal_r_stan_quest03_08] friendlyname"}
+{"sid": 7100, "en": "Good work, brother! Time to find the next little scandal!", "where": "levelspecific_gal [gal_r_stan_quest03_09] entry"}
+{"sid": 7101, "en": "Next Guest", "where": "levelspecific_gal [gal_r_stan_quest03_09] friendlyname"}
+{"sid": 7102, "en": "Two down, one to go, Johnny! If only they knew it was you under that wild get-up, they'd quit all this foolishness and give Ava the old heave-ho!", "where": "levelspecific_gal [gal_r_stan_quest03_12] entry"}
+{"sid": 7103, "en": "One to Go", "where": "levelspecific_gal [gal_r_stan_quest03_12] friendlyname"}
+{"sid": 7104, "en": "You got 'em Johnny! Now find the next one!", "where": "levelspecific_gal [gal_r_stan_quest03_13] entry"}
+{"sid": 7105, "en": "Find the Next One", "where": "levelspecific_gal [gal_r_stan_quest03_13] friendlyname"}
+{"sid": 7106, "en": "Oh b-boy!!! That should be plenty of footage, Johnny, we've got the dirt on Ava now! Once the people see what kind of a low-down, splicerized Jezebel she is, why, she'll have to erase herself! Come on back and I'll dry out some popcorn!", "where": "levelspecific_gal [gal_r_stan_quest03_14] entry"}
+{"sid": 7107, "en": "Plenty of Footage", "where": "levelspecific_gal [gal_r_stan_quest03_14] friendlyname"}
+{"sid": 7108, "en": "Now son, I'm fairly certain all you've got on film there is...Stanley himself, spliced off his rocker an' carryin' on in the very manner he seems to despise.What's he gonna do when he sees it?", "where": "levelspecific_gal [gal_r_stan_quest04_01] entry"}
+{"sid": 7109, "en": "Alright brother, let's just see what we've got! The n-naked truth on Ava-Marie Tate and her grove of sin! I'll start 'er up!", "where": "levelspecific_gal [gal_r_stan_quest04_04] entry"}
+{"sid": 7110, "en": "Let's See", "where": "levelspecific_gal [gal_r_stan_quest04_04] friendlyname"}
+{"sid": 7111, "en": "B-but...that's me...I didn't do those things...did I? I'm a family man...Gracie...little Eleanor...", "where": "levelspecific_gal [gal_r_stan_quest04_05] entry"}
+{"sid": 7112, "en": "A Family Man", "where": "levelspecific_gal [gal_r_stan_quest04_05] friendlyname"}
+{"sid": 7113, "en": "Oh gosh all hemlock, I'm a dirty, dirty splicer! When did I do this to myself...", "where": "levelspecific_gal [gal_r_stan_quest04_06] entry"}
+{"sid": 7114, "en": "I'm a Splicer", "where": "levelspecific_gal [gal_r_stan_quest04_06] friendlyname"}
+{"sid": 7115, "en": "No...little Eleanor! My little girl! I couldn't have sold her to...to those gangsters...does that mean they turned her into one of those little <b><i> freak-babies</b></i> ?! <b><i> I</b></i> did that to her?", "where": "levelspecific_gal [gal_r_stan_quest04_07] entry"}
+{"sid": 7116, "en": "Oh God, I have to find her...please, come on up to the projection booth, we have to get out of here. I've got the override key to the railway station.", "where": "levelspecific_gal [gal_r_stan_quest04_07] entry"}
+{"sid": 7117, "en": "What Happened to Eleanor?", "where": "levelspecific_gal [gal_r_stan_quest04_07] friendlyname"}
+{"sid": 7118, "en": "Ha! I gotcha, you double-crossin' phony!", "where": "levelspecific_gal [gal_r_stan_quest05a_08] entry"}
+{"sid": 7119, "en": "Gotcha!", "where": "levelspecific_gal [gal_r_stan_quest05a_08] friendlyname"}
+{"sid": 7120, "en": "We have to go to the train station and use my key!", "where": "levelspecific_gal [gal_r_stan_quest05a_09] entry"}
+{"sid": 7121, "en": "To the Station", "where": "levelspecific_gal [gal_r_stan_quest05a_09] friendlyname"}
+{"sid": 7122, "en": "Ha! I fooled you...oldest trick in the book! Just you wait until you see what's downstairs, you faker!", "where": "levelspecific_gal [gal_r_stan_quest05b_01] entry"}
+{"sid": 7123, "en": "Oldest Trick in the Book", "where": "levelspecific_gal [gal_r_stan_quest05b_01] friendlyname"}
+{"sid": 7124, "en": "I know you aren't the REAL Subject Delta! HE was Johnny Topside! YOU'RE just some spook who works for Ava, and you're planning to erase me too!", "where": "levelspecific_gal [gal_r_stan_quest06_01] entry"}
+{"sid": 7125, "en": "Well, you got another think coming, buster! I'm not the only one around here who serves the truth! Come on, brothers! Get him!", "where": "levelspecific_gal [gal_r_stan_quest06_01] entry"}
+{"sid": 7126, "en": "Enemy of the Truth!", "where": "levelspecific_gal [gal_r_stan_quest06_01] friendlyname"}
+{"sid": 7127, "en": "That film you made was a <i> fake</i> ! I never did those things! I'm no needle-jabber! I would never sell my little girl!", "where": "levelspecific_gal [gal_r_stan_quest06_02] entry"}
+{"sid": 7128, "en": "Rally, people! He's trying to KILL THE TRUTH!", "where": "levelspecific_gal [gal_r_stan_quest06_02] entry"}
+{"sid": 7129, "en": "That Film Was a Fake!", "where": "levelspecific_gal [gal_r_stan_quest06_02] friendlyname"}
+{"sid": 7130, "en": "That's right, I used your own tricks against you! First I got Lamb locked up...then I got Ava locked up with her! And now <b><i> I'm in charge of the truth</b></i> ! I-I'm gonna erase this very conversation, you-you-you...<b><i> faker! YOU DON'T EXIST</b></i> !", "where": "levelspecific_gal [gal_r_stan_quest06_03] entry"}
+{"sid": 7131, "en": "I'm In Charge of the Truth", "where": "levelspecific_gal [gal_r_stan_quest06_03] friendlyname"}
+{"sid": 7132, "en": "Now, you were just a deep-sea explorer with iron <i> cojones</i> , pal... the public gave ya the nickname. But Ryan was sure you were a spook. So his people locked you up... erased your damn name! Goodbye Johnny Topside -- hello Subject Delta.", "where": "levelspecific_gal [gal_r_stan_rtrn2stan_01] entry"}
+{"sid": 7133, "en": "Origin", "where": "levelspecific_gal [gal_r_stan_rtrn2stan_01] friendlyname"}
+{"sid": 7134, "en": "Sweet Jesus... Lamb knew...? And she just let me hang myself out to... oh <b><i> god</b></i> ... now-now-now c'mon pal, the train's ready, just... just let me live!", "where": "levelspecific_gal [gal_r_stan_rtrn2stan_06] entry"}
+{"sid": 7135, "en": "Let Me Live!", "where": "levelspecific_gal [gal_r_stan_rtrn2stan_06] friendlyname"}
+{"sid": 7136, "en": "Oho, you caught 'em with their trousers down, Johnny! I just, I just can't hardly wait to see that footage! Ha! Debauched sons of guns!", "where": "levelspecific_gal [gal_r_stan_scandal1_04] entry"}
+{"sid": 7137, "en": "Debauches Sons of Guns", "where": "levelspecific_gal [gal_r_stan_scandal1_04] friendlyname"}
+{"sid": 7138, "en": "I can't believe Johnny topside is back. That ''Subject Delta'' malarkey is just, just your...serial number! They-they-they covered it up, y'know, turned your story into an urban myth - but I wasn't fooled! No siree! I told 'em you were real!", "where": "levelspecific_gal [gal_r_stan_story_01] entry"}
+{"sid": 7139, "en": "Covered It Up", "where": "levelspecific_gal [gal_r_stan_story_01] friendlyname"}
+{"sid": 7140, "en": "Golly, I just can't believe my luck. I'm working with Johnny Topside against Ava and her whole gang of needle-jabbers! It wasn't just you that she up and erased, y'know...", "where": "levelspecific_gal [gal_r_stan_story_04] entry"}
+{"sid": 7141, "en": "It was Doctor Lamb too - and heaven knows how many others who stood up to Ryan!", "where": "levelspecific_gal [gal_r_stan_story_04] entry"}
+{"sid": 7142, "en": "Ava Erased Lamb", "where": "levelspecific_gal [gal_r_stan_story_04] friendlyname"}
+{"sid": 7143, "en": "The worst part of Ava's parties is the splicing. She pays her informants in ADAM, Johnny. Two-faced gene traitors can't be trusted! I-I-I mean, who are you shaking hands with? The man or the habit?", "where": "levelspecific_gal [gal_r_stan_story_05] entry"}
+{"sid": 7144, "en": "ADAM as Payment", "where": "levelspecific_gal [gal_r_stan_story_05] friendlyname"}
+{"sid": 7145, "en": "I left a little present there for ya...it packs quite a punch!", "where": "levelspecific_gal [gal_r_stan_story_07] entry"}
+{"sid": 7146, "en": "A Present", "where": "levelspecific_gal [gal_r_stan_story_07] friendlyname"}
+{"sid": 7147, "en": "But you can get rid of the Little Sisters for me, <b><i> your way</b></i> . Do that, and I'll unlock the station here, easy-peasy.", "where": "levelspecific_gal [gal_r_stan_trainstatn_01] entry"}
+{"sid": 7148, "en": "Deal?", "where": "levelspecific_gal [gal_r_stan_trainstatn_01] friendlyname"}
+{"sid": 7149, "en": "Okay. So dead men tell no tales, right? Wrong. See, with ADAM involved, every stiff's got a story -<i> - </i> and Lamb knows how to read it. If that stuff makes it back to her, I'm an obituary.<b><i>", "where": "levelspecific_gal [gal_r_stan_trainstatn_01a] entry"}
+{"sid": 7150, "en": "</b></i> So I want you to take the story of Dionysus Park... and bury it. Get rid of the Little Sisters for me... your way. Do that, and I'll unlock the station here. Scout's honor.", "where": "levelspecific_gal [gal_r_stan_trainstatn_01a] entry"}
+{"sid": 7151, "en": "Get Rid of the Little Sisters", "where": "levelspecific_gal [gal_r_stan_trainstatn_01a] friendlyname"}
+{"sid": 7152, "en": "Herr Delta...something is not right. We can hear many voices outside the train car, but...but we see no one. And the music grows louder...can you hear it?", "where": "levelspecific_gal [gal_r_tene_quest01_02] entry"}
+{"sid": 7153, "en": "What's Going On Out There?", "where": "levelspecific_gal [gal_r_tene_quest01_02] friendlyname"}
+{"sid": 7154, "en": "Sometimes it takes the lightbulb moment to see what you become. Perhaps this film will make Stanley see that <b><i> he</b></i> is the devil he fears. If this is so, Delta, you do not have to kill him.", "where": "levelspecific_gal [gal_r_tene_quest04_02] entry"}
+{"sid": 7155, "en": "Need Not Kill Stanley", "where": "levelspecific_gal [gal_r_tene_quest04_02] friendlyname"}
+{"sid": 7156, "en": "My sins were once more grave than his...he need not die if you have it within you to forgive.", "where": "levelspecific_gal [gal_r_tene_quest06_05] entry"}
+{"sid": 7157, "en": "He Need Not Die", "where": "levelspecific_gal [gal_r_tene_quest06_05] friendlyname"}
+{"sid": 7159, "en": "Don't Kill Me!", "where": "levelspecific_gal [gal_s_stan_rtrn2stan_07] friendlyname"}
+{"sid": 7160, "en": "The blue morpho bounces off the glass as I watch. I fold these paper effigies as secret badges, for the faithful. The morpho caterpillar doesn't spin a cocoon... it just grows armor on the inside... before the change. It is <b><i> us</b></i> .", "where": "levelspecific_gto [gto_l_4l10_butterfly_01] entry"}
+{"sid": 7161, "en": "To wear a butterfly is to support Doctor Lamb and the Family. Before long, Rapture will split wide... and take wing. <b><i> Imago</b></i> is coming.", "where": "levelspecific_gto [gto_l_4l10_butterfly_01] entry"}
+{"sid": 7162, "en": "The Butterfly", "where": "levelspecific_gto [gto_l_4l10_butterfly_01] friendlyname"}
+{"sid": 7165, "en": "Field Trial #1", "where": "levelspecific_gto [gto_l_4l12_formula_01] friendlyname"}
+{"sid": 7168, "en": "<u> Little Sister (screaming):</u> No! No!! Mr. Bubbles, help me!!!", "where": "levelspecific_gto [gto_l_4l12_formula_02] entry"}
+{"sid": 7169, "en": "Successful Experiment", "where": "levelspecific_gto [gto_l_4l12_formula_02] friendlyname"}
+{"sid": 7172, "en": "What A Snap", "where": "levelspecific_gto [gto_l_4lg1_makehypo_01] friendlyname"}
+{"sid": 7174, "en": "Eddie Made a Score", "where": "levelspecific_gto [gto_l_4lg2_adamplot_01] friendlyname"}
+{"sid": 7176, "en": "The Placebo Effect", "where": "levelspecific_gto [gto_l_4lg3_cureall_01] friendlyname"}
+{"sid": 7177, "en": "Cure-All", "where": "levelspecific_gto [gto_l_4lg3_cureall_02] friendlyname"}
+{"sid": 7178, "en": "Empty house. Only an echo to my name now. Husband ran out. Kid vanished, and she wasn't even mine. No sir. Even my baby came from Sofia Lamb.She saw Andrew Ryan coming, knew he would lock her up for speaking out. She had to hide her little girl, little Eleanor - and she remembered I...that I was barren.She thought she could trust me with the child while she was...and I wanted  her to. But I lost Eleanor...lost her only daughter, and  still  Doctor Lamb forgave me!That's who she is...she...she brought me a new Family. Now I'm mother to them all...", "where": "levelspecific_gto [gto_l_4lg3_cureall_03] entry"}
+{"sid": 7179, "en": "Ghetto", "where": "levelspecific_gto [gto_l_4lg3_cureall_03] relevantlevel"}
+{"sid": 7180, "en": "A New Family", "where": "levelspecific_gto [gto_l_4lg3_cureall_03] friendlyname"}
+{"sid": 7181, "en": "She says they've got to go...she says the tin men have got to go! The Big Daddies...they steal the children...and we can't have that! She says you can't have our daughters!! You hear me, metal daddy?! There's no place for you here!!", "where": "levelspecific_gto [gto_l_4lg5_killdaddy_01] entry"}
+{"sid": 7182, "en": "Benny", "where": "levelspecific_gto [gto_l_4lg5_killdaddy_01] creatorfriendlyname"}
+{"sid": 7183, "en": "No Place for Daddy", "where": "levelspecific_gto [gto_l_4lg5_killdaddy_01] friendlyname"}
+{"sid": 7186, "en": "Sunday Services", "where": "levelspecific_gto [gto_l_4lg5_worship_01] friendlyname"}
+{"sid": 7188, "en": "A Man Needs Release", "where": "levelspecific_gto [gto_l_4lg6_cureall_04] friendlyname"}
+{"sid": 7190, "en": "Camera in Hock", "where": "levelspecific_gto [gto_l_4lg7_sellcam_01] friendlyname"}
+{"sid": 7192, "en": "Clinic Code at the Fishbowl", "where": "levelspecific_gto [gto_l_4lg8_code_01] friendlyname"}
+{"sid": 7193, "en": "All right Murray, I'm recording this 'cause I can't sleep, and I'll forget what I forgot. The new code will be the first number I read in this old paper here.", "where": "levelspecific_gto [gto_l_4lg8_code_02] entry"}
+{"sid": 7194, "en": "A bombing took place at the Kashmir restaurant on New Year's Eve...forty-seven bystanders killed...yak yak", "where": "levelspecific_gto [gto_l_4lg8_code_02] entry"}
+{"sid": 7195, "en": "There we go. Zeo-Zero-Four-Seven it is.", "where": "levelspecific_gto [gto_l_4lg8_code_02] entry"}
+{"sid": 7196, "en": "Clinic Code is 0047", "where": "levelspecific_gto [gto_l_4lg8_code_02] friendlyname"}
+{"sid": 7197, "en": "Another day waiting for Harry to come home. I told him not to speak up against Mr. Ryan's policies, and now he's missing! Just never came home! I went by the bookstore and all his <i> books</i> are gone too. I don't know what to do.", "where": "levelspecific_gto [gto_l_4lg9_hwife] entry"}
+{"sid": 7198, "en": "Where Has Harry Gone?", "where": "levelspecific_gto [gto_l_4lg9_hwife] friendlyname"}
+{"sid": 7199, "en": "My Granddad was in the brotherhood, and the government man would come around to hassle him on occasion. So he got himself a box with a false bottom, and hid his pistol underneath.", "where": "levelspecific_gto [gto_l_grac_apthint_01] entry"}
+{"sid": 7200, "en": "But then, Granddad dropped in a whole stack of girlie pictures as well for the g-men to find.", "where": "levelspecific_gto [gto_l_grac_apthint_01] entry"}
+{"sid": 7201, "en": "I asked him why, and he said the best way to hide a thing is to leave it with a <i> lady</i> - because once a man lays eyes on her, he plain forgets what he's looking for.", "where": "levelspecific_gto [gto_l_grac_apthint_01] entry"}
+{"sid": 7202, "en": "Hiding With a Lady", "where": "levelspecific_gto [gto_l_grac_apthint_01] friendlyname"}
+{"sid": 7203, "en": "Stanley, if you ever drag your no-good, no-account raggedy ol' philandering hide back here lookin' to apologize and you need to find me - you will have to ask Dr. Lamb where I am.", "where": "levelspecific_gto [gto_l_grac_apthint_02] entry"}
+{"sid": 7204, "en": "Ask Doctor Lamb", "where": "levelspecific_gto [gto_l_grac_apthint_02] friendlyname"}
+{"sid": 7207, "en": "Closing the Limbo Room", "where": "levelspecific_gto [gto_l_grac_bomb_01] friendlyname"}
+{"sid": 7208, "en": "I know it's wrong to feel so <b><i> fine </b></i> right now, but I can't seem to quit this grin. Doctor Lamb came to tell me that Ryan's finally going to lock her up. It's going to gut the believers. And I should feel the same. ", "where": "levelspecific_gto [gto_l_grac_child_01] entry"}
+{"sid": 7210, "en": "Gorgeous, clever little girl. I have a <b><i> child</b></i> , now, and it's going to put the whole world aright.", "where": "levelspecific_gto [gto_l_grac_child_01] entry"}
+{"sid": 7211, "en": "A Gift from Lamb", "where": "levelspecific_gto [gto_l_grac_child_01] friendlyname"}
+{"sid": 7212, "en": "Therapy with Grace I", "where": "levelspecific_gto [gto_l_grac_drlamb_01] friendlyname"}
+{"sid": 7213, "en": "Redlight", "where": "levelspecific_gto [gto_l_grac_drlamb_02] relevantlevel"}
+{"sid": 7214, "en": "No Splicing for Grace", "where": "levelspecific_gto [gto_l_grac_drlamb_02] friendlyname"}
+{"sid": 7215, "en": "Empty house. Only an echo to my name now. Husband ran out. Kid vanished, and she wasn't even mine. No sir. Even my baby came from Sofia Lamb.", "where": "levelspecific_gto [gto_l_grac_fgvelamb_01] entry"}
+{"sid": 7216, "en": "She saw Andrew Ryan coming, knew he would lock her up for speaking out. She had to hide her little girl, little Eleanor - and she remembered I...that I was barren.", "where": "levelspecific_gto [gto_l_grac_fgvelamb_01] entry"}
+{"sid": 7217, "en": "She thought she could trust me with the child while she was...and I<i> wanted </i> her to. But I lost Eleanor...lost her only daughter, and <i> still </i> Doctor Lamb forgave me!", "where": "levelspecific_gto [gto_l_grac_fgvelamb_01] entry"}
+{"sid": 7218, "en": "That's who she is...she...she brought me a new Family. Now I'm mother to them all...", "where": "levelspecific_gto [gto_l_grac_fgvelamb_01] entry"}
+{"sid": 7219, "en": "My folks lived in the St. Louis Hooverville in '32... and the Drop is worse by a mile. Nobody's supposed to live down here, city pissing on us. <b><i> Never dry.</b></i> Ryan doesn't care. And Fontaine's a damn crook. ", "where": "levelspecific_gto [gto_l_grac_lambcares_01] entry"}
+{"sid": 7220, "en": "But Doctor Lamb <b><i> cares.</b></i> We're still <b><i> people </b></i> to her. She's offering free mental counseling on Sundays. When I go, I get the feeling she's got a plan for Rapture... and for me.", "where": "levelspecific_gto [gto_l_grac_lambcares_01] entry"}
+{"sid": 7221, "en": "Better Times with Lamb", "where": "levelspecific_gto [gto_l_grac_lambcares_01] friendlyname"}
+{"sid": 7222, "en": "Empty house. Only an echo to my name. Eleanor, baby... where are you? I turned my back, and someone<b><i> took you</b></i> - it happened so <b><i> quick</b></i> . I'm not even a half-momma to you, girl. I couldn't protect you...", "where": "levelspecific_gto [gto_l_grac_logonbed_01] entry"}
+{"sid": 7223, "en": "This poster of Doctor Lamb in my room is staring me down like it knows I'm ashamed...I've always been loyal to your real mother, Eleanor... always trusted her with <b><i> my </b></i> secrets.", "where": "levelspecific_gto [gto_l_grac_logonbed_01] entry"}
+{"sid": 7224, "en": "But I lost you - what will the Doctor think of <b><i> me </b></i> now?", "where": "levelspecific_gto [gto_l_grac_logonbed_01] entry"}
+{"sid": 7225, "en": "Failing Lamb", "where": "levelspecific_gto [gto_l_grac_logonbed_01] friendlyname"}
+{"sid": 7226, "en": "Stanley's been aiming to leave me. I've been sure of it since my first gray hair.", "where": "levelspecific_gto [gto_l_grac_stan_01] entry"}
+{"sid": 7227, "en": "We met at the Limbo room...he liked my <b><i> dirty</b></i> songs, stuff I couldn't sing up top. I<b><i> knew </b></i> he was no kinda good, but he just smiled and oh-goshed, like a bashful little boy scout, and...", "where": "levelspecific_gto [gto_l_grac_stan_01] entry"}
+{"sid": 7228, "en": "I've <i> caught him</i> running around on me before...Why do I take it?", "where": "levelspecific_gto [gto_l_grac_stan_01] entry"}
+{"sid": 7229, "en": "Doctor Lamb says that something in him<b><i> needs </b></i> to get caught for doin' wrong...and something in me <b><i> needs </b></i> to lay down judgment...", "where": "levelspecific_gto [gto_l_grac_stan_01] entry"}
+{"sid": 7230, "en": "Laying Down Judgment", "where": "levelspecific_gto [gto_l_grac_stan_01] friendlyname"}
+{"sid": 7231, "en": "Stanley's different somehow, since Eleanor came along. He tells me he's happy even without the money from the club. Even though she's gone, Doctor Lamb's people still come around with a few dollars, and we scrape by.", "where": "levelspecific_gto [gto_l_grac_stan_02] entry"}
+{"sid": 7232, "en": "But Stanley's been sneaking off at night again...and the next day, sometimes his <i> eyes </i> have a wrongness to them. Makes Eleanor talk about missing her Momma, like our home isn't safe.", "where": "levelspecific_gto [gto_l_grac_stan_02] entry"}
+{"sid": 7233, "en": "<b><i> Guts </b></i> me every time.", "where": "levelspecific_gto [gto_l_grac_stan_02] entry"}
+{"sid": 7234, "en": "The Eyes of Stanley", "where": "levelspecific_gto [gto_l_grac_stan_02] friendlyname"}
+{"sid": 7236, "en": "But Mum says I'm becoming a barbarian. So I said, ''Eleanor eat dog now too... Barbarian <b><i> happy!</b></i> '' ", "where": "levelspecific_gto [gto_l_lbs_barbarian_02] entry"}
+{"sid": 7237, "en": "And Mum said they only <b><i> think </b></i> they're happy, because they're selfish and ignorant.", "where": "levelspecific_gto [gto_l_lbs_barbarian_02] entry"}
+{"sid": 7238, "en": "Hmmph! ''Eleanor think ignorant sound like <b><i> fun</b></i> !''", "where": "levelspecific_gto [gto_l_lbs_barbarian_02] entry"}
+{"sid": 7239, "en": "Barbarism", "where": "levelspecific_gto [gto_l_lbs_barbarian_02] friendlyname"}
+{"sid": 7240, "en": "Grace: Doctor Lamb. Sofia. I came down here to sing, and to start a family... But I just don't <i> fit</i> with these people. Look at you. You <i> fit</i> with them.", "where": "levelspecific_gto [gto_l_lamb_butterfly_01] entry"}
+{"sid": 7241, "en": "Lamb: Grace...in Ryan's Rapture, I am the pariah. You and I share unpopular ideas -- but I wonder... how devoted are you to the Rapture people?", "where": "levelspecific_gto [gto_l_lamb_butterfly_01] entry"}
+{"sid": 7243, "en": "Therapy With Grace 1", "where": "levelspecific_gto [gto_l_lamb_butterfly_01] friendlyname"}
+{"sid": 7244, "en": "Lamb: Now Eleanor, Mummy has to go away for a while. You shall be staying with Aunt Gracie.", "where": "levelspecific_gto [gto_l_lamb_departing_01] entry"}
+{"sid": 7245, "en": "Eleanor: Mummy, don't go... (edge of crying) ", "where": "levelspecific_gto [gto_l_lamb_departing_01] entry"}
+{"sid": 7246, "en": "Lamb: Eleanor, you are better than that. Do you remember what I told you? ", "where": "levelspecific_gto [gto_l_lamb_departing_01] entry"}
+{"sid": 7248, "en": "Lamb: That's right. And what else? ", "where": "levelspecific_gto [gto_l_lamb_departing_01] entry"}
+{"sid": 7250, "en": "Lamb: Yes. And when Mummy returns home... the world will be very different indeed.", "where": "levelspecific_gto [gto_l_lamb_departing_01] entry"}
+{"sid": 7251, "en": "Arrangements", "where": "levelspecific_gto [gto_l_lamb_departing_01] friendlyname"}
+{"sid": 7252, "en": "Ryan: Religious rights, Doctor? You are free to kneel before whatever tribal fetish you favor in the comfort of your own home. But in Rapture, liberty is our only law -- A man's only duty is to himself. To imply otherwise, therefore, is criminal.", "where": "levelspecific_gto [gto_l_lamb_rights_01] entry"}
+{"sid": 7253, "en": "Lamb: Ask yourself, Andrew -- what is your ''Great Chain of Progress'' but a faith? The chain is a symbol for an irrational force, guiding us towards ascension -- no less mystic than the crucifixes you seize and burn.", "where": "levelspecific_gto [gto_l_lamb_rights_01] entry"}
+{"sid": 7254, "en": "Ryan vs Lamb: Religious Rights", "where": "levelspecific_gto [gto_l_lamb_rights_01] friendlyname"}
+{"sid": 7255, "en": "This Lamb woman's powers of manipulation are almost scary... her people are using the girls from the surface to gather ADAM from Lamb's followers... it's <i> in</i> the blood - and eventually they give themselves over, like dying is an honor. ", "where": "levelspecific_gto [gto_l_mark_believers_01] entry"}
+{"sid": 7257, "en": "Blood and Lamb", "where": "levelspecific_gto [gto_l_mark_believers_01] friendlyname"}
+{"sid": 7258, "en": "This is it. It's over. I built this railroad from nothing... played by Mr. Ryan's rules. But then <b><i> he asks me</b></i> to sink my own cash reserves into the banks to give Rapture some breathing room, and now Austen Goddamned Bathysphere wants to buy me out. Decommission the whole line!", "where": "levelspecific_gto [gto_l_mill_railroad_02] entry"}
+{"sid": 7259, "en": "I have no family... and no time for friends. I <i> am</i> the Atlantic Express... and this... this is the end of the line...", "where": "levelspecific_gto [gto_l_mill_railroad_02] entry"}
+{"sid": 7260, "en": "The End of the Line", "where": "levelspecific_gto [gto_l_mill_railroad_02] friendlyname"}
+{"sid": 7262, "en": "Between each song, these <i> Oblomovs</i> hand out her manifesto. Her face adorns every wall. Saint Lamb. You made her, McDonagh... and now you will convince the council to sponsor her silence.", "where": "levelspecific_gto [gto_l_ryan_newyear_01] entry"}
+{"sid": 7263, "en": "Lamb wouldn't call it grift, but her recruitment strategy is grade A flim-flam, an' I just have to tip my hat. ", "where": "levelspecific_gto [gto_l_sinc_family_01] entry"}
+{"sid": 7264, "en": "She has her people splice a pile o' common genes into themselves...like blood brothers, except it's the genuine article. ", "where": "levelspecific_gto [gto_l_sinc_family_01] entry"}
+{"sid": 7265, "en": "You die to protect the others - but some o' you lives on in them. 'Collective gene loyalty', they call it. It's mostly a mind game, but it worked to unite 'em...they're all ''Family'' now.", "where": "levelspecific_gto [gto_l_sinc_family_01] entry"}
+{"sid": 7266, "en": "All Family Now", "where": "levelspecific_gto [gto_l_sinc_family_01] friendlyname"}
+{"sid": 7268, "en": "Now these ''governors'' Lamb's got in charge would never'a seen power in Ryan's day. They're nobodies, really. But I used to raise spaniels - an' the only thing meaner than the top dog ... was the underdog when he'd just plain <b><i> had enough</b></i> .", "where": "levelspecific_gto [gto_l_sinc_ghettodec_01] entry"}
+{"sid": 7269, "en": "Lamb's M.O.", "where": "levelspecific_gto [gto_l_sinc_ghettodec_01] friendlyname"}
+{"sid": 7270, "en": "Wrong Side of the Tracks", "where": "levelspecific_gto [gto_l_sinc_ghettodes_01] friendlyname"}
+{"sid": 7274, "en": "A Smart Fella", "where": "levelspecific_gto [gto_l_sinc_hotel_01] friendlyname"}
+{"sid": 7277, "en": "Profit Coming, Profit Going", "where": "levelspecific_gto [gto_l_sinc_hypo_02] friendlyname"}
+{"sid": 7281, "en": "Mole", "where": "levelspecific_gto [gto_l_stan_bignews_01] friendlyname"}
+{"sid": 7283, "en": "A Little Help", "where": "levelspecific_gto [gto_p_grac_hack4you_03] friendlyname"}
+{"sid": 7285, "en": "A Thinking Man", "where": "levelspecific_gto [gto_p_grac_levgracapt_01] friendlyname"}
+{"sid": 7286, "en": "Improving the Odds", "where": "levelspecific_gto [gto_p_grac_levgracapt_02] friendlyname"}
+{"sid": 7287, "en": "Asking Lamb About You", "where": "levelspecific_gto [gto_p_grac_lvnglvl_01a] friendlyname"}
+{"sid": 7288, "en": "I remember you, monster. You <b><i> stole</b></i> Eleanor from me... twisted that baby girl into a thing so sick it can't even <b><i> die</b></i> ... ", "where": "levelspecific_gto [gto_r_grac_bruteblks_02] entry"}
+{"sid": 7289, "en": "And now you come swanning into my neighborhood looking for <b><i> me</b></i> ? Wrong turn, Tin Daddy. ", "where": "levelspecific_gto [gto_r_grac_bruteblks_02] entry"}
+{"sid": 7291, "en": "Baby Snatcher", "where": "levelspecific_gto [gto_r_grac_bruteblks_02] friendlyname"}
+{"sid": 7294, "en": "Grace's Place in Rapture", "where": "levelspecific_gto [gto_r_lamb_gracplace_01] friendlyname"}
+{"sid": 7296, "en": "No Compassion", "where": "levelspecific_gto [gto_r_lamb_murdergrac_01] friendlyname"}
+{"sid": 7297, "en": "Not Fooled", "where": "levelspecific_gto [gto_r_lamb_sparegrac_01] friendlyname"}
+{"sid": 7298, "en": "Now, Gracie was on the top floor... get on up there an' <b><i> persuade </b></i> her to give ya that override key.", "where": "levelspecific_gto [gto_r_sinc_2fhalls_01] entry"}
+{"sid": 7299, "en": "Gracie Lives on the Top Floor", "where": "levelspecific_gto [gto_r_sinc_2fhalls_01] friendlyname"}
+{"sid": 7300, "en": "Gracie's room is just up ahead. Now, she's been sendin' all manner o' unkindness your way, so I'm not particular as to <i> how</i> you take that key away from her... but she's old... an' this grudge against you was based on a misunderstandin'.", "where": "levelspecific_gto [gto_r_sinc_4fbrute_01] entry"}
+{"sid": 7301, "en": "Grace's Mean Streak", "where": "levelspecific_gto [gto_r_sinc_4fbrute_01] friendlyname"}
+{"sid": 7302, "en": "Shoot Some Footage o' the Brute", "where": "levelspecific_gto [gto_r_sinc_brtrschnag_01] friendlyname"}
+{"sid": 7303, "en": "Strong Enough to Get Through", "where": "levelspecific_gto [gto_r_sinc_brurschdon_01a] friendlyname"}
+{"sid": 7304, "en": "Access to the Hotel", "where": "levelspecific_gto [gto_r_sinc_brurschdon_01b] friendlyname"}
+{"sid": 7305, "en": "Film a Brute Fight", "where": "levelspecific_gto [gto_r_sinc_bruteblk_05c] friendlyname"}
+{"sid": 7306, "en": "Hmm, looks a mite dark to me - I'll see if I can get the juice on from here an' spring that gate open for ya.", "where": "levelspecific_gto [gto_r_sinc_bruteblks_03a] entry"}
+{"sid": 7307, "en": "I'll Open the Gate", "where": "levelspecific_gto [gto_r_sinc_bruteblks_03a] friendlyname"}
+{"sid": 7310, "en": "Side Entrance", "where": "levelspecific_gto [gto_r_sinc_bruteblks_04b] friendlyname"}
+{"sid": 7312, "en": "Do Some Research", "where": "levelspecific_gto [gto_r_sinc_bruteblks_04c] friendlyname"}
+{"sid": 7313, "en": "Camera in the Pawnshop", "where": "levelspecific_gto [gto_r_sinc_bruteblks_05a] friendlyname"}
+{"sid": 7314, "en": "Already Have the Camera", "where": "levelspecific_gto [gto_r_sinc_bruteblks_05b] friendlyname"}
+{"sid": 7315, "en": "Research Camera in the Pawn Shop", "where": "levelspecific_gto [gto_r_sinc_bruteblks_5c] friendlyname"}
+{"sid": 7316, "en": "Film the Corpses", "where": "levelspecific_gto [gto_r_sinc_camfail_01] friendlyname"}
+{"sid": 7317, "en": "Find Some Fuel", "where": "levelspecific_gto [gto_r_sinc_ddfuel_01] friendlyname"}
+{"sid": 7319, "en": "Pauper's Drop is like one big unruly clan, these days - an' sittin' at the head of the table is a lady by the name-a Gracie.", "where": "levelspecific_gto [gto_r_sinc_gate_01] entry"}
+{"sid": 7320, "en": "She's got the security override key that'll free up the railway station ... an' bring us one step closer to Doc Lamb.", "where": "levelspecific_gto [gto_r_sinc_gate_01] entry"}
+{"sid": 7321, "en": "Now, Gracie's people ran me out of my own hotel down here - The Sinclair Deluxe. Head over there an' get that key, son.", "where": "levelspecific_gto [gto_r_sinc_gate_01] entry"}
+{"sid": 7322, "en": "Gracie's Family", "where": "levelspecific_gto [gto_r_sinc_gate_01] friendlyname"}
+{"sid": 7323, "en": "First you'll need a Genetic Research Camera. Now, I think there was an ol' Pawn Shop downtown...take a look over there.", "where": "levelspecific_gto [gto_r_sinc_getcam_01a] entry"}
+{"sid": 7324, "en": "Genetic Research Camera", "where": "levelspecific_gto [gto_r_sinc_getcam_01a] friendlyname"}
+{"sid": 7326, "en": "How to Use the Camera", "where": "levelspecific_gto [gto_r_sinc_gotcam_01] friendlyname"}
+{"sid": 7327, "en": "This was Gracie's flop...now where's the old girl gone? Poke around and see if you can find some trace of her. She's old, but she's no ghost.", "where": "levelspecific_gto [gto_r_sinc_gracapt_01] entry"}
+{"sid": 7328, "en": "Grace's Apartment", "where": "levelspecific_gto [gto_r_sinc_gracapt_01] friendlyname"}
+{"sid": 7329, "en": "Don't be a sucker, kid, she's a snake waitin' to bite. You should see what she's got waitin' for you downstairs!", "where": "levelspecific_gto [gto_r_sinc_gracapt_05a] entry"}
+{"sid": 7330, "en": "Grace is a Snake", "where": "levelspecific_gto [gto_r_sinc_gracapt_05a] friendlyname"}
+{"sid": 7331, "en": "Don't be a sucker, kid, she's a snake waitin' to bite!", "where": "levelspecific_gto [gto_r_sinc_gracapt_05b] entry"}
+{"sid": 7332, "en": "Sinclair Warns", "where": "levelspecific_gto [gto_r_sinc_gracapt_05b] friendlyname"}
+{"sid": 7333, "en": "Well, maybe the Kraut here didn't notice all the Big Daddies strung up outside...but I back the survival angle, kid.", "where": "levelspecific_gto [gto_r_sinc_gracapt_08b] entry"}
+{"sid": 7334, "en": "In Rapture, a bleedin' heart tends ta bring in the sharks.", "where": "levelspecific_gto [gto_r_sinc_gracapt_08b] entry"}
+{"sid": 7335, "en": "The Survival Angle", "where": "levelspecific_gto [gto_r_sinc_gracapt_08b] friendlyname"}
+{"sid": 7336, "en": "Alright, now. Your chariot awaits you, sir. Just come on back an' use that override key in the train station. Then it's onward to the humiliatin' defeat o' Sofia Lamb.", "where": "levelspecific_gto [gto_r_sinc_gracapt_09b] entry"}
+{"sid": 7337, "en": "Your Chariot Awaits You", "where": "levelspecific_gto [gto_r_sinc_gracapt_09b] friendlyname"}
+{"sid": 7338, "en": "That big pile o' what-have-ya shouldn't trouble you now, son - just put the ol' shoulder into it and pound it to gravel.", "where": "levelspecific_gto [gto_r_sinc_hotel_01] entry"}
+{"sid": 7339, "en": "Pound it to Gravel", "where": "levelspecific_gto [gto_r_sinc_hotel_01] friendlyname"}
+{"sid": 7340, "en": "Now, Gracie was on the top floor...get on up there an' <b><i> persuade </b></i> her to give ya that override key.", "where": "levelspecific_gto [gto_r_sinc_hotel_02] entry"}
+{"sid": 7341, "en": "Woman's a damn fool. Newspapers called her the 'Voice o' the Unsung'. Somethin' tells me she's had too much exposure to the esteemed Doctor Limey since then.", "where": "levelspecific_gto [gto_r_sinc_hotel_08] entry"}
+{"sid": 7342, "en": "Sofia Lamb's the only shrink in the world makes you crazier than when you came in.", "where": "levelspecific_gto [gto_r_sinc_hotel_08] entry"}
+{"sid": 7343, "en": "Grace is a Friend of Lamb", "where": "levelspecific_gto [gto_r_sinc_hotel_08] friendlyname"}
+{"sid": 7344, "en": "Hah. An' that's the sound o' Tenenbaum polishin' up her halo in the town that God forgot.", "where": "levelspecific_gto [gto_r_sinc_hotel_10] entry"}
+{"sid": 7345, "en": "Now look - Gracie's got forty miles o' mean streak for Big Daddies....and every other word out of her mouth is <b><i> Lamb</b></i> . If I were you, son, I wouldn't risk lettin' her go.", "where": "levelspecific_gto [gto_r_sinc_hotel_10] entry"}
+{"sid": 7346, "en": "Hmmm. Looks like Gracie's people are on the warpath. Guess playin' Daddy Dearest is a kinda liability down here. Watch your step.", "where": "levelspecific_gto [gto_r_sinc_intrograc_01] entry"}
+{"sid": 7347, "en": "Watch Your Step", "where": "levelspecific_gto [gto_r_sinc_intrograc_01] friendlyname"}
+{"sid": 7348, "en": "Now Gracie may seem like just a crazy ol' songbird - but the splicers down here think she hung the moon. Gettin' close could be a trick or two.", "where": "levelspecific_gto [gto_r_sinc_intrograc_02] entry"}
+{"sid": 7349, "en": "Beware Gracie's Family", "where": "levelspecific_gto [gto_r_sinc_intrograc_02] friendlyname"}
+{"sid": 7350, "en": "How Pauper's Drop Was Named", "where": "levelspecific_gto [gto_r_sinc_intrograc_04] friendlyname"}
+{"sid": 7353, "en": "Grace Has the Key", "where": "levelspecific_gto [gto_r_sinc_leavetrain_01] friendlyname"}
+{"sid": 7354, "en": "Ol' Pauper's Drop was the worst neighboorhood in Rapture, sport - even before the war o' 59.When Atlantic Express was constructin' the luxury passenger line we presently enjoy, this place was hollowed out beneath as housin' for the railway crew.Nobody was s'posed ta reside down here long-term - but when you're broke in this town, you aren't exactly swimmin' in alternatives. So, down they came.Now, to get to Doc Lamb, we're gonna have to pay a visit to the local lord an' master. So brace yourself, son...there ain't a side of the tracks more wrong than under 'em...", "where": "levelspecific_gto [gto_r_sinc_load_01] entry"}
+{"sid": 7356, "en": "Mighty Dark", "where": "levelspecific_gto [gto_r_sinc_mightydark_01] friendlyname"}
+{"sid": 7357, "en": "Remember, son -- without usin' that Research Camera, we can't get to Gracie... an' that means we're stuck here. Get one of those big apes on film, <b><i> then</b></i> work 'im over.", "where": "levelspecific_gto [gto_r_sinc_notagkill_01] entry"}
+{"sid": 7358, "en": "Camera Reminder", "where": "levelspecific_gto [gto_r_sinc_notagkill_01] friendlyname"}
+{"sid": 7359, "en": "Sofia Lamb's had her eye on Rapture for years, kid. She started preachin' unity an' brotherhood for the downtrodden right here in the Drop. The movement sprang up around her was almost a kinda old-time religion.", "where": "levelspecific_gto [gto_r_sinc_outro_01] entry"}
+{"sid": 7360, "en": "Andrew Ryan found a way to hush her up for a time - but now that he's pushin' daisies, Lamb's finally got the keys to the city.", "where": "levelspecific_gto [gto_r_sinc_outro_01] entry"}
+{"sid": 7361, "en": "Lamb's Got the Keys to the Cit", "where": "levelspecific_gto [gto_r_sinc_outro_01] friendlyname"}
+{"sid": 7363, "en": "Falsely Accused", "where": "levelspecific_gto [gto_r_sinc_plrkillbru_02] friendlyname"}
+{"sid": 7365, "en": "Camera Timing", "where": "levelspecific_gto [gto_r_sinc_plrseespl_01] friendlyname"}
+{"sid": 7366, "en": "Film a Brute", "where": "levelspecific_gto [gto_r_sinc_plrseespl_02a] friendlyname"}
+{"sid": 7367, "en": "Find a Way In", "where": "levelspecific_gto [gto_r_sinc_pwnhint_01] friendlyname"}
+{"sid": 7368, "en": "Holy Moses. Takes a lot o' ADAM to splice up that big...must be one o' Gracie's favored sons.", "where": "levelspecific_gto [gto_r_sinc_roadblock_02] entry"}
+{"sid": 7369, "en": "Big Splicer", "where": "levelspecific_gto [gto_r_sinc_roadblock_02] friendlyname"}
+{"sid": 7370, "en": "Well, son...that big lug just dropped half my damn buildin' in your way...and to bust through that mess, I expect you're gonna need similar muscle. Hm.", "where": "levelspecific_gto [gto_r_sinc_roadblock_03] entry"}
+{"sid": 7371, "en": "Well, we can start by workin' out how he got his.", "where": "levelspecific_gto [gto_r_sinc_roadblock_03] entry"}
+{"sid": 7372, "en": "Gonna Need Muscle", "where": "levelspecific_gto [gto_r_sinc_roadblock_03] friendlyname"}
+{"sid": 7373, "en": "Use the Gene Lock", "where": "levelspecific_gto [gto_r_sinc_rtn2deluxe_01b] friendlyname"}
+{"sid": 7375, "en": "Come Back to the Station", "where": "levelspecific_gto [gto_r_sinc_rtntrnnag_01] friendlyname"}
+{"sid": 7378, "en": "The Way is Blocked", "where": "levelspecific_gto [gto_r_sinc_rubblfalls_01] friendlyname"}
+{"sid": 7380, "en": "How to Get to Grace?", "where": "levelspecific_gto [gto_r_sinc_rubblfalls_01a] friendlyname"}
+{"sid": 7383, "en": "Sparing Grace", "where": "levelspecific_gto [gto_r_sinc_spargrac_02] friendlyname"}
+{"sid": 7385, "en": "Put the Key in the Control Box", "where": "levelspecific_gto [gto_r_sinc_trnbthnag_01] friendlyname"}
+{"sid": 7386, "en": "That thing's a technicolor miracle with a cherry on top, son. Once you start your camera rollin' on a splicer, anything you can hit him with tells ya more about his Dee-En-Ay.", "where": "levelspecific_gto [gto_r_sinc_usecam_05] entry"}
+{"sid": 7387, "en": "Everythin' counts...plasmids, firearms, whatever you can dish out ... let's give it a dry run, shall we?", "where": "levelspecific_gto [gto_r_sinc_usecam_05] entry"}
+{"sid": 7388, "en": "Easy now. Looks like you got the jump on this fella. Start your camera recordin' him, then hit him with a lil' bit of everything.", "where": "levelspecific_gto [gto_r_sinc_usecam_06] entry"}
+{"sid": 7389, "en": "Don't Forget to Use the Camera", "where": "levelspecific_gto [gto_r_sinc_usecam_07] friendlyname"}
+{"sid": 7390, "en": "Now it's time ta locate some o' those big uglies like the one who sealed off the entrance to the De-luxe.", "where": "levelspecific_gto [gto_r_sinc_usecam_08] entry"}
+{"sid": 7391, "en": "You peek into their genes with that Research Camera - an' I expect you can divine a way to punch right on through that junkpile keepin' you out.", "where": "levelspecific_gto [gto_r_sinc_usecam_08] entry"}
+{"sid": 7392, "en": "Let's Find a Brute", "where": "levelspecific_gto [gto_r_sinc_usecam_08] friendlyname"}
+{"sid": 7393, "en": "Still tryin' to get all the circuits unbroken in this place - I just opened up the gates to Skid Row for ya. Should be plenty of ''volunteers'' for our little research project.", "where": "levelspecific_gto [gto_r_sinc_usecam_09] entry"}
+{"sid": 7394, "en": "Skid Row is Open", "where": "levelspecific_gto [gto_r_sinc_usecam_09] friendlyname"}
+{"sid": 7395, "en": "Remember, son - without usin' that Research Camera, we can't get to Gracie...an' that means we're stuck here. Get one of those big apes on film, <b><i> then </b></i> work 'im over.", "where": "levelspecific_gto [gto_r_sinc_usecam_10] entry"}
+{"sid": 7396, "en": "Research Camera Tips", "where": "levelspecific_gto [gto_r_sinc_usecam_11] friendlyname"}
+{"sid": 7397, "en": "Keep Using That Camera", "where": "levelspecific_gto [gto_r_sinc_usecam_12] friendlyname"}
+{"sid": 7398, "en": "Now get back to the Sinclair Deluxe and jus' bust through that mess blockin' your way.", "where": "levelspecific_gto [gto_r_sinc_usecam_13] entry"}
+{"sid": 7399, "en": "Success With the Camera", "where": "levelspecific_gto [gto_r_sinc_usecam_13] friendlyname"}
+{"sid": 7400, "en": "Use the Code", "where": "levelspecific_gto [gto_r_sinc_usecode_01] friendlyname"}
+{"sid": 7401, "en": "Rev Up the Drill", "where": "levelspecific_gto [gto_r_sinc_usedash_01] friendlyname"}
+{"sid": 7402, "en": "Gracie's Unarmed", "where": "levelspecific_gto [gto_r_sinc_waitsinc_01] friendlyname"}
+{"sid": 7403, "en": "Delta...this sickness that rises in you...I know what it is now. It seems that there was a defect with the original Big Daddies...", "where": "levelspecific_gto [gto_r_tene_adamsick_01] entry"}
+{"sid": 7404, "en": "...First, the mind would break free of conditioning...but then, the need for ADAM in the body drives them mad; they become wild monsters. It is worse than death.", "where": "levelspecific_gto [gto_r_tene_adamsick_01] entry"}
+{"sid": 7405, "en": "We must take Fontaine Headquarters back from Lamb. Only with the resources there can I save you from this.", "where": "levelspecific_gto [gto_r_tene_adamsick_01] entry"}
+{"sid": 7406, "en": "Big Daddy Design Problem", "where": "levelspecific_gto [gto_r_tene_adamsick_01] friendlyname"}
+{"sid": 7407, "en": "Ach, she does not understand. The Big Daddies did not take the girls for Ryan. Men took them...Ryan's <i> gestapo</i> .", "where": "levelspecific_gto [gto_r_tene_gotosquare_02] entry"}
+{"sid": 7408, "en": "You were slaves, like the Little Ones...victims of Rapture.", "where": "levelspecific_gto [gto_r_tene_gotosquare_02] entry"}
+{"sid": 7409, "en": "Big Daddies as Slaves", "where": "levelspecific_gto [gto_r_tene_gotosquare_02] friendlyname"}
+{"sid": 7410, "en": "Please. She is unarmed...just take the key and prove she is wrong about you.", "where": "levelspecific_gto [gto_r_tene_gracapt_04] entry"}
+{"sid": 7411, "en": "She is Unarmed", "where": "levelspecific_gto [gto_r_tene_gracapt_04] friendlyname"}
+{"sid": 7412, "en": "I see. Grace was weak and became your enemy in error, but you do not care. I should know better than to think you would listen to me...who would, after my sins?", "where": "levelspecific_gto [gto_r_tene_gracapt_07b] entry"}
+{"sid": 7413, "en": "You Do Not Care", "where": "levelspecific_gto [gto_r_tene_gracapt_07b] friendlyname"}
+{"sid": 7414, "en": "After all the sin you suffer in Rapture...you can still somehow forgive. I thank you.", "where": "levelspecific_gto [gto_r_tene_gracapt_08a] entry"}
+{"sid": 7415, "en": "You Can Forgive", "where": "levelspecific_gto [gto_r_tene_gracapt_08a] friendlyname"}
+{"sid": 7416, "en": "Now you must only return to the Train Station - and use the override key to grant us escape from Pauper's Drop. Then...onward to Lamb. But I warn you...Grace may not be able to call off her dogs.", "where": "levelspecific_gto [gto_r_tene_gracapt_09a1] entry"}
+{"sid": 7417, "en": "How to Leave Pauper's Drop", "where": "levelspecific_gto [gto_r_tene_gracapt_09a1] friendlyname"}
+{"sid": 7418, "en": "Now you must only return to the Train Station - and use Grace's override key to clear the way forward from Pauper's Drop. Then...onward to Lamb.", "where": "levelspecific_gto [gto_r_tene_gracapt_09a2] entry"}
+{"sid": 7419, "en": "Herr Delta...listen. You do not <b><i> need </b></i> to kill the Grace woman to get this key from her. She is old and weak. This...witch hunt she leads against you is a mistake, and Lamb makes her ignorance a weapon.", "where": "levelspecific_gto [gto_r_tene_hotel_09] entry"}
+{"sid": 7420, "en": "Grace is Old and Weak", "where": "levelspecific_gto [gto_r_tene_hotel_09] friendlyname"}
+{"sid": 7421, "en": "Herr Delta... if what Grace says is true, and you were once the protector of Lamb's daughter, this Eleanor... why does Lamb now hate you? For what is she blaming you?", "where": "levelspecific_gto [gto_r_tene_whyhate_01] entry"}
+{"sid": 7422, "en": "Why Does Lamb Hate You?", "where": "levelspecific_gto [gto_r_tene_whyhate_01] friendlyname"}
+{"sid": 7423, "en": "Grace's Cigarette", "where": "levelspecific_gto [questobject_cigar] friendlyname"}
+{"sid": 7424, "en": "Such Freedom", "where": "levelspecific_gul [gul_l_9l10_log_14] friendlyname"}
+{"sid": 7426, "en": "They Feel Pain", "where": "levelspecific_gul [gul_l_9l11_log_15] friendlyname"}
+{"sid": 7427, "en": "Alleviating Pain", "where": "levelspecific_gul [gul_l_9l11_log_16] friendlyname"}
+{"sid": 7428, "en": "I've begun to find myself with an abundance of free time lately. Ever since Lamb began to focus her attention on that one girl, I no longer have a string of miscreants to tend to on a daily basis. With Albert tending to the children, all I do is tend to the occasional trauma and try to keep from staring out of these damn windows.", "where": "levelspecific_gul [gul_l_9l11_log_17] entry"}
+{"sid": 7429, "en": "Gulag", "where": "levelspecific_gul [gul_l_9l11_log_17] relevantlevel"}
+{"sid": 7430, "en": "Time On My Hands", "where": "levelspecific_gul [gul_l_9l11_log_17] friendlyname"}
+{"sid": 7431, "en": "Playing Doctor", "where": "levelspecific_gul [gul_l_9l11_log_21] friendlyname"}
+{"sid": 7432, "en": "A Simple Question", "where": "levelspecific_gul [gul_l_9l12_log_18] friendlyname"}
+{"sid": 7433, "en": "Petty Theft", "where": "levelspecific_gul [gul_l_9l13_log_19] friendlyname"}
+{"sid": 7434, "en": "Legs, Mouths, Arms and Eyes", "where": "levelspecific_gul [gul_l_9l13_log_20] friendlyname"}
+{"sid": 7435, "en": "Hey Murphy, it's Dodge. Send a message to my cell in Block A with the next drop off location. I look forward to continuing our little business arrangement.", "where": "levelspecific_gul [gul_l_9lg1_log_01] entry"}
+{"sid": 7436, "en": "Business Arrangement", "where": "levelspecific_gul [gul_l_9lg1_log_01] friendlyname"}
+{"sid": 7437, "en": "A Trade", "where": "levelspecific_gul [gul_l_9lg1_log_01b] friendlyname"}
+{"sid": 7438, "en": "Hey Dodge, I left the drop-off in the tank of the toilet. Enjoy.", "where": "levelspecific_gul [gul_l_9lg2_log_02] entry"}
+{"sid": 7439, "en": "Drop-off Spot", "where": "levelspecific_gul [gul_l_9lg2_log_02] friendlyname"}
+{"sid": 7441, "en": "Last Two Digits", "where": "levelspecific_gul [gul_l_9lg3_log_03] friendlyname"}
+{"sid": 7444, "en": "Out With the Old...", "where": "levelspecific_gul [gul_l_9lg4_log_04] friendlyname"}
+{"sid": 7445, "en": "Magic Sauce", "where": "levelspecific_gul [gul_l_9lg4_log_05] friendlyname"}
+{"sid": 7446, "en": "Life's Work", "where": "levelspecific_gul [gul_l_9lg4_log_06] friendlyname"}
+{"sid": 7448, "en": "Goddamn Lights", "where": "levelspecific_gul [gul_l_9lg5_log_06] friendlyname"}
+{"sid": 7449, "en": "First Two Digits", "where": "levelspecific_gul [gul_l_9lg6_log_07] friendlyname"}
+{"sid": 7451, "en": "No More Hope Left", "where": "levelspecific_gul [gul_l_9lg8_log_11] friendlyname"}
+{"sid": 7452, "en": "The Definition of Despair", "where": "levelspecific_gul [gul_l_9lg9_log_12] friendlyname"}
+{"sid": 7453, "en": "Oh, the Golden Light!", "where": "levelspecific_gul [gul_l_9lg9_log_13] friendlyname"}
+{"sid": 7456, "en": "A Stratagem for Sinclair", "where": "levelspecific_gul [gul_l_ryan_rptrctzn_01] friendlyname"}
+{"sid": 7457, "en": "Sacrifices", "where": "levelspecific_gul [gul_l_sinc_plrfate_01] friendlyname"}
+{"sid": 7460, "en": "My Prison", "where": "levelspecific_gul [gul_l_ward_myprison_01] friendlyname"}
+{"sid": 7461, "en": "A Generous Offer", "where": "levelspecific_gul [gul_l_mrph_log_02b] friendlyname"}
+{"sid": 7462, "en": "We're Done", "where": "levelspecific_gul [gul_r_bsis_1of2done_01] friendlyname"}
+{"sid": 7463, "en": "To the Other Ward", "where": "levelspecific_gul [gul_r_bsis_1of2done_02] friendlyname"}
+{"sid": 7464, "en": "I Will Harvest the Children", "where": "levelspecific_gul [gul_r_bsis_1of2done_03] friendlyname"}
+{"sid": 7465, "en": "I Will Free the Children", "where": "levelspecific_gul [gul_r_bsis_1of2done_04] friendlyname"}
+{"sid": 7466, "en": "Push the Call Button", "where": "levelspecific_gul [gul_r_bsis_1stwardins_01] friendlyname"}
+{"sid": 7467, "en": "Push the Call Button When Done", "where": "levelspecific_gul [gul_r_bsis_2ndwardins_01] friendlyname"}
+{"sid": 7469, "en": "I've located mother. She's hiding out in the control tower, watching us.", "where": "levelspecific_gul [gul_r_bsis_aritculatea] entry"}
+{"sid": 7470, "en": "I've located mother. She's hiding out in Sinclair's vessel, watching us. We will have to deal with her.", "where": "levelspecific_gul [gul_r_bsis_articulateb] entry"}
+{"sid": 7471, "en": "Father, I can burn off the water myself, but you of all people know that ADAM energy has a cost. The rest of mother's little brood will have to be sacrificed.Find the pediatric wards. I will meet you there.", "where": "levelspecific_gul [gul_r_bsis_blrblowha] entry"}
+{"sid": 7472, "en": "Father, I can boil away the water if I generate enough heat, but I can't do it alone. I think it's time to liberate the rest of mother's little family.Find the pediatric wards. I will meet you there.", "where": "levelspecific_gul [gul_r_bsis_blrblowsa] entry"}
+{"sid": 7473, "en": "Father, listen. I know what we have to do. I can boil away the water if I generate enough heat, but I can't do it alone. I think it's time to liberate the rest of mother's ... family.", "where": "levelspecific_gul [gul_r_bsis_blrblowsb] entry"}
+{"sid": 7474, "en": "Find the pediatric wards. I will meet you there.", "where": "levelspecific_gul [gul_r_bsis_blrblowsb] entry"}
+{"sid": 7475, "en": "I Can Boil It", "where": "levelspecific_gul [gul_r_bsis_blrblowsb] friendlyname"}
+{"sid": 7476, "en": "&lt;p&gt;Do you see now, Delta? My daughter can create them so easily from my formula, and ADAM is as natural in their bodies as water. &lt;p&gt;With my formula, they will not hurt. They will not lust. They will not die...", "where": "levelspecific_gul [gul_r_bsis_blrfin_01] entry"}
+{"sid": 7477, "en": "As long as Mother is near, I won't be able to preserve you...We must deal with her and escape before you fall apart...", "where": "levelspecific_gul [gul_r_bsis_decay01] entry"}
+{"sid": 7478, "en": "Must Deal With Lamb", "where": "levelspecific_gul [gul_r_bsis_decay01] friendlyname"}
+{"sid": 7480, "en": "You're Not Going to Die Here", "where": "levelspecific_gul [gul_r_bsis_decay03] friendlyname"}
+{"sid": 7481, "en": "The Only Way", "where": "levelspecific_gul [gul_r_bsis_decay04] friendlyname"}
+{"sid": 7482, "en": "Steady, Father", "where": "levelspecific_gul [gul_r_bsis_decay05] friendlyname"}
+{"sid": 7486, "en": "It's Cold", "where": "levelspecific_gul [gul_r_bsis_elenrinpod_03] friendlyname"}
+{"sid": 7487, "en": "Working", "where": "levelspecific_gul [gul_r_bsis_elenrinpod_04] friendlyname"}
+{"sid": 7489, "en": "I Can Help you Now", "where": "levelspecific_gul [gul_r_bsis_elenrinpod_06] friendlyname"}
+{"sid": 7490, "en": "Ready to Fight", "where": "levelspecific_gul [gul_r_bsis_elenrinpod_07] friendlyname"}
+{"sid": 7492, "en": "I... <b><i> could</b></i> boil away the water myself and get the lifeboat to rise, but I'll need a great deal of ADAM to generate that much heat. ", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_01] entry"}
+{"sid": 7493, "en": "Losses", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_01] friendlyname"}
+{"sid": 7496, "en": "A Chance", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_01a] friendlyname"}
+{"sid": 7498, "en": "I... <b><i> could</b></i> boil away the water myself and get the lifeboat to rise, but I'll need a great deal of ADAM to generate that much heat, Father. ", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_01c] entry"}
+{"sid": 7499, "en": "To the Pediatric Wards", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_01c] friendlyname"}
+{"sid": 7503, "en": "Ballast", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_02] friendlyname"}
+{"sid": 7504, "en": "I... <b><i> could</b></i> boil away the water myself and get the lifeboat to rise, but I will need a great deal of ADAM to generate that much heat. The rest of the Little Sisters will have to be sacrificed. Head to the Pediatric Wards.", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_02a] entry"}
+{"sid": 7505, "en": "Sacrifice", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_02a] friendlyname"}
+{"sid": 7506, "en": "Recruit", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_02b] friendlyname"}
+{"sid": 7508, "en": "With the Children's Help", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_02c] friendlyname"}
+{"sid": 7509, "en": "I'll Wake the Children", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_02d] friendlyname"}
+{"sid": 7511, "en": "I'll Harvest the Children", "where": "levelspecific_gul [gul_r_bsis_elnrsolutn_02e] friendlyname"}
+{"sid": 7513, "en": "We've done it, Father. We must head up to Mother's office now in the control tower, it's the only remotely safe place for the ascent.", "where": "levelspecific_gul [gul_r_bsis_escape_01a] entry"}
+{"sid": 7514, "en": "We've done it, Father. We must get to the lifeboat now, or die trying!", "where": "levelspecific_gul [gul_r_bsis_escape_01b] entry"}
+{"sid": 7515, "en": "Follow me!", "where": "levelspecific_gul [gul_r_bsis_escape_01b] entry"}
+{"sid": 7516, "en": "Get to the Lifeboat!", "where": "levelspecific_gul [gul_r_bsis_escape_01b] friendlyname"}
+{"sid": 7517, "en": "The ascent begins, Father...I have to get the remaining children to mother's office in the control tower. It's the only safe place to surface. We will meet you there...go...", "where": "levelspecific_gul [gul_r_bsis_escape_02a] entry"}
+{"sid": 7518, "en": "Must Save the Children", "where": "levelspecific_gul [gul_r_bsis_escape_02b] friendlyname"}
+{"sid": 7519, "en": "Tell him the rest, mother...you  wanted  me to die, after they  changed  me into a freak. You saw him in there with me, and you closed the door.", "where": "levelspecific_gul [gul_r_bsis_exph_01a] entry"}
+{"sid": 7520, "en": "Tell him the rest, mother. He was also a  witness . And you couldn't have him spreading the word of what you had done to your adoring flock. So you made him an animal.", "where": "levelspecific_gul [gul_r_bsis_exps_01a] entry"}
+{"sid": 7521, "en": "And what of me, mother? What was it you wanted your child to become? ''The People's Daughter''. A living vault for the genes of the best and brightest...at the small cost of my mind.", "where": "levelspecific_gul [gul_r_bsis_exp_01b] entry"}
+{"sid": 7522, "en": "Small Cost", "where": "levelspecific_gul [gul_r_bsis_exp_01b] friendlyname"}
+{"sid": 7524, "en": "We Must Escape", "where": "levelspecific_gul [gul_r_bsis_fallapart_01] friendlyname"}
+{"sid": 7525, "en": "We Must Get You Out", "where": "levelspecific_gul [gul_r_bsis_fallapart_02] friendlyname"}
+{"sid": 7526, "en": "Steady", "where": "levelspecific_gul [gul_r_bsis_fallapart_04] friendlyname"}
+{"sid": 7527, "en": "Come On!", "where": "levelspecific_gul [gul_r_bsis_fallapart_05] friendlyname"}
+{"sid": 7528, "en": "I Won't Let Her Take You", "where": "levelspecific_gul [gul_r_bsis_fallapart_06] friendlyname"}
+{"sid": 7529, "en": "Finish the Splicers First", "where": "levelspecific_gul [gul_r_bsis_finshfight_01] friendlyname"}
+{"sid": 7531, "en": "Still Too Many", "where": "levelspecific_gul [gul_r_bsis_finshfight_02] friendlyname"}
+{"sid": 7532, "en": "We Must Kill the Splicers", "where": "levelspecific_gul [gul_r_bsis_finshfight_03] friendlyname"}
+{"sid": 7534, "en": "Upstairs!", "where": "levelspecific_gul [gul_r_bsis_followlamb_01] friendlyname"}
+{"sid": 7536, "en": "We Don't Have Long", "where": "levelspecific_gul [gul_r_bsis_followlamb_06] friendlyname"}
+{"sid": 7537, "en": "Another Charge", "where": "levelspecific_gul [gul_r_bsis_followlamb_07] friendlyname"}
+{"sid": 7539, "en": "We Have to Get Out!", "where": "levelspecific_gul [gul_r_bsis_followlamb_08] friendlyname"}
+{"sid": 7541, "en": "Sympathy", "where": "levelspecific_gul [gul_r_bsis_killward_02a] friendlyname"}
+{"sid": 7542, "en": "Be Ready to Fight", "where": "levelspecific_gul [gul_r_bsis_killward_03a] friendlyname"}
+{"sid": 7543, "en": "Ending the lockdown <i> will</i> release all the prisoners, Father. Be ready before you use that key on the override switch.", "where": "levelspecific_gul [gul_r_bsis_killward_03b] entry"}
+{"sid": 7544, "en": "Don't Listen", "where": "levelspecific_gul [gul_r_bsis_lamblckdwn_03] friendlyname"}
+{"sid": 7545, "en": "Addressing me as a child, mother -- now that's a clever gambit. Still hoping I'll accept 'survival' in <b><i> her</b></i> care...", "where": "levelspecific_gul [gul_r_bsis_lamblckdwn_04a] entry"}
+{"sid": 7547, "en": "Independence", "where": "levelspecific_gul [gul_r_bsis_lamblckdwn_04a] friendlyname"}
+{"sid": 7550, "en": "Mother's Game", "where": "levelspecific_gul [gul_r_bsis_lamblckdwn_04b] friendlyname"}

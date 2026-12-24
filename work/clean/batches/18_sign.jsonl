@@ -1,0 +1,576 @@
+{"sid": 9294, "esp": "Centro de control", "fra": "Commande principale", "where": "abymcbuttons [aby_mastercontrol] subtitle"}
+{"sid": 9295, "esp": "Nuevo objetivo", "fra": "Nouvel objectif ", "where": "bio2_dlc1_quest [actioninitiatequest70] newquestmessage"}
+{"sid": 9296, "esp": "Vacío", "fra": "Vide", "where": "containers [bigdaddydoll_container] container4.emptystring"}
+{"sid": 9297, "esp": "Registrado", "fra": "Fouillé", "where": "containers [bigdaddydoll_container] container4.searchedstring"}
+{"sid": 9298, "esp": "Sin título", "fra": "Sans titre", "where": "entry [levelinfo0] title"}
+{"sid": 9299, "esp": "Esta parte hacia arriba", "fra": "Haut", "where": "gal_fineart [gal_cratedpainting_01] subtitle"}
+{"sid": 9301, "esp": "UN MOMENTO", "fra": "VEUILLEZ PATIENTER", "where": "gen_furniture [low_rent_tv_blink1] subtitle"}
+{"sid": 9302, "esp": "Rapture Tribute", "fra": "Rapture Tribune", "where": "gen_hardware [newsvendor_glass_shader] subtitle"}
+{"sid": 9303, "esp": "Fogel e hijos", "fra": "Fogel & fils", "where": "gto_pumpmachine_shader [gto_pumpmachine_base] subtitle"}
+{"sid": 9304, "esp": "Armas", "fra": "Armes", "where": "manual [chemicalthrower] topictype"}
+{"sid": 9305, "esp": "Lanzador químico", "fra": "Lanceur chimique", "where": "manual [chemicalthrower] friendlyname"}
+{"sid": 9306, "esp": "pull and hold right trigger to fire.", "fra": "pull and hold right trigger to fire.", "where": "manual [chemicalthrower] entry"}
+{"sid": 9307, "esp": "\\nsprays a stream of chemicals at short range.", "fra": "\\nsprays a stream of chemicals at short range.", "where": "manual [chemicalthrower] entry"}
+{"sid": 9308, "esp": "\\nbase ammo: napalm -- moderate amount of heat damage, plus a chance of setting opponent on fire.", "fra": "\\nbase ammo: napalm -- moderate amount of heat damage, plus a chance of setting opponent on fire.", "where": "manual [chemicalthrower] entry"}
+{"sid": 9309, "esp": "\\nadvanced ammo: liquid nitrogen -- moderate amount of cold damage, plus a chance of freezing opponent.", "fra": "\\nadvanced ammo: liquid nitrogen -- moderate amount of cold damage, plus a chance of freezing opponent.", "where": "manual [chemicalthrower] entry"}
+{"sid": 9310, "esp": "\\ninventable ammo: electric gel -- moderate amount of electrical damage, plus a chance of shocking opponent.", "fra": "\\ninventable ammo: electric gel -- moderate amount of electrical damage, plus a chance of shocking opponent.", "where": "manual [chemicalthrower] entry"}
+{"sid": 9311, "esp": "Ballesta", "fra": "Arbalète", "where": "manual [crossbow] friendlyname"}
+{"sid": 9312, "esp": "pull right trigger to fire.", "fra": "pull right trigger to fire.", "where": "manual [crossbow] entry"}
+{"sid": 9313, "esp": "\\nfires highly accurate crossbow bolts.  its accuracy and higher head-shot bonus makes it an excellent sniper weapon.", "fra": "\\nfires highly accurate crossbow bolts.  its accuracy and higher head-shot bonus makes it an excellent sniper weapon.", "where": "manual [crossbow] entry"}
+{"sid": 9314, "esp": "\\nbase ammo: standard bolt -- large amount of piercing damage.", "fra": "\\nbase ammo: standard bolt -- large amount of piercing damage.", "where": "manual [crossbow] entry"}
+{"sid": 9315, "esp": "\\nadvanced ammo: incendiary bolt -- large amount of heat damage.", "fra": "\\nadvanced ammo: incendiary bolt -- large amount of heat damage.", "where": "manual [crossbow] entry"}
+{"sid": 9316, "esp": "\\ninventable ammo: trap bolt -- creates a electric wire which, when triggered, does a large amount of electric damage.", "fra": "\\ninventable ammo: trap bolt -- creates a electric wire which, when triggered, does a large amount of electric damage.", "where": "manual [crossbow] entry"}
+{"sid": 9317, "esp": "Munición", "fra": "Munitions", "where": "manual [film] topictype"}
+{"sid": 9318, "esp": "Película", "fra": "Pellicule", "where": "manual [film] friendlyname"}
+{"sid": 9319, "esp": "film is ", "fra": "film is ", "where": "manual [film] entry"}
+{"sid": 9320, "esp": " for your research camera.  one unit of film allows you to take one research photo.", "fra": " for your research camera.  one unit of film allows you to take one research photo.", "where": "manual [film] entry"}
+{"sid": 9321, "esp": "press <mapping=fire> to fire your current weapon. this will also automatically reload your weapon if it's empty and you have more ammo of the current type.", "fra": "press <mapping=fire> to fire your current weapon. this will also automatically reload your weapon if it's empty and you have more ammo of the current type.", "where": "manual [firing] entrypc"}
+{"sid": 9322, "esp": "Enemigos", "fra": "Ennemis", "where": "manual [grenadier] topictype"}
+{"sid": 9323, "esp": "Splicer nitro", "fra": "Chrosôme Explosif", "where": "manual [grenadier] friendlyname"}
+{"sid": 9324, "esp": "nitro splicers are so-named because of the grenades they use in combat.  some use conventional frag grenades, while others use incendiary grenades.", "fra": "nitro splicers are so-named because of the grenades they use in combat.  some use conventional frag grenades, while others use incendiary grenades.", "where": "manual [grenadier] entry"}
+{"sid": 9326, "esp": " is a term for the inhabitants of rapture who lost their humanity from using too many plasmids.", "fra": " is a term for the inhabitants of rapture who lost their humanity from using too many plasmids.", "where": "manual [grenadier] entry"}
+{"sid": 9327, "esp": "Perdigón explosivo", "fra": "Chevrotine explosive", "where": "manual [highexplosivebuckshot] friendlyname"}
+{"sid": 9328, "esp": "exploding buck is the inventable ammunition for the shotgun.", "fra": "exploding buck is the inventable ammunition for the shotgun.", "where": "manual [highexplosivebuckshot] entry"}
+{"sid": 9329, "esp": "\\nthis powerful buckshot explodes on contact with a target, dealing extra damage to all targets and sometimes setting them on fire.", "fra": "\\nthis powerful buckshot explodes on contact with a target, dealing extra damage to all targets and sometimes setting them on fire.", "where": "manual [highexplosivebuckshot] entry"}
+{"sid": 9330, "esp": "Pistola", "fra": "Pistolet", "where": "manual [pistol] friendlyname"}
+{"sid": 9331, "esp": "\\nbase ammo: .38 caliber rounds -- moderate amount of piercing damage.", "fra": "\\nbase ammo: .38 caliber rounds -- moderate amount of piercing damage.", "where": "manual [pistol] entry"}
+{"sid": 9332, "esp": "\\nadvanced ammo: .38 caliber armor-piercing rounds -- moderate amount of armor-piercing damage.", "fra": "\\nadvanced ammo: .38 caliber armor-piercing rounds -- moderate amount of armor-piercing damage.", "where": "manual [pistol] entry"}
+{"sid": 9333, "esp": "\\ninventable ammo: .38 caliber antipersonnel rounds -- moderate amount of antipersonnel damage.", "fra": "\\ninventable ammo: .38 caliber antipersonnel rounds -- moderate amount of antipersonnel damage.", "where": "manual [pistol] entry"}
+{"sid": 9334, "esp": "Virote trampa", "fra": "Carreau piégé", "where": "manual [trapbolt] friendlyname"}
+{"sid": 9335, "esp": "trap bolts are the inventable ammunition for the crossbow.", "fra": "trap bolts are the inventable ammunition for the crossbow.", "where": "manual [trapbolt] entry"}
+{"sid": 9336, "esp": "\\nthese ingenious bolts shoot out an electrified tripwire when fired into a wall.", "fra": "\\nthese ingenious bolts shoot out an electrified tripwire when fired into a wall.", "where": "manual [trapbolt] entry"}
+{"sid": 9337, "esp": "Llave inglesa", "fra": "Clef anglaise", "where": "manual [wrench] friendlyname"}
+{"sid": 9338, "esp": "pull right trigger to swing.", "fra": "pull right trigger to swing.", "where": "manual [wrench] entry"}
+{"sid": 9339, "esp": "\\ndoes a small amount of bludgeoning damage.", "fra": "\\ndoes a small amount of bludgeoning damage.", "where": "manual [wrench] entry"}
+{"sid": 9340, "esp": "\\ndoes bonus damage if your target has been stunned with electricity.", "fra": "\\ndoes bonus damage if your target has been stunned with electricity.", "where": "manual [wrench] entry"}
+{"sid": 9341, "esp": "Cierre por cuarentena", "fra": "Zone de quarantaine", "where": "med_signs [bulletin_scrolling_sign_diffuse_b] subtitle"}
+{"sid": 9342, "esp": "Dispensador de herramientas", "fra": "Distributeur d'outils", "where": "minerva_a_nar [dispenser0] friendlyname"}
+{"sid": 9343, "esp": "USAR", "fra": "UTILISER", "where": "minerva_a_nar [dispenser0] useverbtext"}
+{"sid": 9344, "esp": "Control de puerta", "fra": "Commandes de la porte", "where": "minerva_a_nar [doorswitch0] friendlyname"}
+{"sid": 9345, "esp": "LLAMAR ASCENSOR", "fra": "APPELER L'ASCENSEUR", "where": "minerva_a_nar [elevatorbutton0] useverbtext"}
+{"sid": 9346, "esp": "Bot aspirador", "fra": "Robot de nettoyage", "where": "minerva_a_nar [nonphysicalreactiveactor1] friendlyname"}
+{"sid": 9347, "esp": "indeterminado", "fra": "non spécifié", "where": "mylevel [defaultphysicsvolume0] locationname"}
+{"sid": 9348, "esp": "Consigue la herramienta para cosechar ADAM", "fra": "Prenez l'Outil à récolter l'Adam", "where": "quests [getgatherertool] friendlyname"}
+{"sid": 9349, "esp": "Para vencer a Fontaine necesitarás la herramienta para cosechar ADAM que te ha dado la Little Sister. Cógela.", "fra": "Pour vaincre Fontaine, vous aurez besoin de l'Outil à récolter l'Adam que la Petite Soeur vous a laissé. Prenez-le.", "where": "quests [getgatherertool] description"}
+{"sid": 9350, "esp": "Terminado", "fra": "Terminé", "where": "quests [getgatherertool] completeddescription"}
+{"sid": 9351, "esp": "Point Prometheus", "fra": "Pointe Prométhée", "where": "quests [getgatherertool] levelfriendlyname"}
+{"sid": 9352, "esp": "Objetivo cumplido", "fra": "Objectif atteint", "where": "quests [getgatherertool] completemessage"}
+{"sid": 9353, "esp": "No te puedes marchar mientras haya una alarma de seguridad activa.", "fra": "Vous ne pouvez pas partir tant qu'une alarme de sécurité est active.", "where": "scripting [actionchangelevel] noleavingtext"}
+{"sid": 9354, "esp": "Máquina expendedora averiada", "fra": "Distributeur cassé", "where": "shockdesignerclasses [brokenvendingmachine] friendlyname"}
+{"sid": 9355, "esp": "Mesa", "fra": "Bureau", "where": "shockdesignerclasses [desk] friendlyname"}
+{"sid": 9356, "esp": "Consola de control", "fra": "Console de commande", "where": "shockdesignerclasses [consoleswitch] friendlyname"}
+{"sid": 319, "en": "The Sinclair Deluxe", "where": "gto_signs [gto_sinclair_sign_neon_shader] subtitle"}
+{"sid": 5450, "en": "Master Control", "where": "abymcbuttons [aby_mastercontrol_glass] subtitle"}
+{"sid": 5451, "en": "SEIZED", "where": "aby_ffhq [aby_seizedboxes_diffuse_shader] subtitle"}
+{"sid": 5452, "en": "SEIZED By Ryan Industries", "where": "aby_ffhq [aby_siezedboxes_diffuse_shader2] subtitle"}
+{"sid": 5453, "en": "Teleportation Plasmid Ad", "where": "aby_ffhq_posters [aby_ffhq_ad_teleportation_torn_shader] subtitle"}
+{"sid": 5454, "en": "Fontaine Futuristics Ad", "where": "aby_ffhq_posters [aby_ffhq_ad_better_shader] subtitle"}
+{"sid": 5455, "en": "Oxy Fill Gas", "where": "aby_ffhq_posters [aby_ffhq_ad_oxy_shader] subtitle"}
+{"sid": 5456, "en": " Fontaine Futuristics Ad", "where": "aby_ffhq_posters [aby_ffhq_ad_stronger_shader] subtitle"}
+{"sid": 5457, "en": "Teleport Plasmid Ad", "where": "aby_ffhq_posters [aby_ffhq_ad_tele2_shader] subtitle"}
+{"sid": 5458, "en": "LIAR!", "where": "aby_ffhq_posters [aby_ffhq_portrait1_d_shader] subtitle"}
+{"sid": 5459, "en": "WHORE!", "where": "aby_ffhq_posters [aby_ffhq_portrait2_shader] subtitle"}
+{"sid": 5460, "en": "The Fontaine Family", "where": "aby_ffhq_posters [aby_fontainefamilyportrait_shader] subtitle"}
+{"sid": 5461, "en": "Office of Frank Fontaine", "where": "aby_ffhq_signs [aby_ffhq_fontainesign] subtitle"}
+{"sid": 5462, "en": "Visitors Must Check In", "where": "aby_ffhq_signs [aby_ffhq_standsign2_d_shader] subtitle"}
+{"sid": 5463, "en": "This Way To The Show", "where": "aby_ffhq_signs [aby_ffhq_standsign_d_shader] subtitle"}
+{"sid": 5464, "en": "3rd Floor Finance \\n 2nd Floor Marketing/Admin. \\n 1st Floor Showroom/Lab.", "where": "aby_ffhq_signs [aby_directorysign_d_shader] subtitle"}
+{"sid": 5465, "en": "Marketing Administration", "where": "aby_ffhq_signs [aby_directorysign_marketingadmin_d_shader] subtitle"}
+{"sid": 5466, "en": "To The Plasmid Showroom", "where": "aby_ffhq_signs [aby_directorysign_d2_shader] subtitle"}
+{"sid": 5467, "en": "To The Plasmid Laboratory", "where": "aby_ffhq_signs [aby_directorysign_d3_shader] subtitle"}
+{"sid": 5468, "en": "Way Out", "where": "aby_ffhq_signs [aby_directorysign_d4_shader] subtitle"}
+{"sid": 5469, "en": "Waste Disposal", "where": "aby_gillab [aby_lablaundrybasket_shader] subtitle"}
+{"sid": 5470, "en": "Welcome Back Delta", "where": "aby_graffiti [aby_graffiti3_material] subtitle"}
+{"sid": 5471, "en": "Help me please 5254", "where": "aby_graffiti [aby_graffiti_2_material] subtitle"}
+{"sid": 5472, "en": "I HAVE to let you Go!", "where": "aby_graffiti [aby_graffiti1b_material] subtitle"}
+{"sid": 5473, "en": "You're Fired!", "where": "aby_graffiti [aby_graffiti1c_material] subtitle"}
+{"sid": 5474, "en": "Fired", "where": "aby_graffiti [aby_graffiti1_material] subtitle"}
+{"sid": 5475, "en": "Peep Show", "where": "aby_laboratory [peep_show_sign_shader] subtitle"}
+{"sid": 5476, "en": "Gatherer Candidate", "where": "aby_laboratory [pairbond_sign_gatherer_shader] subtitle"}
+{"sid": 5477, "en": "Protector Candidate", "where": "aby_laboratory [pairbond_sign_protector_shader] subtitle"}
+{"sid": 5478, "en": "Holding Cells", "where": "aby_laboratory [pairbond_sign_holding_shader] subtitle"}
+{"sid": 5479, "en": "Pacification Chamber", "where": "aby_laboratory [pairbond_sign_pacification_shader] subtitle"}
+{"sid": 5480, "en": "Subject 1 Autopsy Findings", "where": "aby_lab_signs [aby_chalkboardcenter2_shader] subtitle"}
+{"sid": 5481, "en": "Plasmid Release Dates", "where": "aby_lab_signs [aby_chalkboardcenter3_shader] subtitle"}
+{"sid": 5482, "en": "Schedule", "where": "aby_lab_signs [aby_chalkboardcenter1_shader] subtitle"}
+{"sid": 5483, "en": "alpha series induction schedule", "where": "aby_lab_signs [aby_chalkboardcenter4_shader] subtitle"}
+{"sid": 5484, "en": "ALPHA SERIES \\n CANDIDATE \\n INDUCTION", "where": "aby_lab_signs [aby_labsign_induction_shader] subtitle"}
+{"sid": 5485, "en": "FOURTY FIVE", "where": "aby_lab_signs [aby_labsign_n45_shader] subtitle"}
+{"sid": 5486, "en": "WARNING! \\n Dangerous Chemicals", "where": "aby_lab_signs [aby_labsign_warnings_d_shader] subtitle"}
+{"sid": 5487, "en": "Wear Protective Clothing Before Entering", "where": "aby_lab_signs [aby_labsign_warnings_d_shader2] subtitle"}
+{"sid": 5488, "en": "ALL EMPLOYEES \\n MUST WASH \\n THEIR HANDS", "where": "aby_lab_signs [aby_labsign_wash_shader] subtitle"}
+{"sid": 5489, "en": "Specimen Containment", "where": "aby_lab_signs [aby_labsign_speccontain_diffuse_shader] subtitle"}
+{"sid": 5490, "en": "Subject Observation", "where": "aby_lab_signs [aby_labsign_area_d3_shader] subtitle"}
+{"sid": 5491, "en": "Surveillance Office", "where": "aby_lab_signs [aby_labsign_area_d4_shader] subtitle"}
+{"sid": 5492, "en": "ONE", "where": "aby_lab_signs [aby_labsign_n01_shader] subtitle"}
+{"sid": 5493, "en": "TWO", "where": "aby_lab_signs [aby_labsign_n02_shader] subtitle"}
+{"sid": 5494, "en": "THREE", "where": "aby_lab_signs [aby_labsign_n03_shader] subtitle"}
+{"sid": 5495, "en": "FOUR", "where": "aby_lab_signs [aby_labsign_n04_shader] subtitle"}
+{"sid": 5496, "en": "FOURTY TWO", "where": "aby_lab_signs [aby_labsign_n42_shader] subtitle"}
+{"sid": 5497, "en": "FOURTY THREE", "where": "aby_lab_signs [aby_labsign_n43_shader] subtitle"}
+{"sid": 5498, "en": "FOURTY FOUR", "where": "aby_lab_signs [aby_labsign_n44_shader] subtitle"}
+{"sid": 5499, "en": "Leave Articles of Clothing in Bins", "where": "aby_lab_signs [aby_labsign_notice_shader] subtitle"}
+{"sid": 5500, "en": "MASTER CONTROL", "where": "aby_mc_console [aby_mastercontrol] subtitle"}
+{"sid": 5501, "en": "Incinerate", "where": "aby_plasmidtest [aby_plasmidtesterfire_n_shader] subtitle"}
+{"sid": 5502, "en": "Rapture Transit Authority", "where": "bat_station [arrivals_board_shader] subtitle"}
+{"sid": 5503, "en": "We will be REBORN in the Cold Womb of the OCEAN", "where": "bigsister_demo [reborn] subtitle"}
+{"sid": 5613, "en": "Demonstration Stage", "where": "dlc_architecture [sign_face_demonstration_diffuse_shader] subtitle"}
+{"sid": 5614, "en": "Programming", "where": "dlc_architecture [sign_face_programming_diffuse_shader] subtitle"}
+{"sid": 5615, "en": "Workshops", "where": "dlc_architecture [sign_face_workshops_diffuse_shader] subtitle"}
+{"sid": 5616, "en": "The Cafe Deluxe", "where": "dlc_ghettoprotectortrials [dlc_cafeoverlay_diffuse_shader] subtitle"}
+{"sid": 5617, "en": "REALLOCATING RESOURCE: SUBJECT SIGMA. DESTINATION: MINERVA'S DEN", "where": "dlc_misenscene [thinker_output_blank_shader] subtitle"}
+{"sid": 5618, "en": "Apollo Airways Ticket", "where": "dlc_misenscene [apollo_ticket_book_shader] subtitle"}
+{"sid": 5619, "en": "PROCESSING RAPTURE DEPARTURE PROTOCOL", "where": "dlc_misenscene [thinker_output1_shader] subtitle"}
+{"sid": 5620, "en": "RECEIVING TRANSMISSION: DR. BRIGID TENENBAUM", "where": "dlc_misenscene [thinker_output2_shader] subtitle"}
+{"sid": 5621, "en": "Charles Porter:\\\\nPlease consider joining my team. Nazi movement must be kept in check.\\\\n- Alan Turing", "where": "dlc_misenscene [turinggram_shader] subtitle"}
+{"sid": 5622, "en": "Charles Milton and Pearl Porter's wedding invitation", "where": "dlc_misenscene [wedding_invite_shader] subtitle"}
+{"sid": 5623, "en": "After the theater come to the Limbo Room. Live Numbers Every Night! No cover charge.  AD", "where": "dlc_signage [gen_ads_limbo_room] subtitle"}
+{"sid": 5624, "en": "McClendon Robotics Mural", "where": "dlc_signage [mcclendon_mural] subtitle"}
+{"sid": 5625, "en": "Minerva's Den - Rapture's Technology Center", "where": "dlc_signage [shader1] subtitle"}
+{"sid": 5626, "en": "Air Tite Archives", "where": "dlc_signage [sign_face_airtitearchives_diffuse_shader] subtitle"}
+{"sid": 5627, "en": "Airlock", "where": "dlc_signage [sign_face_airlock_diffuse_shader] subtitle"}
+{"sid": 5628, "en": "Auto - Chef", "where": "dlc_signage [sign_face_autochef_diffuse_shader] subtitle"}
+{"sid": 5629, "en": "Baby - Minder", "where": "dlc_signage [sign_face_babyminder_shader] subtitle"}
+{"sid": 5630, "en": "Boardroom", "where": "dlc_signage [sign_face_boardroom_diffuse_shader] subtitle"}
+{"sid": 5631, "en": "Cable Room", "where": "dlc_signage [sign_face_cableroom_diffuse_shader] subtitle"}
+{"sid": 5632, "en": "Control Booth", "where": "dlc_signage [sign_face_controlbooth_diffuse_shader] subtitle"}
+{"sid": 5633, "en": "Control Printer", "where": "dlc_signage [sign_face_controlprinter_diffuse_shader] subtitle"}
+{"sid": 5634, "en": "Core Access", "where": "dlc_signage [sign_face_coreaccess_diffuse_shader] subtitle"}
+{"sid": 5635, "en": "Corporate Offices", "where": "dlc_signage [sign_face_corporateoffices_diffuse_shader] subtitle"}
+{"sid": 5636, "en": "Employees Only", "where": "dlc_signage [sign_face_employeesonly_diffuse_shader] subtitle"}
+{"sid": 5637, "en": "Executive Wing", "where": "dlc_signage [sign_face_executivesuites_diffuse_shader] subtitle"}
+{"sid": 5638, "en": "Lounge", "where": "dlc_signage [sign_face_lounge_diffuse_shader] subtitle"}
+{"sid": 5639, "en": "Maintenance", "where": "dlc_signage [sign_face_maintenance_diffuse_shader] subtitle"}
+{"sid": 5640, "en": "New Accounts", "where": "dlc_signage [sign_face_newaccount_diffuse_shader] subtitle"}
+{"sid": 5641, "en": "Operations Manager", "where": "dlc_signage [sign_face_operationsmanager_diffuse_shader] subtitle"}
+{"sid": 5642, "en": "Reception", "where": "dlc_signage [sign_face_reception_diffuse_shader] subtitle"}
+{"sid": 5643, "en": "Restrooms", "where": "dlc_signage [sign_face_restrooms_diffuse_shader] subtitle"}
+{"sid": 5644, "en": "Robotics Workshops", "where": "dlc_signage [sign_face_roboticsworkshops_diffuse_shader] subtitle"}
+{"sid": 5645, "en": "Storage", "where": "dlc_signage [sign_face_storage_diffuse_shader] subtitle"}
+{"sid": 5646, "en": "System Design", "where": "dlc_signage [sign_face_systemdesign_diffuse_shader] subtitle"}
+{"sid": 5647, "en": "Turbine Maintenance", "where": "dlc_signage [sign_face_turbinemaintenance_diffuse_shader] subtitle"}
+{"sid": 5648, "en": "Turbine", "where": "dlc_signage [sign_face_turbine_diffuse_shader] subtitle"}
+{"sid": 5649, "en": "Ventilation Control", "where": "dlc_signage [sign_face_ventilationcontrol_diffuse_shader] subtitle"}
+{"sid": 5650, "en": "Warehouse", "where": "dlc_signage [sign_face_warehouse_diffuse_shader] subtitle"}
+{"sid": 5651, "en": "Rapture Central Computing Ad", "where": "dlc_signage [thinker] subtitle"}
+{"sid": 5652, "en": "THE THINKER KNOWS", "where": "dlc_signage [wahl_blood_thinkerknows_opague] subtitle"}
+{"sid": 5653, "en": "PROPERTY OF REED WAHL", "where": "dlc_signage [wahl_property_of_wood] subtitle"}
+{"sid": 5654, "en": "Air-Tite Archives Ad", "where": "dlc_signage [airtite2a] subtitle"}
+{"sid": 5655, "en": "Dear Mr. Porter:\\\\nI have learned of the death of your wife, Pearl. I hereby extend to you my heartfelt sympathy in your great loss.\\\\nVery truly yours,\\\\nPrime Minister Winston S. Churchill", "where": "dlc_signage [churchill_letter1_] subtitle"}
+{"sid": 5656, "en": "McClendon Robotics Bot Ad", "where": "dlc_signage [fightinbot1] subtitle"}
+{"sid": 5657, "en": "McClendon Robotics Home Computer Ad", "where": "dlc_signage [homecomputer_shader] subtitle"}
+{"sid": 5658, "en": "McClendon Robotics Vacuum Ad", "where": "dlc_signage [kleen-rite] subtitle"}
+{"sid": 5659, "en": "Minerva's Den Ad", "where": "dlc_signage [minervasden] subtitle"}
+{"sid": 5660, "en": "Overdrive", "where": "dlc_signage [overdrive_red_shader] subtitle"}
+{"sid": 5661, "en": "Porter's Diploma in Mathematics", "where": "dlc_signage [porter_diploma_] subtitle"}
+{"sid": 5662, "en": "Adam", "where": "dlc_signage [wahl_adam_] subtitle"}
+{"sid": 5663, "en": "KEEP OUT", "where": "dlc_signage [wahl_blood_keepout_] subtitle"}
+{"sid": 5664, "en": "KEEP OUT PORTER", "where": "dlc_signage [wahl_blood_keepoutporter_shader] subtitle"}
+{"sid": 5665, "en": "TRAITOR", "where": "dlc_signage [wahl_blood_traitor_] subtitle"}
+{"sid": 5666, "en": "Lies", "where": "dlc_signage [wahl_lies_] subtitle"}
+{"sid": 5667, "en": "MINE", "where": "dlc_signage [wahl_mine_] subtitle"}
+{"sid": 5668, "en": "DADDY meets DR. GILBERT", "where": "edn_signs [area_gil_sign_shader] subtitle"}
+{"sid": 5669, "en": "DADDY meets AUNT GRACIE", "where": "edn_signs [area_grace_sign_shader] subtitle"}
+{"sid": 5670, "en": "DADDY meets UNCLE STANLEY", "where": "edn_signs [area_stanley_sign_shader] subtitle"}
+{"sid": 5671, "en": "Angel", "where": "edn_signs [edn_signs_lsposter_angel] subtitle"}
+{"sid": 5672, "en": "hidey hole", "where": "edn_signs [edn_signs_lsposter_hideyhole] subtitle"}
+{"sid": 5673, "en": "Daddy is the Best", "where": "edn_signs [edn_signs_lsposter_rk_best] subtitle"}
+{"sid": 5674, "en": "Always Safe with Daddy", "where": "edn_signs [edn_signs_lsposter_rk_safe] subtitle"}
+{"sid": 5675, "en": "Always stay close to a friend", "where": "edn_signs [edn_signs_lsposter_stayclose] subtitle"}
+{"sid": 5676, "en": "Every Day is Daddy's Day", "where": "edn_signs [edn_signs_lsposters_rk_daddyday] subtitle"}
+{"sid": 5677, "en": "Daddy is SO STRONG", "where": "edn_signs [edn_signs_lsposters_rk_strong] subtitle"}
+{"sid": 5678, "en": "All good girls gather", "where": "edn_signs [edn_signs_lsposter_allgoodgirlsgather] subtitle"}
+{"sid": 5679, "en": "Quarantine Area", "where": "edn_signs [quarantine_sign] subtitle"}
+{"sid": 5680, "en": "Tickets", "where": "edu_architecture [edu_entrancemarquee_pillarticket_ticketbooth_shader] subtitle"}
+{"sid": 5681, "en": "Showing Journey to the Surface", "where": "edu_architecture [edu_entrancemarquee_signs_b_diffuse_shader] subtitle"}
+{"sid": 5682, "en": "Visit the Museum", "where": "edu_architecture [edu_entrancemarquee_signs_c_diffuse_shader] subtitle"}
+{"sid": 5683, "en": "Atlantic Express", "where": "edu_architecture [edu_sign_atlantic_diffuse_shader] subtitle"}
+{"sid": 5684, "en": "El Dorado Lounge", "where": "edu_architecture [edu_sign_eldorado_diffuse_shader] subtitle"}
+{"sid": 5685, "en": "Hall of the Future", "where": "edu_architecture [edu_sign_hallfuture_diffuse_shader] subtitle"}
+{"sid": 5686, "en": "Journey to the Surface ", "where": "edu_architecture [edu_sign_journeytothesurface_diffuse_shader] subtitle"}
+{"sid": 5688, "en": "Memorial Museum", "where": "edu_blockout [sign_384x64_memorial_up_shader] subtitle"}
+{"sid": 5689, "en": "Metro Lobby", "where": "edu_blockout [sign_384x64_metro_down_shader] subtitle"}
+{"sid": 5690, "en": "Bureaucracy", "where": "edu_blockout [t_bureaucracy_shader] subtitle"}
+{"sid": 5691, "en": "Coercion", "where": "edu_blockout [t_coercion_shader] subtitle"}
+{"sid": 5692, "en": "Courthouse", "where": "edu_blockout [t_courthouse_shader] subtitle"}
+{"sid": 5693, "en": "Curfew", "where": "edu_blockout [t_curfew_shader] subtitle"}
+{"sid": 5694, "en": "Disease", "where": "edu_blockout [t_disease_shader] subtitle"}
+{"sid": 5695, "en": "Laws", "where": "edu_blockout [t_laws_shader] subtitle"}
+{"sid": 5696, "en": "Maintenance \\n Entrance\\n  Employees Only ", "where": "edu_blockout [t_maint_enter_shader] subtitle"}
+{"sid": 5697, "en": "Oppression", "where": "edu_blockout [t_oppression_shader] subtitle"}
+{"sid": 5698, "en": "Ordinance ", "where": "edu_blockout [t_ordinance_shader] subtitle"}
+{"sid": 5699, "en": "Sanctions", "where": "edu_blockout [t_sanctions_shader] subtitle"}
+{"sid": 5700, "en": "Turmoil", "where": "edu_blockout [t_turmoil_shader] subtitle"}
+{"sid": 5701, "en": "Pop ''n'' Gum", "where": "edu_giftshop [edu_candymachine_logo_diffuse_shader] subtitle"}
+{"sid": 5702, "en": "Happy Birthday", "where": "edu_giftshop [edu_card_casecard_diffuse_shader] subtitle"}
+{"sid": 5703, "en": "$.25 Bargain Bin", "where": "edu_giftshop [edu_display_bargainbin_diffuse_shader] subtitle"}
+{"sid": 5704, "en": "Evolve Today", "where": "edu_museum [plasmid_electrobolt_4_shader01] subtitle"}
+{"sid": 5705, "en": "Home Sweet Home", "where": "edu_ride [edu_ride_scene3_pictureframe_hsh_diffuse_shader] subtitle"}
+{"sid": 5706, "en": "Ride Maintenance: Employees Only ", "where": "edu_ride [edu_sign_maintenance_diffuse_shader] subtitle"}
+{"sid": 5707, "en": "This Way ", "where": "edu_ride [edu_sign_ridenavigation_diffuse_shader] subtitle"}
+{"sid": 5708, "en": "Wrong Way", "where": "edu_ride [edu_sign_ridenavigation_diffuse_wrongway] subtitle"}
+{"sid": 5709, "en": "Authority Inc.", "where": "edu_ride [edu_signs_business_authority_diffuse_shader] subtitle"}
+{"sid": 5710, "en": "Censorship Bureau", "where": "edu_ride [edu_signs_business_censorship_diffuse_shader] subtitle"}
+{"sid": 5711, "en": "Conformity & Co.", "where": "edu_ride [edu_signs_business_conformity_diffuse_shader] subtitle"}
+{"sid": 5712, "en": "Escape to Rapture", "where": "edu_ride [edu_signs_business_escapetor_anim] subtitle"}
+{"sid": 5713, "en": "Tariff Office ", "where": "edu_ride [edu_signs_business_tariff_diffuse_shader] subtitle"}
+{"sid": 5714, "en": "Chaos Corner", "where": "edu_ride [edu_signs_street_chaos_shader] subtitle"}
+{"sid": 5715, "en": "Collapse Ave. ", "where": "edu_ride [edu_signs_street_collapse_shader] subtitle"}
+{"sid": 5716, "en": "Persecution Blvd.", "where": "edu_ride [edu_signs_street_persecution_shader] subtitle"}
+{"sid": 5717, "en": "Social Service Ln.", "where": "edu_ride [edu_signs_street_social_shader] subtitle"}
+{"sid": 5718, "en": "Special Interest", "where": "edu_ride [edu_signs_street_specialint_shader] subtitle"}
+{"sid": 5719, "en": "Taxes Ave.", "where": "edu_ride [edu_signs_street_taxes_shader] subtitle"}
+{"sid": 5720, "en": "War St.", "where": "edu_ride [edu_signs_street_war_shader] subtitle"}
+{"sid": 5721, "en": "Welfare St.", "where": "edu_ride [edu_signs_street_welfare_shader] subtitle"}
+{"sid": 5722, "en": "This Way to the Kitchen of Tomorrow", "where": "edu_signs [edu_signs_kitchenoftomorrow] subtitle"}
+{"sid": 5723, "en": "Ryan Amusements Map", "where": "edu_signs [edu_signs_ryanamusements_backlit] subtitle"}
+{"sid": 5724, "en": "Pick Your Plasmid and Evolve!", "where": "edu_signs [edu_welcomemural] subtitle"}
+{"sid": 5725, "en": "Ryan Industries", "where": "eng_decor [ryan_industries_diffuse_shader] subtitle"}
+{"sid": 5726, "en": "Safety Is Everyone's Responsibility!", "where": "eng_decor [accidentdays_diffuse_shader] subtitle"}
+{"sid": 5727, "en": "Warning! Dangerous Machinery", "where": "eng_decor [dangerousmachinery_diffuse_shader] subtitle"}
+{"sid": 5728, "en": "Warning! Rapture Alarm Systems!", "where": "fis_decor [security_sign] subtitle"}
+{"sid": 5729, "en": "The Holy Bible", "where": "fis_decor [bible_shader] subtitle"}
+{"sid": 5730, "en": "Lotz and Sons", "where": "fis_decor [fishcrate_diffuse_shader] subtitle"}
+{"sid": 5731, "en": "Closed", "where": "fis_signage [closed_diffuse_shader] subtitle"}
+{"sid": 5734, "en": "Cocktail", "where": "gal_carousel [sign1_lightpanner] subtitle"}
+{"sid": 5735, "en": "Cohen's Collection- Fine Art", "where": "gal_flood_aftermath [cohencollection_shader] subtitle"}
+{"sid": 5736, "en": "Triton Cinema", "where": "gal_flood_aftermath [tritonsign_shader] subtitle"}
+{"sid": 5737, "en": "Dionysus Park Opening Gala", "where": "gal_party [dp_banner_dirty] subtitle"}
+{"sid": 5738, "en": "Lamb's Garden", "where": "gal_signs [avasgarden_shader] subtitle"}
+{"sid": 5739, "en": "The Chase- Folly of Dionysus", "where": "gal_signs [carouselsign_shader] subtitle"}
+{"sid": 5740, "en": "Imago Fine Art", "where": "gal_signs [gal_imagofine_arts] subtitle"}
+{"sid": 5741, "en": "Jeremy was here!", "where": "gal_signs [jeremywashere_shader] subtitle"}
+{"sid": 5742, "en": "Atlantic Express Station", "where": "gal_signs [signatlanticexpress_shader] subtitle"}
+{"sid": 5743, "en": "The Carousel", "where": "gal_signs [signcarousel_shader] subtitle"}
+{"sid": 5744, "en": "Cohen's Collection", "where": "gal_signs [signcohencollection_shader] subtitle"}
+{"sid": 5745, "en": "The Promenade", "where": "gal_signs [signentranceplazal_shader] subtitle"}
+{"sid": 5746, "en": "Imago Gallery", "where": "gal_signs [signimagogallery_shader] subtitle"}
+{"sid": 5747, "en": "J. Fischer Gallery", "where": "gal_signs [signjfischergall_shader] subtitle"}
+{"sid": 5748, "en": "Piano Bar", "where": "gal_signs [signpianobar_shader] subtitle"}
+{"sid": 5749, "en": "Projection Booth", "where": "gal_signs [signprojectionbooth_shader] subtitle"}
+{"sid": 5750, "en": "Theater", "where": "gal_signs [signtheater_shader] subtitle"}
+{"sid": 5751, "en": "To Trains", "where": "gal_signs [signtotrains_d_shader] subtitle"}
+{"sid": 5752, "en": "J. Fischer Gallery ", "where": "gal_signs [sign_jfischer_shader] subtitle"}
+{"sid": 5753, "en": "The Piano Bar", "where": "gal_signs [thepianobar_shader] subtitle"}
+{"sid": 5754, "en": "Triton Theater", "where": "gal_theater [gal_marquee_diffuse_shader] subtitle"}
+{"sid": 5755, "en": "Triton Theaters : Rapture's Finest Moving Pictures", "where": "gal_theater [gal_screenimage] subtitle"}
+{"sid": 5756, "en": "gatherer vent status", "where": "gau_decor [ventlight_switch] subtitle"}
+{"sid": 5757, "en": "ACCU-VOX Personal Voice Recorder Ad", "where": "gen_ads [gen_ads_accuvox_shader] subtitle"}
+{"sid": 5758, "en": "Fruits of Arcadia-None Sweeter", "where": "gen_ads [gen_ads_apple1_shader] subtitle"}
+{"sid": 5759, "en": "Fast Acting PAINDRAIN Aspirin Ad", "where": "gen_ads [gen_ads_aspirin_shader] subtitle"}
+{"sid": 5760, "en": "Atlantic Express Ad", "where": "gen_ads [gen_ads_atlanticpostera_diffuse_shader] subtitle"}
+{"sid": 5761, "en": "Our trains run on time when YOU run on time!", "where": "gen_ads [gen_ads_atlanticposterb_diffuse_shader] subtitle"}
+{"sid": 5762, "en": "The Beauty of Arcadia", "where": "gen_ads [gen_ads_beautyarcadia] subtitle"}
+{"sid": 5763, "en": "The Black Dream Film Ad", "where": "gen_ads [gen_ads_black_dream_diffuse_shader] subtitle"}
+{"sid": 5764, "en": "Pink Elephant Whiskey Ad", "where": "gen_ads [gen_ads_bourbon_diffuse_shader] subtitle"}
+{"sid": 5765, "en": "Dionysus Park- GO WILD!", "where": "gen_ads [gen_ads_carousel] subtitle"}
+{"sid": 5766, "en": "Blasich Cigars Ad", "where": "gen_ads [gen_ads_cigars_shader] subtitle"}
+{"sid": 5767, "en": "Haas Classy Clothes Ad", "where": "gen_ads [gen_ads_classyclothes_shader] subtitle"}
+{"sid": 5768, "en": "Put the pep back in your step!", "where": "gen_ads [gen_ads_cola_diffuse_shader] subtitle"}
+{"sid": 5769, "en": "Talented? Popular? Energetic? Smart?", "where": "gen_ads [gen_ads_dnalambtest] subtitle"}
+{"sid": 5770, "en": "Dandy Dental has the cure for what ails!", "where": "gen_ads [gen_ads_dandydental2] subtitle"}
+{"sid": 5771, "en": "Plump Mussels Ad", "where": "gen_ads [gen_ads_deepham_shader] subtitle"}
+{"sid": 5772, "en": "Need Cash? Donate Blood! at Fontaine Clinics", "where": "gen_ads [gen_ads_donateblood] subtitle"}
+{"sid": 5773, "en": " NEVR-WET Waterproofing Ad", "where": "gen_ads [gen_ads_duckwaterproof] subtitle"}
+{"sid": 5774, "en": "El Dorado Lounge Ad", "where": "gen_ads [gen_ads_eldorado] subtitle"}
+{"sid": 5775, "en": "Get ''Current'' with Electro Bolt! Plasmid Ad", "where": "gen_ads [gen_ads_electrobolttherapist] subtitle"}
+{"sid": 5776, "en": "Fill Up with Eve!", "where": "gen_ads [gen_ads_evehypo_shader] subtitle"}
+{"sid": 5777, "en": "Sterner Brand Sea Meats Ad", "where": "gen_ads [gen_ads_freshtentacles_shader] subtitle"}
+{"sid": 5778, "en": " Meal-Time Frozen Dinners Ad", "where": "gen_ads [gen_ads_frozendinner_diffuse_shader] subtitle"}
+{"sid": 5779, "en": "The Limbo Room presents Grace Holloway Ad", "where": "gen_ads [gen_ads_graceposter_shader] subtitle"}
+{"sid": 5780, "en": "Chew Some Today! Sunbeam-Gum Ad", "where": "gen_ads [gen_ads_gum_diffuse_shader] subtitle"}
+{"sid": 5781, "en": "Plasmids Available! Hall of the Future Ad", "where": "gen_ads [gen_ads_hallofthefuture] subtitle"}
+{"sid": 5782, "en": "Incinerate Plasmid Ad", "where": "gen_ads [gen_ads_incinerate_shader] subtitle"}
+{"sid": 5783, "en": "Journey to the Surface! Ryan Amusements Ad", "where": "gen_ads [gen_ads_journeytothesurface_shader] subtitle"}
+{"sid": 5784, "en": "Kashmir Restaurant Ad", "where": "gen_ads [gen_ads_kashmir_shader] subtitle"}
+{"sid": 5785, "en": "King Pawn Ad", "where": "gen_ads [gen_ads_kingpawn_shader] subtitle"}
+{"sid": 5786, "en": "You Are Not Alone", "where": "gen_ads [gen_ads_lambglasses] subtitle"}
+{"sid": 5787, "en": "Got the Rapture Blues? Call Dr. Lamb", "where": "gen_ads [gen_ads_lambraptureblues] subtitle"}
+{"sid": 5788, "en": "Austen Streamliner Luxury Submarine Ad", "where": "gen_ads [gen_ads_luxurysub_shader] subtitle"}
+{"sid": 5789, "en": "Rapture Masquerade Ball 1959 Ad", "where": "gen_ads [gen_ads_masqueradeball_shader] subtitle"}
+{"sid": 5790, "en": "The flavor you remember! Beef-e Ad", "where": "gen_ads [gen_ads_meat_shader] subtitle"}
+{"sid": 5791, "en": "Ladies' Night Every Week! Mermaid Bar Ad", "where": "gen_ads [gen_ads_mermaid] subtitle"}
+{"sid": 5792, "en": "Pin Money Women's Apparel Ad", "where": "gen_ads [gen_ads_pinmoney_shader] subtitle"}
+{"sid": 5793, "en": "Greenfields Inflatable Children's Toys Ad", "where": "gen_ads [gen_ads_pool] subtitle"}
+{"sid": 5794, "en": "Neckties by Wilson Freeman Ad", "where": "gen_ads [gen_ads_powertie_shader] subtitle"}
+{"sid": 5795, "en": "Put Away Your Tools!", "where": "gen_ads [gen_ads_putawaytools_shader] subtitle"}
+{"sid": 5796, "en": "Rapture's Best and Brightest-1952", "where": "gen_ads [gen_ads_rapturesbest_complete_shader] subtitle"}
+{"sid": 5797, "en": "Reliable Pharmacy Ad", "where": "gen_ads [gen_ads_reliablepharmacy_shader] subtitle"}
+{"sid": 5798, "en": "The Genetic Research Camera Ad", "where": "gen_ads [gen_ads_researchcamera1] subtitle"}
+{"sid": 5799, "en": "The Vita Chamber Ad", "where": "gen_ads [gen_ads_resurrection_shader] subtitle"}
+{"sid": 5800, "en": "What Do You See Ahead?", "where": "gen_ads [gen_ads_rorschach-butterfly] subtitle"}
+{"sid": 5801, "en": "Salty's Potato Chips Ad", "where": "gen_ads [gen_ads_saltys_diffuse_shader] subtitle"}
+{"sid": 5802, "en": "Sinclair Deluxe Ad", "where": "gen_ads [gen_ads_sinclairedeluxe_shader] subtitle"}
+{"sid": 5803, "en": "Slim-Down! Tonic Ad", "where": "gen_ads [gen_ads_slim-down] subtitle"}
+{"sid": 5804, "en": "A Rapture Reminder! Slow Down, Mary!", "where": "gen_ads [gen_ads_slowdown] subtitle"}
+{"sid": 5805, "en": "Anti-TB Tonic Ad", "where": "gen_ads [gen_ads_splicetb_shader] subtitle"}
+{"sid": 5806, "en": "Telekinesis Plasmid Ad", "where": "gen_ads [gen_ads_telekinesis_shader] subtitle"}
+{"sid": 5807, "en": "Air-Pure Deluxe Ad", "where": "gen_ads [gen_ads_thingad_shader] subtitle"}
+{"sid": 5808, "en": "The VITA-CHAMBER  \\n It brings you BACK to LIFE! Ad", "where": "gen_ads [gen_ads_vitachamber] subtitle"}
+{"sid": 5809, "en": "Women's Club  Ad", "where": "gen_ads [gen_ads_womensclub_shader] subtitle"}
+{"sid": 5810, "en": "Adonis Luxury Resort Ad", "where": "gen_ads [gen_ads_adonis] subtitle"}
+{"sid": 5811, "en": "Adonis Spa and Getaway Ad", "where": "gen_ads [gen_ads_adonisrapture] subtitle"}
+{"sid": 5812, "en": " Nini Lyon's Doll Babies Ad", "where": "gen_ads [gen_ads_babydoll_shader] subtitle"}
+{"sid": 5813, "en": "Boutique Renata Ad", "where": "gen_ads [gen_ads_boutique_shader] subtitle"}
+{"sid": 5814, "en": "Brain Boost Gene Tonic Ad", "where": "gen_ads [gen_ads_brainboost] subtitle"}
+{"sid": 5815, "en": "Tea Time Cafe Ad", "where": "gen_ads [gen_ads_cafe_shader] subtitle"}
+{"sid": 5816, "en": "Calci-O Substitute Milk Ad", "where": "gen_ads [gen_ads_calci_shader] subtitle"}
+{"sid": 5817, "en": "Health and Happiness through GENETICS", "where": "gen_ads [gen_ads_healthhappiness] subtitle"}
+{"sid": 5818, "en": "Splice Nice! Animal Magnetism Tonic Ad", "where": "gen_ads [gen_ads_niceguys] subtitle"}
+{"sid": 5819, "en": "Limitless Potential with Plasmids", "where": "gen_ads [gen_ads_potential] subtitle"}
+{"sid": 5820, "en": " ReJuvena Skin-Tightening Tonic Ad", "where": "gen_ads [gen_ads_skintonic1_shader] subtitle"}
+{"sid": 5821, "en": " de la Plante Tools Ad", "where": "gen_ads [gen_ads_wrench] subtitle"}
+{"sid": 5822, "en": "''Evolution in a bottle!''- Plasmid Ad", "where": "gen_ads [gen_ads_evolution_shader_2] subtitle"}
+{"sid": 5823, "en": "Winter Blast Plasmid Ad", "where": "gen_ads [gen_ads_winterblast_ham] subtitle"}
+{"sid": 5824, "en": "Unity & Metamorphosis", "where": "gen_ads [unity_and_metamorphosis] subtitle"}
+{"sid": 5825, "en": "Flood/Drain", "where": "gen_airlock [airlock_switch_drain] subtitle"}
+{"sid": 5826, "en": "News Vendor ", "where": "gen_decor [newsvendor_shader] subtitle"}
+{"sid": 5827, "en": "Fuel", "where": "gen_ext_machines [oxygentanks_diffuse_shader] subtitle"}
+{"sid": 5829, "en": "STAY AWAY", "where": "gen_graffiti [stay_away_diffuse_shader] subtitle"}
+{"sid": 5830, "en": "YOU SHOULD NOT HAVE COME", "where": "gen_graffiti [warning_diffuse_shader] subtitle"}
+{"sid": 5831, "en": "ASCENSION IS NEAR", "where": "gen_graffiti_decals [ascensionisnear_diffuse_shader] subtitle"}
+{"sid": 5832, "en": "Big Sister is WATCHING", "where": "gen_graffiti_decals [bigsisteriswatching_diffuse_shader] subtitle"}
+{"sid": 5833, "en": "DADDYS HOME", "where": "gen_graffiti_decals [daddyshome_diffuse_shader] subtitle"}
+{"sid": 5834, "en": "ONE WITH HER", "where": "gen_graffiti_decals [edn_graffiti_sunburst_c] subtitle"}
+{"sid": 5835, "en": "FOREVER IN HER", "where": "gen_graffiti_decals [edn_graffiti_sunburst_a] subtitle"}
+{"sid": 5836, "en": "WE ARE REBORN", "where": "gen_graffiti_decals [edn_graffiti_sunburst_b] subtitle"}
+{"sid": 5837, "en": "The end of RYAN is the end of the SELF", "where": "gen_graffiti_decals [endofryan_diffuse_shader] subtitle"}
+{"sid": 5838, "en": "Every ''I'' for the ''WE''", "where": "gen_graffiti_decals [everyiforthewe_diffuse_shader] subtitle"}
+{"sid": 5839, "en": "GIVE YOURSELF UNTO HER", "where": "gen_graffiti_decals [giveyourselfuntoher_diffuse_shader] subtitle"}
+{"sid": 5840, "en": "GOD IS IN THE PEOPLE", "where": "gen_graffiti_decals [godisinthepeople_diffuse_shader] subtitle"}
+{"sid": 5841, "en": "IMAGO IS UPON US!", "where": "gen_graffiti_decals [imago_diffuse_shader] subtitle"}
+{"sid": 5842, "en": "Lamb Will Lead the Way", "where": "gen_graffiti_decals [lamblead_diffuse_shader] subtitle"}
+{"sid": 5843, "en": "LAMB IS WATCHING", "where": "gen_graffiti_decals [lambiswatching_diffuse_shader] subtitle"}
+{"sid": 5844, "en": "LAMB WILL LEAD THE WAY", "where": "gen_graffiti_decals [lamblead_black] subtitle"}
+{"sid": 5845, "en": "The peopLe's chilD is COMING", "where": "gen_graffiti_decals [peopleschild_diffuse_shader] subtitle"}
+{"sid": 5846, "en": "Rapture Failed WE Will NOT", "where": "gen_graffiti_decals [rapturefailed_diffuse_shader] subtitle"}
+{"sid": 5847, "en": "We will be REBORN in the cold womb of the OCEAN", "where": "gen_graffiti_decals [rebornocean_diffuse_shader] subtitle"}
+{"sid": 5848, "en": "WE WILL BE REBORN IN THE COLD WOMB OF THE OCEAN", "where": "gen_graffiti_decals [rebornocean_dummy] subtitle"}
+{"sid": 5849, "en": "WE WILL BE REBORN", "where": "gen_graffiti_decals [reborn_diffuse_shader] subtitle"}
+{"sid": 5850, "en": "Reject the Tyranny of the Self", "where": "gen_graffiti_decals [rejecttyranny_diffuse_shader] subtitle"}
+{"sid": 5851, "en": "We remember the Sun!", "where": "gen_graffiti_decals [rememberthesun_diffuse_shader] subtitle"}
+{"sid": 5852, "en": "She is Daughter to us ALL!", "where": "gen_graffiti_decals [sheisdaughtertousall_diffuse_shader] subtitle"}
+{"sid": 5853, "en": "She is OUR SALVATION", "where": "gen_graffiti_decals [sheisoursalvation_diffuse_shader] subtitle"}
+{"sid": 5854, "en": "We are but the STONES to pave the WAY", "where": "gen_graffiti_decals [stonespave_diffuse_shader] subtitle"}
+{"sid": 5855, "en": "THE UPSIDE DOWN HOUSE", "where": "gen_graffiti_decals [upsidedownhouse_graffiti_diffuse_shader] subtitle"}
+{"sid": 5856, "en": "WE ARE ALL FAMILY", "where": "gen_graffiti_decals [weareallfamily_diffuse_shader] subtitle"}
+{"sid": 5857, "en": "We are NEVER Alone", "where": "gen_graffiti_decals [weareneveralone_diffuse_shader] subtitle"}
+{"sid": 5858, "en": "WE WILL MEET AGAIN", "where": "gen_graffiti_decals [wewillmeetagain_diffuse_shader] subtitle"}
+{"sid": 5859, "en": "SHE KNOWS THE WAY", "where": "gen_graffiti_decals [wel_sheknowstheway] subtitle"}
+{"sid": 5860, "en": "Door Control ", "where": "gen_hardware [door_switch_control_green_shader] subtitle"}
+{"sid": 5861, "en": "Unlocked", "where": "gen_hardware [door_switch_control_unlocked_shader] subtitle"}
+{"sid": 5862, "en": "Supplies", "where": "gen_hardware [inventorycabinet] subtitle"}
+{"sid": 5863, "en": "Pneumo", "where": "gen_hardware [mail_tube] subtitle"}
+{"sid": 5864, "en": "Maintenance Depot", "where": "gen_metroset [atlanticexpress_signs_maintenancedepot] subtitle"}
+{"sid": 5865, "en": "Drafting", "where": "gen_metroset [gen_metro_tunnel_sign_drafting] subtitle"}
+{"sid": 5866, "en": "Archival Offices", "where": "gen_metroset [gen_metro_tunnel_sign_archives] subtitle"}
+{"sid": 5867, "en": "Authorized Personnel Only", "where": "gen_metroset [gen_metro_tunnel_sign_authorizedp] subtitle"}
+{"sid": 5868, "en": "Cafeteria", "where": "gen_metroset [gen_metro_tunnel_sign_cafeteria] subtitle"}
+{"sid": 5869, "en": "Bulkhead Control", "where": "gen_metroset [gen_metro_tunnel_sign_controlroom] subtitle"}
+{"sid": 5870, "en": "Kitchen", "where": "gen_metroset [gen_metro_tunnel_sign_kitchen] subtitle"}
+{"sid": 5871, "en": "Line 47 \\n South East Branch", "where": "gen_metroset [gen_metro_tunnel_sign_line47] subtitle"}
+{"sid": 5872, "en": "Railway Security Booth", "where": "gen_metroset [gen_metro_tunnel_sign_railwaysecuritybooth] subtitle"}
+{"sid": 5873, "en": "Repair Platform", "where": "gen_metroset [gen_metro_tunnel_sign_repairplatform_shader] subtitle"}
+{"sid": 5874, "en": "Junction 17 \\n  Repair Yard", "where": "gen_metroset [gen_metro_tunnel_sign_repairy] subtitle"}
+{"sid": 5875, "en": "Switching Hub", "where": "gen_metroset [gen_metro_tunnel_sign_switchinghub] subtitle"}
+{"sid": 5876, "en": "Train Platform", "where": "gen_metroset [gen_metro_tunnel_sign_trainstation] subtitle"}
+{"sid": 5877, "en": "Workshop", "where": "gen_metroset [gen_metro_tunnel_sign_workshop6a] subtitle"}
+{"sid": 5878, "en": "Workshop 6B", "where": "gen_metroset [gen_metro_tunnel_sign_workshop6b] subtitle"}
+{"sid": 5879, "en": "Rapture Museum Ad", "where": "gen_metroset [gen_postermarquee_poster_1_diffuse_shader] subtitle"}
+{"sid": 5880, "en": "Gate Control", "where": "gen_metroset [gen_metro_tunnel_sign_gatecontrol] subtitle"}
+{"sid": 5881, "en": "Transit Schedule", "where": "gen_metroset [gen_metrotimetable_diffuse_shader] subtitle"}
+{"sid": 5882, "en": "Managers Office", "where": "gen_metroset [gen_metro_tunnel_sign_manageroffice] subtitle"}
+{"sid": 5883, "en": "Jet Postal Office", "where": "gen_metroset [gen_metro_tunnel_sign_jetpostal] subtitle"}
+{"sid": 5884, "en": "Transit Authority", "where": "gen_metroset [metro_clock_diffuse_shader] subtitle"}
+{"sid": 5885, "en": "Atlantic Express Transit Map", "where": "gen_metroset [train_map_station_02ryana] subtitle"}
+{"sid": 5886, "en": "Tool Storage", "where": "gen_metroset [gen_metro_tunnel_sign_toolstorage] subtitle"}
+{"sid": 5891, "en": "Gilbert Alexander \\n Employee \\n oct 9th 1967", "where": "gen_reactive_objects [aby_tv_gil] subtitle"}
+{"sid": 5892, "en": "Hop-Up Cola", "where": "gen_restaurant [bottle_soda] subtitle"}
+{"sid": 5893, "en": "Please Excuse Our Mess", "where": "gen_signage [sign_standing_facepart1_diffuse_shader] subtitle"}
+{"sid": 5894, "en": "Please Wait To Be Seated ", "where": "gen_signage [sign_standing_facepart_diffuse_shader] subtitle"}
+{"sid": 5895, "en": "Who is Atlas?", "where": "gen_signs [atlaslives_shader] subtitle"}
+{"sid": 5896, "en": "ACCU-VOX Voice Recorder Ad", "where": "gen_signs [dictaphone_ad] subtitle"}
+{"sid": 5897, "en": "Evolution in a bottle!", "where": "gen_signs [evolution_shader] subtitle"}
+{"sid": 5898, "en": "Attention! Have IDs Ready!", "where": "gen_signs [id_cards_ready] subtitle"}
+{"sid": 5899, "en": "Little Sisters Orphanage", "where": "gen_signs [littlesistersorphanage_sign] subtitle"}
+{"sid": 5900, "en": "Pneumo!", "where": "gen_signs [pneumo_sign_shader] subtitle"}
+{"sid": 5901, "en": "Delivered in a Flash!", "where": "gen_signs [pneumo_sign_front_shader] subtitle"}
+{"sid": 5902, "en": "Rapture Open  - Sponsored by Telekinesis", "where": "gen_signs [raptureopen_shader] subtitle"}
+{"sid": 5903, "en": "Rapture Metro", "where": "gen_signs [rapture_metro] subtitle"}
+{"sid": 5904, "en": "Free sample!  ", "where": "gen_signs [sandwich_wet_floor_diffuse_free_sample_shader] subtitle"}
+{"sid": 5905, "en": "Caution! Wet Floor!", "where": "gen_signs [sandwich_wet_floor_diffuse_shader] subtitle"}
+{"sid": 5906, "en": "Security Lockdown", "where": "gen_signs [bulletin_scrolling_sign_diffuse_b_shader] subtitle"}
+{"sid": 5907, "en": "Today's Bulletin", "where": "gen_signs [bulletin_scrolling_sign_diffuse_shader] subtitle"}
+{"sid": 5908, "en": "Rapture Masquerade Ball 1959", "where": "gen_signs [masqueradeball_shader] subtitle"}
+{"sid": 5909, "en": "Room For Rent", "where": "gen_signs [neonbox_rent_emissive_shader] subtitle"}
+{"sid": 5911, "en": "Poseidon Pilsner Ad", "where": "gen_signs [poseidonpilsner_diffuse_shader] subtitle"}
+{"sid": 5912, "en": "Bathroom", "where": "gen_signs [restroom_signs_shader] subtitle"}
+{"sid": 5913, "en": "Ryan Club Beer Ale", "where": "gen_signs [rynclub_diffuse_lit_shader] subtitle"}
+{"sid": 5914, "en": "Pick Your Plasmid And Evolve!", "where": "gen_signs [welcomemural_shader] subtitle"}
+{"sid": 5915, "en": "Wissmuller Beer", "where": "gen_signs [wissmuller_diffuse_lit_shader] subtitle"}
+{"sid": 5916, "en": "INTERLOPER", "where": "gen_television_imagery [security_newscast_gen_01_shader] subtitle"}
+{"sid": 5917, "en": "BE VIGILANT", "where": "gen_television_imagery [security_newscast_gen_03_shader] subtitle"}
+{"sid": 5918, "en": "HE IS NEAR", "where": "gen_television_imagery [security_newscast_gto_01_shader] subtitle"}
+{"sid": 5919, "en": "DEFILER", "where": "gen_television_imagery [security_newscast_red_01_shader] subtitle"}
+{"sid": 5920, "en": "SHOOT ON SIGHT", "where": "gen_television_imagery [security_newscast_wb_01_shader] subtitle"}
+{"sid": 5921, "en": "DR. LAMB", "where": "gen_television_imagery [television_lamb_02] subtitle"}
+{"sid": 5922, "en": "All my love James", "where": "gto_decor [gto_vanity_mirror] subtitle"}
+{"sid": 5923, "en": "Meal-Time Frozen Dinners Ad", "where": "gto_decor [billboard_diffuse_shader] subtitle"}
+{"sid": 5924, "en": "Sweet Charity", "where": "gto_decor [gto_placard_sweet_charity_diffuse_shader] subtitle"}
+{"sid": 5925, "en": "Food Cart", "where": "gto_decor [popcorn_cart_diffuse_shader] subtitle"}
+{"sid": 5926, "en": "The Limbo Room", "where": "gto_jazz [gto_limboroom_diffuse_shader] subtitle"}
+{"sid": 5927, "en": "Sea Weed", "where": "gto_market [gto_pickeled_sea_weed_jar_diffuse_shader] subtitle"}
+{"sid": 5928, "en": "CLINIC 0047", "where": "gto_misenscene [gto_codenewspaper_diffuse_shader] subtitle"}
+{"sid": 5929, "en": "Sorry We're CLOSED", "where": "gto_pawnshop [gto_pawnshop_cage_window_sign_diffuse_shader] subtitle"}
+{"sid": 5931, "en": "Escape Map", "where": "gul_designart [gul_escapemapinv_shader] subtitle"}
+{"sid": 5932, "en": "HIGH SECURITY \\n STAY BACK", "where": "gul_doors [gul_cellframe_diffuse_new_shader] subtitle"}
+{"sid": 5933, "en": "WE WILL BE REBORN IN THE WOMB OF THE OCEAN!", "where": "gul_exterior [gul_graffiti_moda2] subtitle"}
+{"sid": 5934, "en": "WE WILL BE REBORN...", "where": "gul_exterior [gul_graffiti_modb] subtitle"}
+{"sid": 5935, "en": "TNT", "where": "gul_hardware [gul_tnt_diffuse_shader] subtitle"}
+{"sid": 5936, "en": "Fail-Safe Industries", "where": "gul_hardware [manacles] subtitle"}
+{"sid": 5937, "en": "Bad Bedding Keeping You Up?", "where": "gul_signs [gul_ad_badbed_shader] subtitle"}
+{"sid": 5938, "en": "Lights out at 8 O' Clock", "where": "gul_signs [gul_ad_caution01_shader] subtitle"}
+{"sid": 5939, "en": "Absolutely no FIGHTING!", "where": "gul_signs [gul_ad_caution02_shader] subtitle"}
+{"sid": 5940, "en": "Security Checkpoint", "where": "gul_signs [gul_ad_checkpoint01_shader] subtitle"}
+{"sid": 5941, "en": "Tired of Waiting for Treatment?", "where": "gul_signs [gul_ad_preferredpatient_shader] subtitle"}
+{"sid": 5942, "en": "Control Room", "where": "gul_signs [gul_control_room_shader] subtitle"}
+{"sid": 5943, "en": "Persephone- Detention Facility", "where": "gul_signs [gul_persephony_diffuse_shader] subtitle"}
+{"sid": 5944, "en": "Patients Stay with Your Instructor", "where": "gul_signs [gul_signs_therapy] subtitle"}
+{"sid": 5945, "en": "Holding", "where": "gul_signs [gul_tsign_text_holding_2_diffuse_shader] subtitle"}
+{"sid": 5946, "en": "Infirmary", "where": "gul_signs [gul_tsign_text_infirmary_2_diffuse_shader] subtitle"}
+{"sid": 5947, "en": "Therapy", "where": "gul_signs [gul_tsign_text_therapy_2_diffuse_shader] subtitle"}
+{"sid": 5948, "en": "Docking Platform", "where": "gul_signs [gul_tsign_text_docking_platform_2_diffuse_shader] subtitle"}
+{"sid": 5949, "en": " Facility Map", "where": "gul_signs [gul_facilitymap] subtitle"}
+{"sid": 5950, "en": "SHE IS THE WAY", "where": "gul_signs [gul_graffiti_sheistheway] subtitle"}
+{"sid": 5951, "en": "Dirty Fuckin Rat", "where": "gul_signs [gul_graffiti_yourat] subtitle"}
+{"sid": 5952, "en": "WAIT", "where": "gul_signs [gul_paint_text_wait] subtitle"}
+{"sid": 5953, "en": "Main Docking Platform", "where": "gul_signs [gul_sign_mainplatform] subtitle"}
+{"sid": 5954, "en": "This is a QUIET AREA", "where": "gul_signs [gul_sign_quiet] subtitle"}
+{"sid": 5955, "en": "Fire Danger!", "where": "gul_signs [gul_signs_firedanger] subtitle"}
+{"sid": 5956, "en": "LAMB KNOWS THE WAY", "where": "gul_signs [gul_signs_height_shader] subtitle"}
+{"sid": 5957, "en": "Warning Notice", "where": "gul_signs [gul_signs_intensive] subtitle"}
+{"sid": 5958, "en": "Laundry Facility Notice", "where": "gul_signs [gul_signs_laundry] subtitle"}
+{"sid": 5959, "en": "Registration Desk", "where": "gul_signs [gul_signs_nurses] subtitle"}
+{"sid": 5960, "en": "Inmate Processing", "where": "gul_signs [gul_signs_process] subtitle"}
+{"sid": 5961, "en": "Inmate Warning Notice", "where": "gul_signs [gul_signs_utensils] subtitle"}
+{"sid": 5962, "en": "Therapy ", "where": "gul_signs [gul_therapy_diffuse_shader] subtitle"}
+{"sid": 5963, "en": "Docking Tunnel", "where": "gul_signs [gul_tsign_text_docking_tunnel] subtitle"}
+{"sid": 5964, "en": "Docking tunnel", "where": "gul_signs [gul_tsign_text_docking_tunnel_2] subtitle"}
+{"sid": 5965, "en": "Cell Block North Quad", "where": "gul_signs [holdingdirection_cellblocknorthwing] subtitle"}
+{"sid": 5966, "en": "Cell Block South Quad", "where": "gul_signs [holdingdirection_cellblocksouthwing] subtitle"}
+{"sid": 5967, "en": "Laundry Room", "where": "gul_signs [holdingdirection_laundryroom] subtitle"}
+{"sid": 5968, "en": "Showers", "where": "gul_signs [holdingdirection_showers] subtitle"}
+{"sid": 5969, "en": "Solitary Confinement ", "where": "gul_signs [holdingdirection_solitaryconfinement] subtitle"}
+{"sid": 5970, "en": "Block A", "where": "gul_signs [holdingsecondary_blocka] subtitle"}
+{"sid": 5971, "en": "Block B", "where": "gul_signs [holdingsecondary_blockb] subtitle"}
+{"sid": 5972, "en": "Block C", "where": "gul_signs [holdingsecondary_blockc] subtitle"}
+{"sid": 5973, "en": "Block D", "where": "gul_signs [holdingsecondary_blockd] subtitle"}
+{"sid": 5974, "en": "Cell Block Northwing", "where": "gul_signs [holdingsecondary_cellblocknorthwing] subtitle"}
+{"sid": 5975, "en": "Solitary Confinement", "where": "gul_signs [holdingsecondary_solitaryconfinement] subtitle"}
+{"sid": 5976, "en": "Therapy Wing", "where": "gul_signs [infirmarydirection_pediatric] subtitle"}
+{"sid": 5977, "en": "Infirmary Wing", "where": "gul_signs [infirmarydirection_infirmary] subtitle"}
+{"sid": 5978, "en": "Surgery", "where": "gul_signs [infirmarydirection_surgery] subtitle"}
+{"sid": 5980, "en": "Ward A", "where": "gul_signs [infirmarydirection_warda] subtitle"}
+{"sid": 5981, "en": "Ward B", "where": "gul_signs [infirmarydirection_wardb] subtitle"}
+{"sid": 5982, "en": "Security Tower", "where": "gul_signs [infirmarysecondary_securitytower] subtitle"}
+{"sid": 5983, "en": "Pharmacy", "where": "gul_signs [infirmarysecondary_pharmacy] subtitle"}
+{"sid": 5984, "en": "Inmate Checkpoint", "where": "gul_signs [inmate_checkpoint] subtitle"}
+{"sid": 5985, "en": "Administration Offices ", "where": "gul_signs [therapydirection_administration] subtitle"}
+{"sid": 5986, "en": "Administration Offices", "where": "gul_signs [therapysecondary_administration] subtitle"}
+{"sid": 5987, "en": "Intensive Therapy", "where": "gul_signs [therapysecondary_intensivetherapy] subtitle"}
+{"sid": 5988, "en": "Recreational Therapy", "where": "gul_signs [therapysecondary_recreationaltherapy] subtitle"}
+{"sid": 5989, "en": "Security Checkpoint A", "where": "gul_signs [holdingdirection_sec_cp_a] subtitle"}
+{"sid": 5990, "en": "Security Checkpoint B", "where": "gul_signs [holdingdirection_sec_cp_b] subtitle"}
+{"sid": 5991, "en": "Pediatric Ward", "where": "gul_signs [infirmarysecondary_nursery] subtitle"}
+{"sid": 5992, "en": "Pain is No Man's Wage ", "where": "gul_signs [propaganda_painis] subtitle"}
+{"sid": 5993, "en": "CAUTION! BIOHAZARD AREA", "where": "gul_signs [secondary_biohazard] subtitle"}
+{"sid": 5994, "en": "Lie Down When Shots are Fired", "where": "gul_signs [secondary_general] subtitle"}
+{"sid": 5995, "en": "MASK REQUIRED Beyond this Point", "where": "gul_signs [secondary_masks] subtitle"}
+{"sid": 5996, "en": "Keep Hands within Personal Space", "where": "gul_signs [secondary_showers] subtitle"}
+{"sid": 5997, "en": "Quiet! No Talking", "where": "gul_signs [secondary_solitary] subtitle"}
+{"sid": 5998, "en": "Office of Dr. Sophia Lamb", "where": "gul_signs [therapysecondary_lamboffice] subtitle"}
+{"sid": 5999, "en": "Good News Fruit", "where": "hyd_decor [fruit_crate_label4_shade_2] subtitle"}
+{"sid": 6009, "en": "A Quote from Andrew Ryan", "where": "int_lighthouse [plaquebox_shader] subtitle"}
+{"sid": 8672, "en": "Fine Fruit \\n Fancy!", "where": "mar_decor [poster_fruit_diffuse_shader] subtitle"}
+{"sid": 8673, "en": "On Sale!", "where": "mar_decor [sign_blackboard_shader] subtitle"}
+{"sid": 8674, "en": "Richards Farm Fresh Quality Cheese", "where": "mar_decor [poster_cheese_shader] subtitle"}
+{"sid": 8675, "en": "Eve Dispenser", "where": "ma_infdispenser [ma_infdispenser_sign_eve_shader] subtitle"}
+{"sid": 8676, "en": "Bot-Shutdown", "where": "ma_security [securitystation_sign] subtitle"}
+{"sid": 8677, "en": "El Ammo Bandito!", "where": "ma_vending [vending_weapon_diffuse_shader] subtitle"}
+{"sid": 8678, "en": "Power To The People - Fontaine Futuristics", "where": "ma_weaponupgrade [gunwflagpiece_diffuse_shader] subtitle"}
+{"sid": 8679, "en": "Prime Health Unit Ad", "where": "med_signs [health_station_ad_shader] subtitle"}
+{"sid": 8680, "en": "The Vita-Chamber Ad", "where": "med_signs [resurrection_station_ad_shader] subtitle"}
+{"sid": 8681, "en": "Security Inventory", "where": "med_signs [securityinventory_shader] subtitle"}
+{"sid": 8682, "en": "Safe! Speedy! Affordable!", "where": "med_signs [thriftycare_sign_lighted_shader] subtitle"}
+{"sid": 8683, "en": "Thrifty Care", "where": "med_signs [thriftycare_sign_shader] subtitle"}
+{"sid": 8684, "en": "Running on Empty? Fill Up With EVE!", "where": "med_signs [eve_hypo_ad_shader] subtitle"}
+{"sid": 8685, "en": "Kure-All Medical Services", "where": "med_signs [kure-all_diffuse_shader] subtitle"}
+{"sid": 8686, "en": "Plasmi-Quik Ad", "where": "med_signs [plasmi_quick_ad_shader] subtitle"}
+{"sid": 8687, "en": "Dr. Steinman's Cosmetic Enhancement Ad", "where": "med_signs [steinmanad_diffuse_shader] subtitle"}
+{"sid": 8688, "en": "Vitastat First Aid Kit Ad", "where": "med_signs [vitastat_ad_shader] subtitle"}
+{"sid": 8691, "en": "come soon to come FIND ME", "where": "mis_eleanor [comesoontocomefindme_diffuse_shader] subtitle"}
+{"sid": 8692, "en": "for Daddy", "where": "mis_eleanor [fordaddy_diffuse_shader] subtitle"}
+{"sid": 8693, "en": "FROM ELEANOR", "where": "mis_eleanor [fromeleanor_diffuse_shader] subtitle"}
+{"sid": 8694, "en": "Hope this Helps", "where": "mis_eleanor [hopethishelps_diffuse_shader] subtitle"}
+{"sid": 8695, "en": "please HURRY Daddy", "where": "mis_eleanor [pleasehurry_diffuse_shader] subtitle"}
+{"sid": 8696, "en": "Unity and Metamorphosis", "where": "mis_lamb [lamb_book] subtitle"}
+{"sid": 8811, "en": "Adonis", "where": "pre_architecture [pre_bridge_a_adonis_subtitle] subtitle"}
+{"sid": 8812, "en": "Eve's Garden Ad", "where": "pre_clean [pre_clean_poster_bite_apple] subtitle"}
+{"sid": 8813, "en": "FALLEN, FALLEN IS BABYLON", "where": "pre_misc [background] subtitle"}
+{"sid": 8814, "en": "Wellness Station\\n Free FIRST AID KIT!", "where": "pre_misc [pre_misc_nursesstation] subtitle"}
+{"sid": 8815, "en": "Registration", "where": "pre_signage [adonis_navigation_direction_registration] subtitle"}
+{"sid": 8816, "en": "Sauna", "where": "pre_signage [adonis_navigation_direction_sauna_shader] subtitle"}
+{"sid": 8817, "en": "Courtyard", "where": "pre_signage [adonis_navigation_direction_courtyard_shader] subtitle"}
+{"sid": 8818, "en": "Elevators", "where": "pre_signage [adonis_navigation_direction_elevators_shader] subtitle"}
+{"sid": 8819, "en": "Lobby", "where": "pre_signage [adonis_navigation_direction_lobby_shader] subtitle"}
+{"sid": 8820, "en": "Mud Baths", "where": "pre_signage [adonis_navigation_direction_mudbaths_shader] subtitle"}
+{"sid": 8821, "en": "Plasmid Therapies", "where": "pre_signage [adonis_navigation_direction_plasmidtherapies_shader] subtitle"}
+{"sid": 8822, "en": "Tanning Salon", "where": "pre_signage [adonis_navigation_direction_tanningsalon_shader] subtitle"}
+{"sid": 8823, "en": "Treatment Room 1", "where": "pre_signage [adonis_navigation_direction_treatmentroom1_shader] subtitle"}
+{"sid": 8824, "en": "Treatment Room 2", "where": "pre_signage [adonis_navigation_direction_treatmentroom2_shader] subtitle"}
+{"sid": 8825, "en": "Pool & Spa", "where": "pre_signage [adonis_navigation_poolnspa] subtitle"}
+{"sid": 8826, "en": "Welcome to Rapture \\n Your Beautiful City", "where": "pre_signage [pre_billboard] subtitle"}
+{"sid": 8827, "en": "Demeter's Banquet Hall", "where": "pre_signage [pre_sign_demeter_diffuse_shader] subtitle"}
+{"sid": 8828, "en": "WARNING-HIGH VOLTAGE \\n Pool Room Generator", "where": "pre_signage [pre_signage_danger_pool] subtitle"}
+{"sid": 8847, "en": "Fortunes", "where": "rec_decor [fortuneteller_shader] subtitle"}
+{"sid": 8848, "en": "Epstein The Swami", "where": "rec_decor [fortuneteller_sign_diffuse_shader] subtitle"}
+{"sid": 8849, "en": "Sander Cohen - Why Even Ask?", "where": "rec_signs [cohen_album_unlit] subtitle"}
+{"sid": 8851, "en": "Fine Liquors and Tobaccos", "where": "rec_signs [liquor_store_sign_diffuse_shader] subtitle"}
+{"sid": 8853, "en": "Affordable Endings Funeral Home", "where": "rec_signs [affordableendings_diff_shader] subtitle"}
+{"sid": 8855, "en": "Oh-Boy What A Floor Show -  Every Night", "where": "rec_signs [nightclub_diff_lit_shader] subtitle"}
+{"sid": 8858, "en": "Sir Prize - Games Of Chance", "where": "rec_signs [sir_prize_arcade_diffuse_shader] subtitle"}
+{"sid": 8859, "en": "Habana Especial Cigars", "where": "rec_stores [cigars] subtitle"}
+{"sid": 8860, "en": "''Pump 5'' Pump Control Substation 1958", "where": "red_architecture [red_pump_signage_entrance] subtitle"}
+{"sid": 8861, "en": "''Her Purgatorial Vestments''", "where": "red_church [red_reliquary_shader_gclub] subtitle"}
+{"sid": 8862, "en": "''By Which We Are Saved''", "where": "red_church [red_reliquary_shader_hypo] subtitle"}
+{"sid": 8863, "en": "''Her Vanquished Captor's Effigy''", "where": "red_church [red_reliquary_shader_shotgun] subtitle"}
+{"sid": 8864, "en": "Eve", "where": "red_church [evehypo_empty_glass] subtitle"}
+{"sid": 8865, "en": "Temple of The Lamb", "where": "red_church [red_church_banner_diffuse_shader] subtitle"}
+{"sid": 8866, "en": "Hudson Power", "where": "red_lights [red_walllight_b] subtitle"}
+{"sid": 8867, "en": "Rapture Vineyards 1919, Cabernet Sauvignon", "where": "red_props [red_coded_winebottle] subtitle"}
+{"sid": 8868, "en": "Non believers are not welcome", "where": "red_signs [red_graffiti_non_believes] subtitle"}
+{"sid": 8869, "en": "Joe's Green Groceries", "where": "red_signs [red_joes_green_groceries_sign] subtitle"}
+{"sid": 8870, "en": "Mermaid Lounge", "where": "red_signs [red_mermaid_lounge_sign] subtitle"}
+{"sid": 8871, "en": "Maintenance Station No. 570", "where": "red_signs [red_metal_plaque_shader] subtitle"}
+{"sid": 8872, "en": "Oceanview Pharmacy", "where": "red_signs [red_oceanview_pharmacy_sign] subtitle"}
+{"sid": 8873, "en": "Poisoned Apple", "where": "red_signs [red_street_bar_sign] subtitle"}
+{"sid": 8874, "en": "Turret Control", "where": "red_signs [red_turret_control_sign] subtitle"}
+{"sid": 8875, "en": "Dionysus Park ", "where": "red_signs [red_sign_dionysuspark] subtitle"}
+{"sid": 8876, "en": "Fontaine Futuristics ", "where": "red_signs [red_sign_fontainefuturistics] subtitle"}
+{"sid": 8877, "en": "The Pink Pearl", "where": "red_signs [red_sign_laperlarose] subtitle"}
+{"sid": 8878, "en": "Maintenance Station", "where": "red_signs [red_sign_maintenancestation] subtitle"}
+{"sid": 8879, "en": "Orphanage", "where": "red_signs [red_sign_orphanage] subtitle"}
+{"sid": 8880, "en": "Little Eden Plaza", "where": "red_signs [red_sign_plaza1] subtitle"}
+{"sid": 8881, "en": "Plaza Hedone", "where": "red_signs [red_sign_plazahedone] subtitle"}
+{"sid": 8882, "en": "Pump Station 5", "where": "red_signs [red_sign_pumpstation5] subtitle"}
+{"sid": 8883, "en": "The Pink Pearl ", "where": "red_signs [the_pink_pearl_diffuse_shader] subtitle"}
+{"sid": 8884, "en": "recombinant Series?", "where": "sci_decor [chalkboard_centre_01_shader] subtitle"}
+{"sid": 8885, "en": "Security Monitoring Room", "where": "sci_signs [sign_science_securityroom_shader] subtitle"}
+{"sid": 9286, "en": "Pneumo- Rapture's Mail System", "where": "wel_basement [pneumoplaque_diffuse_shader] subtitle"}
+{"sid": 9287, "en": "Atlantic Express Maintenance Facility", "where": "wel_main [wel_signs_atlantic_diff_shader] subtitle"}
+{"sid": 9288, "en": "Hack Tool Diagram", "where": "wel_main [wel_hacktool_plan] subtitle"}
+{"sid": 9289, "en": "Jet-Postal", "where": "wel_main [wel_jetpostal_sign] subtitle"}
+{"sid": 9290, "en": "Sinclair Solutions \\n Trap Rivets", "where": "wel_main [wel_traprivet_box] subtitle"}
+{"sid": 9291, "en": "Safety Now- please use safety gear!", "where": "wel_main [sign_work01_diffuse_shader] subtitle"}
+{"sid": 9292, "en": "Christen Smith", "where": "wel_misc [cranehook_diffuse_shader] subtitle"}
+{"sid": 9293, "en": "CAUTION! Watch Your Step!", "where": "wel_misc [well_watch_your_step_sign_diffuse_shader] subtitle"}

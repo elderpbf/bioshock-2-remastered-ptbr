@@ -1,0 +1,398 @@
+{"sid": 2, "pt": "BioShock 2: Legacy Edition (Saindo)"}
+{"sid": 3, "pt": "BioShock 2: Legacy Edition (Executando)"}
+{"sid": 4, "pt": "BioShock 2: Legacy Edition"}
+{"sid": 34, "pt": "Não há espaço suficiente no HD. São necessários pelo menos %i MB livres para criar dados. Saia do jogo e libere espaço para continuar."}
+{"sid": 86, "pt": "ativado"}
+{"sid": 87, "pt": "selecionado"}
+{"sid": 88, "pt": "desativado"}
+{"sid": 92, "pt": "saiu do jogo."}
+{"sid": 96, "pt": "entrou no jogo."}
+{"sid": 104, "pt": "está sem munição."}
+{"sid": 168, "pt": "GreyMinus"}
+{"sid": 169, "pt": "GreyPlus"}
+{"sid": 217, "pt": "(sem tecla)"}
+{"sid": 248, "pt": "Visão estéreo 3D"}
+{"sid": 249, "pt": "Trava de FOV horizontal"}
+{"sid": 252, "pt": "Sensibilidade do mouse"}
+{"sid": 261, "pt": "Pro Logic"}
+{"sid": 280, "pt": "Gráfico do capacete na HUD"}
+{"sid": 286, "pt": "Sensibilidade do controle"}
+{"sid": 294, "pt": "Modo de desempenho"}
+{"sid": 296, "pt": "Erguendo Rapture"}
+{"sid": 297, "pt": "Chen Lin Custom"}
+{"sid": 298, "pt": "Broca"}
+{"sid": 299, "pt": "Pistola de rebites"}
+{"sid": 314, "pt": "O login foi alterado. Todo o progresso não salvo será perdido. Você voltará à tela de título."}
+{"sid": 315, "pt": "A conexão com o Game For Windows LIVE foi perdida. "}
+{"sid": 316, "pt": "Login duplicado detectado. Todo o progresso não salvo será perdido. "}
+{"sid": 317, "pt": "Você não fez login no LIVE. É preciso entrar no LIVE para baixar conteúdo. Deseja fazer login?"}
+{"sid": 324, "pt": "Recompensa do nível 1"}
+{"sid": 325, "pt": "Recompensa do nível 2"}
+{"sid": 326, "pt": "Recompensa do nível 3"}
+{"sid": 327, "pt": "Recompensa do nível 4"}
+{"sid": 329, "pt": "Nível"}
+{"sid": 330, "pt": "Pesquisa concluída"}
+{"sid": 331, "pt": "pesquisa atual"}
+{"sid": 333, "pt": "Nenhuma filmagem de pesquisa foi feita ainda."}
+{"sid": 334, "pt": "Mostrar dica"}
+{"sid": 335, "pt": "Me sacrificar"}
+{"sid": 336, "pt": "Me salvar"}
+{"sid": 339, "pt": "TROCAR DE ARMA       (SEGURE PARA ABRIR O MENU RADIAL)"}
+{"sid": 341, "pt": "TROCAR DE PLASMÍDEO       (SEGURE PARA ABRIR O MENU RADIAL)"}
+{"sid": 348, "pt": "CORPO A CORPO"}
+{"sid": 350, "pt": "MOVER"}
+{"sid": 351, "pt": "OLHAR"}
+{"sid": 352, "pt": "PRESSIONAR / AGACHAR"}
+{"sid": 353, "pt": "PRESSIONAR / ZOOM"}
+{"sid": 354, "pt": "controles - PADRÃO"}
+{"sid": 355, "pt": "Mudar esquema de controle"}
+{"sid": 356, "pt": "Salvar e fechar tela"}
+{"sid": 358, "pt": "controles - Alternativo 1"}
+{"sid": 359, "pt": "controles - Alternativo 2"}
+{"sid": 360, "pt": "controles - Alternativo 3"}
+{"sid": 362, "pt": "FECHAR"}
+{"sid": 365, "pt": "Selecione um aprimoramento (esta máquina será desativada depois que o aprimoramento for aplicado)"}
+{"sid": 368, "pt": "Nome do produto"}
+{"sid": 370, "pt": "Selecione um aprimoramento\\r(Esta máquina será desativada \\rdepois que o aprimoramento for aplicado)"}
+{"sid": 372, "pt": "PULAR"}
+{"sid": 373, "pt": "Sair da demo"}
+{"sid": 374, "pt": "Continuar"}
+{"sid": 375, "pt": "INICIAR COVIL DE MINERVA"}
+{"sid": 384, "pt": "Iniciar/Atirar"}
+{"sid": 385, "pt": "Sair"}
+{"sid": 386, "pt": "AS TERMAS ADÔNIS"}
+{"sid": 387, "pt": "MANUTENÇÃO DOS TRENS DO EXPRESSO ATLÂNTICO"}
+{"sid": 388, "pt": "MERCADO DO BECO DOS MISERÁVEIS"}
+{"sid": 389, "pt": "IGREJA DE SIMON WALES"}
+{"sid": 390, "pt": "A LOUCURA DE DIONÍSIO"}
+{"sid": 391, "pt": "PERSÉFONE, BLOCO DE CELAS F"}
+{"sid": 392, "pt": "Exigiu dedicação, inteligência e pura ousadia, mas você finalmente chegou ao topo em Rapture. Agora que está por cima, merece relaxar com estilo! Visite as piscinas e saunas privativas do Resort de Luxo Adônis ou pegue o atalho para o aperfeiçoamento pessoal com a Terapia de Plasmídeos."}
+{"sid": 393, "pt": "Rapidez com cautela é a regra nos bastidores do Expresso Atlântico. Assim como os trens que consertam, nossa equipe de manutenção reflete nossa postura intransigente em relação à segurança. Expresso Atlântico, o jeito mais rápido de viajar em Rapture!"}
+{"sid": 394, "pt": "No fundo do coração do Beco dos Miseráveis há um cantinho que o povo daqui chama de Praça do Mercado. Se você está com fome, atrás de uma dose de ADÃO ou só precisa de uma cama seca para passar a noite, o Mercado tem o que você procura. Passe por lá... mas fique esperto."}
+{"sid": 395, "pt": "Sente-se perdido? Sem rumo? Sozinho, talvez? É uma alma compassiva, exausta da correria de Rapture? Não tema, meu filho, pois há um lugar para você no rebanho do Padre Simon Wales. Junte-se à Família de Rapture e siga pelo verdadeiro caminho da salvação."}
+{"sid": 396, "pt": "Os velhos traumas são profundos. A Dra. Sofia Lamb convida você ao Parque Dionísio, um lugar onde podemos largar os grilhões do Eu pela comunhão com a arte, a natureza e o brincar. Quando estiver pronto para conhecer o novo você, entregue-se à Loucura de Dionísio."}
+{"sid": 397, "pt": "O Parasita devora a cidade, querendo recompensa sem investimento e destruindo obras que jamais poderia criar. Vozes de dissidência e subversão corroem a vontade do indivíduo. O avanço de terapias genéticas revolucionárias é barrado pela falta de cobaias voluntárias. A Colônia Penal Perséfone, em oposição ao Parasita, oferece soluções."}
+{"sid": 398, "pt": "TEXTO Mapa 7"}
+{"sid": 399, "pt": "TEXTO Mapa 8"}
+{"sid": 400, "pt": "TEXTO Mapa 9"}
+{"sid": 401, "pt": "TEXTO Mapa 10"}
+{"sid": 402, "pt": "Falta uma estrela para liberar a próxima Provação"}
+{"sid": 403, "pt": "Faltam duas estrelas para liberar a próxima Provação"}
+{"sid": 404, "pt": "Faltam três estrelas para liberar a próxima Provação"}
+{"sid": 405, "pt": "Faltam quatro estrelas para liberar a próxima Provação"}
+{"sid": 406, "pt": "Faltam cinco estrelas para liberar a próxima Provação"}
+{"sid": 407, "pt": "Faltam seis estrelas para liberar a próxima Provação"}
+{"sid": 408, "pt": "Conclua todas as Provações para liberar as Provações Bônus"}
+{"sid": 409, "pt": "Provação Bônus liberada!"}
+{"sid": 410, "pt": "VER PROGRESSO DAS PROVAÇÕES"}
+{"sid": 411, "pt": "VER INSTRUÇÕES"}
+{"sid": 412, "pt": "PROVAÇÕES DO PROTETOR"}
+{"sid": 414, "pt": "novo CONTEÚDO foi liberado no menu de progresso!"}
+{"sid": 415, "pt": "INSTRUÇÕES DA PROVAÇÃO"}
+{"sid": 416, "pt": "Proteja sua Irmãzinha dos Enxertados enquanto ela coleta ADÃO. Quanto mais tempo ela coletar sem ser interrompida, maior será o Multiplicador de ADÃO. Mantenha-a em segurança para obter o máximo de ADÃO!\\r\\rVocê recebe uma nota por concluir cada provação, de acordo com a quantidade de ADÃO coletada. Também ganha uma pontuação por provação concluída. Quanto mais ADÃO você coleta, melhor a pontuação. Você recebe dinheiro automaticamente ao matar atacantes nas Provações do Protetor. Gaste-o nas máquinas de venda em kits de primeiros socorros, hipos de EVA e munição. \\r\\rConclua uma provação com sucesso para liberar Estrelas. Junte Estrelas para liberar provações e recompensas extras no Menu de Progresso. Acesse o Menu de Progresso pelo Menu das Provações do Protetor ou depois de concluir uma Provação.\\r"}
+{"sid": 417, "pt": "Prepare-se para as Provações do Protetor de BioShock 2!"}
+{"sid": 418, "pt": "ARMAS: Pistola de rebites, Espingarda, Metralhadora"}
+{"sid": 419, "pt": "PLASMÍDEOS: Incinerar! 1, Raio Elétrico 1, Enxame de Insetos 1"}
+{"sid": 420, "pt": "TÔNICOS: Carapaça Blindada"}
+{"sid": 421, "pt": "ARMAS: Broca, Pistola de rebites"}
+{"sid": 422, "pt": "PLASMÍDEOS: Raio Elétrico 1, Chamariz 2"}
+{"sid": 423, "pt": "ARMAS: Espingarda, Lança-arpões"}
+{"sid": 424, "pt": "PLASMÍDEOS: Hipnotizar 1"}
+{"sid": 425, "pt": "ARMAS: Todas"}
+{"sid": 426, "pt": "PLASMÍDEOS: Todos"}
+{"sid": 427, "pt": "ARMAS: Metralhadora, Ferramenta de hackear"}
+{"sid": 428, "pt": "PLASMÍDEOS: Comando de Segurança 2"}
+{"sid": 429, "pt": "TÔNICOS: Faz-Tudo"}
+{"sid": 430, "pt": "ARMAS: Pistola de rebites, Lança-granadas, Lança-arpões"}
+{"sid": 431, "pt": "PLASMÍDEOS: Raio Elétrico 1, Armadilha Ciclone 2, Chamariz 2"}
+{"sid": 432, "pt": "ARMAS: Broca"}
+{"sid": 433, "pt": "PLASMÍDEOS: Enxame de Insetos 1"}
+{"sid": 434, "pt": "TÔNICOS: Carapaça Blindada, Broca Vampira, Potência da Broca"}
+{"sid": 435, "pt": "ARMAS: Pistola de rebites, Lança-arpões, Espingarda"}
+{"sid": 436, "pt": "PLASMÍDEOS: Armadilha Ciclone 1, Chamariz 2"}
+{"sid": 437, "pt": "TÔNICOS: Fonte da Juventude, Caçador de Cabeças"}
+{"sid": 438, "pt": "PLASMÍDEOS: Incinerar! 2, Rajada Invernal 2"}
+{"sid": 439, "pt": "TÔNICOS: Tempestade de Gelo"}
+{"sid": 440, "pt": "ARMAS: Broca, Ferramenta de hackear"}
+{"sid": 441, "pt": "PLASMÍDEOS: Enxame de Insetos 2, Comando de Segurança 2"}
+{"sid": 442, "pt": "ARMAS: Broca, Lança-granadas"}
+{"sid": 443, "pt": "PLASMÍDEOS: Telecinesia 2, Chamariz 2"}
+{"sid": 444, "pt": "ARMAS: Lança-arpões, Ferramenta de hackear"}
+{"sid": 445, "pt": "ARMAS: Metralhadora"}
+{"sid": 446, "pt": "PLASMÍDEOS: Armadilha Ciclone 2, Incinerar! 2"}
+{"sid": 447, "pt": "TÔNICOS: Tempestade de Fogo"}
+{"sid": 448, "pt": "ARMAS: Metralhadora, Lança-granadas"}
+{"sid": 449, "pt": "PLASMÍDEOS: Raio Elétrico 2, Incinerar! 2"}
+{"sid": 450, "pt": "ARMAS: Pistola de rebites, Espingarda, Lança-arpões"}
+{"sid": 451, "pt": "PLASMÍDEOS: Chamariz 2, Hipnotizar 1"}
+{"sid": 452, "pt": "ARMAS: Nenhuma"}
+{"sid": 453, "pt": "PLASMÍDEOS: Raio Elétrico 3, Incinerar! 3, Armadilha Ciclone 3, Chamariz 3"}
+{"sid": 454, "pt": "TÔNICOS: Vampiro Elemental, Esponja Elemental, Fonte da Juventude, Tempestade Elemental"}
+{"sid": 455, "pt": "ARMAS: Lança-granadas, Ferramenta de hackear"}
+{"sid": 456, "pt": "PLASMÍDEOS: Incinerar! 2, Telecinesia 2"}
+{"sid": 457, "pt": "TÔNICOS: Carapaça Blindada 2"}
+{"sid": 458, "pt": "ARMAS: Broca, Espingarda"}
+{"sid": 459, "pt": "PLASMÍDEOS: Rajada Invernal 2, Armadilha Ciclone 2"}
+{"sid": 460, "pt": "TÔNICOS: Carapaça Blindada, Broca Congelante, Tempestade de Gelo"}
+{"sid": 461, "pt": "ARMAS: Pistola de rebites, Lança-arpões"}
+{"sid": 462, "pt": "PLASMÍDEOS: Raio Elétrico 2, Chamariz 2"}
+{"sid": 463, "pt": "TÔNICOS: Carapaça Blindada, Caçador de Cabeças, Elo de EVA, Especialista em EVA"}
+{"sid": 464, "pt": "PROVAÇÃO 1"}
+{"sid": 465, "pt": "PROVAÇÃO 2"}
+{"sid": 466, "pt": "PROVAÇÃO 3"}
+{"sid": 467, "pt": "PROVAÇÃO BÔNUS"}
+{"sid": 468, "pt": "AS termas ADÔNIS"}
+{"sid": 469, "pt": "manutenção dos TRENS do expresso atlântico"}
+{"sid": 470, "pt": "mercado do beco dos miseráveis"}
+{"sid": 471, "pt": "igreja de simon wales"}
+{"sid": 472, "pt": "a loucura de dionísio"}
+{"sid": 473, "pt": "perséfone, BLOCO DE CELAS F"}
+{"sid": 474, "pt": "NOME DO NÍVEL"}
+{"sid": 475, "pt": "NOTA GERAL"}
+{"sid": 476, "pt": "ADÃO TOTAL"}
+{"sid": 477, "pt": "ESTRELAS LIBERADAS:"}
+{"sid": 478, "pt": "MELHOR NOTA DE TODOS OS TEMPOS"}
+{"sid": 479, "pt": "VOCÊ EXPIROU!"}
+{"sid": 480, "pt": "você conseguiu!"}
+{"sid": 481, "pt": "SALVANDO CONTEÚDO.\\nNÃO DESLIGUE O CONSOLE"}
+{"sid": 482, "pt": "RESULTADOS da provação"}
+{"sid": 483, "pt": "SELEÇÃO DE PROVAÇÃO"}
+{"sid": 484, "pt": "TENTAR DE NOVO"}
+{"sid": 485, "pt": "Ver progresso"}
+{"sid": 486, "pt": "TRAILER DE LANÇAMENTO: O trailer de lançamento de BioShock 2 definiu o tom do jogo nas semanas antes do lançamento."}
+{"sid": 487, "pt": "PERSONAGENS 1: Arte conceitual que amplia a já rica ecologia dos Paizões e dos 'anjos' procurados pelas Irmãzinhas."}
+{"sid": 488, "pt": "PERSONAGENS 2: Padre Simon Wales, uma versão inicial de Eleanor e um conceito para o Irmãozinho (que não entrou em BioShock 2)."}
+{"sid": 489, "pt": "ANIMÁTICA DE ABERTURA 1: Uma ideia inicial para o começo de BioShock 2."}
+{"sid": 490, "pt": "DECORAÇÃO: A estética Art Déco de Rapture se reflete até nos detalhes."}
+{"sid": 491, "pt": "PINTURAS DE AMBIENTE: Pinturas conceituais que inspiraram algumas áreas de BioShock 2, além das pinturas usadas nos céus dos cenários."}
+{"sid": 492, "pt": "ANIMÁTICA DE COLHEITA: Uma cena proposta que mostrava como o jogador havia colhido antes a Irmãzinha com quem tinha vínculo."}
+{"sid": 493, "pt": "DIVERSÕES RYAN: Ideias para os animatrônicos que acabaram aparecendo na Jornada à Superfície."}
+{"sid": 494, "pt": "BELAS-ARTES: Pinturas originais espalhadas por Rapture em BioShock 2."}
+{"sid": 495, "pt": "ANIMÁTICA DE RESGATE: Uma cena proposta que mostrava como o jogador havia salvo antes a Irmãzinha com quem tinha vínculo."}
+{"sid": 496, "pt": "RENDERS PUBLICITÁRIOS: Imagens em alta resolução do Sujeito Delta e da Irmãzona usadas em capas de revista e pôsteres de encarte."}
+{"sid": 497, "pt": "COVIL DE MINERVA: Uma prévia do Covil de Minerva, lar da Computação Central de Rapture."}
+{"sid": 498, "pt": "ANIMÁTICA DE ABERTURA 2: Uma ideia inicial de um mergulhador que topa com Rapture para abrir BioShock 2."}
+{"sid": 499, "pt": "Progresso da provação"}
+{"sid": 500, "pt": "SALVANDO CONTEÚDO. NÃO DESLIGUE O SISTEMA PlayStation®4"}
+{"sid": 501, "pt": "SALVANDO CONTEÚDO. NÃO DESLIGUE O COMPUTADOR."}
+{"sid": 502, "pt": "INICIAR PROVAÇÕES DO PROTETOR"}
+{"sid": 507, "pt": "Seu pai tinha pavor de que o mundo tentasse roubar os segredos da cidade dele."}
+{"sid": 541, "pt": "Revele peças ocultas selecionando-as e pressionando A. Depois de reveladas, as peças podem ser trocadas pressionando A de novo."}
+{"sid": 566, "pt": "Aumentar velocidade do fluxo"}
+{"sid": 574, "pt": "XXX"}
+{"sid": 577, "pt": "colher"}
+{"sid": 578, "pt": "Adotar"}
+{"sid": 581, "pt": "Pagar"}
+{"sid": 582, "pt": "B -"}
+{"sid": 584, "pt": "Abortar"}
+{"sid": 588, "pt": "Corpo pesquisado!"}
+{"sid": 590, "pt": "Dinheiro insuficiente!"}
+{"sid": 594, "pt": "Combustível da broca"}
+{"sid": 595, "pt": "USE O HIPO DE EVA AGORA"}
+{"sid": 596, "pt": "USE O KIT DE PRIMEIROS SOCORROS AGORA"}
+{"sid": 600, "pt": "Coletando ADÃO\\r"}
+{"sid": 601, "pt": "Coletas"}
+{"sid": 605, "pt": "Recebendo transmissão de rádio..."}
+{"sid": 606, "pt": "<img src=Button_Back>  O QUE É ISSO?"}
+{"sid": 612, "pt": "texto texto texto texto texto"}
+{"sid": 617, "pt": "PESQUISA"}
+{"sid": 619, "pt": "Anterior"}
+{"sid": 620, "pt": "Rolar"}
+{"sid": 621, "pt": "Voltar ao jogo"}
+{"sid": 622, "pt": "Próximo"}
+{"sid": 628, "pt": "GARAGEM DE CARRINHOS"}
+{"sid": 636, "pt": "FUTURÍSTICOS FONTAINE"}
+{"sid": 637, "pt": "ESCRITÓRIOS"}
+{"sid": 638, "pt": "ESTAÇÃO DE TREM"}
+{"sid": 639, "pt": "ECLUSA DO LABORATÓRIO"}
+{"sid": 641, "pt": "SEGURANÇA"}
+{"sid": 642, "pt": "TEATRO"}
+{"sid": 643, "pt": "CHUVEIROS"}
+{"sid": 644, "pt": "LABORATÓRIO DE PESQUISA DE ADÃO"}
+{"sid": 645, "pt": "TESTES COM COBAIAS"}
+{"sid": 647, "pt": "AMMO\\rBANDITO"}
+{"sid": 648, "pt": "DUTO"}
+{"sid": 649, "pt": "IRMÃ-\\rZINHA"}
+{"sid": 650, "pt": "ROBÓTICA MCCLENDON"}
+{"sid": 651, "pt": "OFICINA DE ROBÓTICA"}
+{"sid": 652, "pt": "SHOWROOM DE ROBÓTICA"}
+{"sid": 653, "pt": "DEPÓSITO DOS ARQUIVOS"}
+{"sid": 654, "pt": "ARQUIVOS AIR-TITE"}
+{"sid": 655, "pt": "COMPUTAÇÃO CENTRAL DE RAPTURE"}
+{"sid": 656, "pt": "SALA DE REUNIÕES"}
+{"sid": 657, "pt": "ESCRITÓRIO DE C.M. PORTER"}
+{"sid": 658, "pt": "ENTRADA"}
+{"sid": 659, "pt": "ECLUSA"}
+{"sid": 660, "pt": "PROGRAMAÇÃO"}
+{"sid": 661, "pt": "ESCRITÓRIO DE REED WAHL"}
+{"sid": 662, "pt": "ACESSO AO NÚCLEO"}
+{"sid": 663, "pt": "CONTROLE CLIMÁTICO"}
+{"sid": 664, "pt": "DOCA DA BATISFERA"}
+{"sid": 665, "pt": "NÚCLEO DO COMPUTADOR"}
+{"sid": 666, "pt": "POÇOS DE ACESSO"}
+{"sid": 667, "pt": "SALAS DE EXAME"}
+{"sid": 668, "pt": "ENTRADA DA TERAPIA"}
+{"sid": 669, "pt": "BLOCOS DE CELAS"}
+{"sid": 670, "pt": "ESCRITÓRIO DE LAMB"}
+{"sid": 671, "pt": "ÁTRIO PRINCIPAL"}
+{"sid": 672, "pt": "SALA DE QUARENTENA"}
+{"sid": 673, "pt": "JORNADA À SUPERFÍCIE"}
+{"sid": 674, "pt": "ENTRADA DO MUSEU"}
+{"sid": 675, "pt": "EL DORADO"}
+{"sid": 676, "pt": "SALÃO DO FUTURO"}
+{"sid": 678, "pt": "TEATRO TRITÃO"}
+{"sid": 679, "pt": "COLEÇÃO COHEN"}
+{"sid": 680, "pt": "PARQUE"}
+{"sid": 681, "pt": "ENTRADA DO OCEANO"}
+{"sid": 682, "pt": "IMAGO BELAS-ARTES"}
+{"sid": 683, "pt": "GALERIA J. FISCHER"}
+{"sid": 684, "pt": "DEPÓSITO DO PORÃO"}
+{"sid": 685, "pt": "CORTIÇOS SINCLAIR DELUXE"}
+{"sid": 686, "pt": "PRAÇA CENTRAL"}
+{"sid": 688, "pt": "LANCHONETE"}
+{"sid": 689, "pt": "ENTRADA DA SALA LIMBO"}
+{"sid": 690, "pt": "A SALA LIMBO"}
+{"sid": 691, "pt": "LAVANDERIA"}
+{"sid": 692, "pt": "ESCRITÓRIOS ADMINISTRATIVOS"}
+{"sid": 693, "pt": "PLATAFORMA DE ATRACAÇÃO"}
+{"sid": 694, "pt": "SOLITÁRIA"}
+{"sid": 695, "pt": "DETENÇÃO"}
+{"sid": 696, "pt": "REFEITÓRIO"}
+{"sid": 697, "pt": "ALA PEDIÁTRICA"}
+{"sid": 698, "pt": "TERAPIA"}
+{"sid": 699, "pt": "BLOCO D"}
+{"sid": 700, "pt": "BLOCO C"}
+{"sid": 701, "pt": "BLOCO B"}
+{"sid": 702, "pt": "BLOCO A"}
+{"sid": 703, "pt": "ALA A"}
+{"sid": 704, "pt": "ALA B"}
+{"sid": 705, "pt": "ENFERMARIA"}
+{"sid": 707, "pt": "PRAÇA HEDONÊ"}
+{"sid": 708, "pt": "A PÉROLA ROSA"}
+{"sid": 709, "pt": "ÁREA DE MANUTENÇÃO"}
+{"sid": 710, "pt": "SALÃO DA SEREIA"}
+{"sid": 711, "pt": "PRAÇA PEQUENO ÉDEN"}
+{"sid": 712, "pt": "ENTRADA DO PARQUE DIONÍSIO"}
+{"sid": 713, "pt": "SUBESTAÇÃO DE CONTROLE DE BOMBAS 5"}
+{"sid": 714, "pt": "LABORATÓRIO SECRETO"}
+{"sid": 715, "pt": "ORFANATO DAS IRMÃZINHAS"}
+{"sid": 716, "pt": "SALA DE SEGURANÇA"}
+{"sid": 717, "pt": "OFICINA 6A"}
+{"sid": 718, "pt": "OFICINA 6B"}
+{"sid": 719, "pt": "CENTRO DE MANOBRAS"}
+{"sid": 720, "pt": "SALA DE PROJETOS"}
+{"sid": 749, "pt": "A conta 2K que você está tentando vincular já está vinculada a outra Conta Nintendo. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 750, "pt": "A conta 2K que você está tentando vincular já está vinculada a outra conta da PlayStation™Network. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 751, "pt": "A conta 2K que você está tentando vincular já está vinculada a outro perfil do Xbox Live. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 782, "pt": "Controles"}
+{"sid": 783, "pt": "RETOMAR jogo"}
+{"sid": 784, "pt": "Voltar ao menu principal"}
+{"sid": 785, "pt": "VOLTAR AO JOGO"}
+{"sid": 786, "pt": "ESQUERDA/DIREITA - AJUSTAR"}
+{"sid": 787, "pt": "MENU DE PAUSA"}
+{"sid": 789, "pt": "Voltar ao menu principal? O progresso não salvo será perdido.\\r\\r"}
+{"sid": 790, "pt": "TROCAR DISPOSITIVO DE ARMAZENAMENTO"}
+{"sid": 791, "pt": "Sobrescrever o jogo salvo? O progresso salvo anteriormente será perdido."}
+{"sid": 792, "pt": "Excluir o jogo salvo? O progresso salvo será perdido."}
+{"sid": 793, "pt": "Carregar o jogo salvo?  O progresso não salvo será perdido.\\r"}
+{"sid": 794, "pt": "ROLAR LISTA"}
+{"sid": 795, "pt": "Opções de um jogador"}
+{"sid": 796, "pt": "Opções gerais"}
+{"sid": 800, "pt": "MENU DE DEPURAÇÃO"}
+{"sid": 803, "pt": "Créditos"}
+{"sid": 805, "pt": "ABRIR AJUDA"}
+{"sid": 807, "pt": "Iniciar jogo"}
+{"sid": 808, "pt": "multijogador"}
+{"sid": 811, "pt": "Personalizar controles"}
+{"sid": 819, "pt": "ESTA ALTERAÇÃO SÓ TERÁ EFEITO DURANTE O JOGO"}
+{"sid": 820, "pt": "Selecionar perfil"}
+{"sid": 821, "pt": "Mudar a dificuldade pode afetar suas Conquistas.  Continuar?"}
+{"sid": 822, "pt": "Mudar a dificuldade pode afetar seus Troféus.  Continuar?"}
+{"sid": 837, "pt": "Mudar a dificuldade pode afetar suas conquistas.  Continuar?"}
+{"sid": 838, "pt": "Retomar jogo"}
+{"sid": 840, "pt": "Carregar"}
+{"sid": 841, "pt": "Sair para o Windows"}
+{"sid": 842, "pt": "menu de pausa"}
+{"sid": 845, "pt": "Excluir jogo salvo?"}
+{"sid": 846, "pt": "Sobrescrever jogo salvo?"}
+{"sid": 849, "pt": "Aplicando a alteração gráfica solicitada. Isso pode fazer BioShock 2 pausar temporariamente. Aguarde.\\r\\r"}
+{"sid": 861, "pt": "PRESSIONE UMA NOVA TECLA PARA ATRIBUIR!"}
+{"sid": 862, "pt": "conteúdo para download"}
+{"sid": 866, "pt": "STUB OPTIONS 10"}
+{"sid": 867, "pt": "Novo jogo"}
+{"sid": 868, "pt": "Carregar jogo"}
+{"sid": 869, "pt": "Sair para o Windows?\\r\\r"}
+{"sid": 870, "pt": "Sair para o multijogador?\\r\\r"}
+{"sid": 871, "pt": "Sair para o multijogador"}
+{"sid": 872, "pt": "Um jogador"}
+{"sid": 873, "pt": "Conteúdo para download"}
+{"sid": 874, "pt": "jogar conteúdo para download"}
+{"sid": 875, "pt": "Pressione <img src=Key_Delete>, <img src=Button_Y> para excluir um jogo salvo"}
+{"sid": 876, "pt": "A conta 2K que você está tentando vincular já está vinculada a outra Conta Epic. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 877, "pt": "A conta 2K que você está tentando vincular já está vinculada a outra Conta Steam. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 879, "pt": "Tem certeza de que deseja desvincular sua conta 2K? Desvincular a conta pode afetar funções do jogo e a elegibilidade para recompensas e ofertas especiais da 2K. Para mais informações, visite o Suporte 2K em support.2k.com."}
+{"sid": 880, "pt": "CONTEÚDO PARA DOWNLOAD"}
+{"sid": 882, "pt": "Manter esta resolução?  Revertendo as alterações em:"}
+{"sid": 886, "pt": "Pressione DELETE \\rpara excluir um jogo salvo"}
+{"sid": 889, "pt": "ESQUERDA/DIREITA OU CLIQUE PARA AJUSTAR"}
+{"sid": 890, "pt": "Opções\\rgráficas"}
+{"sid": 891, "pt": "STUB OPTIONS 5"}
+{"sid": 892, "pt": "Serviços de Jogos da Microsoft não encontrados"}
+{"sid": 893, "pt": "Serviços de Jogos da Microsoft desatualizados"}
+{"sid": 894, "pt": "Ferramenta de reparo dos Serviços de Jogos"}
+{"sid": 895, "pt": "Serviços de Jogos da Microsoft relataram um erro desconhecido"}
+{"sid": 896, "pt": "Serviços do Xbox da Microsoft relataram um erro desconhecido"}
+{"sid": 901, "pt": "Tônicos"}
+{"sid": 902, "pt": "Plasmídeos armazenados:"}
+{"sid": 903, "pt": "Tônicos armazenados:"}
+{"sid": 904, "pt": "LIMPAR ESPAÇO"}
+{"sid": 906, "pt": "Personalizar"}
+{"sid": 907, "pt": "Substituir"}
+{"sid": 909, "pt": "Escolher"}
+{"sid": 910, "pt": "Categoria atual:"}
+{"sid": 911, "pt": "Tônicos genéticos"}
+{"sid": 912, "pt": "Selecionar espaço"}
+{"sid": 913, "pt": "PRESSIONE <img src=Key_Space> PARA CONTINUAR"}
+{"sid": 914, "pt": "PRESSIONE <img src=Button_A> PARA CONTINUAR"}
+{"sid": 915, "pt": "Nenhum plasmídeo para usar no novo espaço."}
+{"sid": 919, "pt": "EQUIPAR"}
+{"sid": 922, "pt": "COLOCAR NO ESPAÇO"}
+{"sid": 925, "pt": "Bioshock 2"}
+{"sid": 926, "pt": "INICIAR NÍVEL"}
+{"sid": 927, "pt": "PRESSIONE <img src=Key_SPACE> PARA CONTINUAR"}
+{"sid": 928, "pt": "Você pode SALVAR o jogo no menu de PAUSA."}
+{"sid": 929, "pt": "salvando conteúdo."}
+{"sid": 930, "pt": "perséfone"}
+{"sid": 931, "pt": "salvando conteúdo"}
+{"sid": 932, "pt": "perséfone INTERNA"}
+{"sid": 933, "pt": "COVIL DE MINERVA"}
+{"sid": 934, "pt": "OPERAÇÕES"}
+{"sid": 935, "pt": "O PENSADOR"}
+{"sid": 936, "pt": "center"}
+{"sid": 937, "pt": "Rapture: 1958"}
+{"sid": 938, "pt": "DEZ ANOS DEPOIS"}
+{"sid": 939, "pt": "O Expresso Atlântico"}
+{"sid": 940, "pt": "Beco das Sereias"}
+{"sid": 941, "pt": "lamb"}
+{"sid": 942, "pt": "MANUTENÇÃO DOS TRENS do Expresso Atlântico"}
+{"sid": 945, "pt": "PRESSIONAR / \\rZOOM"}
+{"sid": 946, "pt": "Salvando conteúdo.\\nNão desligue o console."}
+{"sid": 947, "pt": "Salvando conteúdo.\\nNão desligue o sistema PlayStation®4."}
+{"sid": 948, "pt": "Salvando conteúdo.\\nNão desligue o computador."}
+{"sid": 949, "pt": "Salvando conteúdo.\\nNão desligue o console Nintendo Switch™."}
+{"sid": 1032, "pt": "Descer um andar"}
+{"sid": 1033, "pt": "Subir um andar"}
+{"sid": 1035, "pt": "Info do objetivo"}
+{"sid": 1037, "pt": "Ocultar info"}
+{"sid": 1038, "pt": "Ocultar dica"}
+{"sid": 1039, "pt": "Nenhum tônico para usar no novo espaço."}
+{"sid": 1040, "pt": "NOVO NÍVEL DE PESQUISA        ALCANÇADO!"}
+{"sid": 1043, "pt": "NOVO TÔNICO -"}
+{"sid": 1048, "pt": "NOVO ESPAÇO DE TÔNICO DESBLOQUEADO!"}
+{"sid": 1051, "pt": "Sua saúde máxima aumentou, permitindo que você aguente mais golpes antes de ser mandado a uma Câmara Vital."}
+{"sid": 1053, "pt": "Agora você carrega mais EVA no corpo, podendo usar mais plasmídeos antes de recarregar com um hipo de EVA."}
+{"sid": 1057, "pt": "TÔNICOS COLETADOS"}
+{"sid": 1093, "pt": "Ao fazer login com sua conta 2K, você liberou a seguinte skin de arma para BioShock 2:"}
+{"sid": 1095, "pt": "Ao aceitar receber da 2K e de suas afiliadas newsletters e mensagens promocionais sobre a franquia BioShock, você liberou as seguintes skins de arma para BioShock 2:"}
+{"sid": 3768, "pt": "Você pode alterar essas opções depois, na janela ''Preferências'' do jogo, se quiser."}
+{"sid": 3769, "pt": "O Unreal Engine está iniciando pela primeira vez.  Se tiver algum problema, leia as notas de versão na seção ''Programs / Unreal Tournament'' do menu ''Iniciar'' do Windows."}

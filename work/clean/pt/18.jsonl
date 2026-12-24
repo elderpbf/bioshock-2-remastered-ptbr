@@ -1,0 +1,576 @@
+{"sid": 9294, "pt": "Controle Mestre"}
+{"sid": 9295, "pt": "Novo objetivo"}
+{"sid": 9296, "pt": "Vazio"}
+{"sid": 9297, "pt": "Revistado"}
+{"sid": 9298, "pt": "Sem título"}
+{"sid": 9299, "pt": "Este lado para cima"}
+{"sid": 9301, "pt": "AGUARDE"}
+{"sid": 9302, "pt": "Rapture Tribune"}
+{"sid": 9303, "pt": "Fogel e Filhos"}
+{"sid": 9304, "pt": "Armas"}
+{"sid": 9305, "pt": "Lançador químico"}
+{"sid": 9306, "pt": "Puxe e segure o gatilho direito para atirar."}
+{"sid": 9307, "pt": "\\nEsguicha um jato de produtos químicos a curta distância."}
+{"sid": 9308, "pt": "\\nMunição básica (napalm): dano de calor moderado, com chance de incendiar o oponente."}
+{"sid": 9309, "pt": "\\nMunição avançada (nitrogênio líquido): dano de frio moderado, com chance de congelar o oponente."}
+{"sid": 9310, "pt": "\\nMunição criável (gel elétrico): dano elétrico moderado, com chance de dar choque no oponente."}
+{"sid": 9311, "pt": "Besta"}
+{"sid": 9312, "pt": "Puxe o gatilho direito para atirar."}
+{"sid": 9313, "pt": "\\nDispara virotes de besta de alta precisão. Sua precisão e o bônus maior de tiro na cabeça fazem dela uma excelente arma de atirador."}
+{"sid": 9314, "pt": "\\nMunição básica (virote padrão): dano perfurante alto."}
+{"sid": 9315, "pt": "\\nMunição avançada (virote incendiário): dano de calor alto."}
+{"sid": 9316, "pt": "\\nMunição criável (virote-armadilha): cria um fio elétrico que, ao ser acionado, causa dano elétrico alto."}
+{"sid": 9317, "pt": "Munição"}
+{"sid": 9318, "pt": "Filme"}
+{"sid": 9319, "pt": "O filme é "}
+{"sid": 9320, "pt": " para a sua Câmera de Pesquisa. Cada unidade de filme permite tirar uma foto de pesquisa."}
+{"sid": 9321, "pt": "Pressione <mapping=fire> para disparar a arma atual. Isso também recarrega a arma automaticamente se ela estiver vazia e você tiver mais munição do tipo atual."}
+{"sid": 9322, "pt": "Inimigos"}
+{"sid": 9323, "pt": "Enxertado Nitro"}
+{"sid": 9324, "pt": "Os enxertados nitro têm esse nome por causa das granadas que usam em combate. Alguns usam granadas de fragmentação comuns, outros granadas incendiárias."}
+{"sid": 9326, "pt": " é o termo para os habitantes de Rapture que perderam a humanidade por usar plasmídeos demais."}
+{"sid": 9327, "pt": "Cartucho explosivo"}
+{"sid": 9328, "pt": "O cartucho explosivo é a munição criável da espingarda."}
+{"sid": 9329, "pt": "\\nEste poderoso cartucho de chumbo explode ao contato com o alvo, causando dano extra a todos os alvos e às vezes incendiando-os."}
+{"sid": 9330, "pt": "Pistola"}
+{"sid": 9331, "pt": "\\nMunição básica (calibre .38): dano perfurante moderado."}
+{"sid": 9332, "pt": "\\nMunição avançada (calibre .38 perfurante): dano antiblindagem moderado."}
+{"sid": 9333, "pt": "\\nMunição criável (calibre .38 antipessoal): dano antipessoal moderado."}
+{"sid": 9334, "pt": "Virote-armadilha"}
+{"sid": 9335, "pt": "Os virotes-armadilha são a munição criável da besta."}
+{"sid": 9336, "pt": "\\nEsses virotes engenhosos disparam um fio-armadilha eletrificado quando cravados em uma parede."}
+{"sid": 9337, "pt": "Chave inglesa"}
+{"sid": 9338, "pt": "Puxe o gatilho direito para golpear."}
+{"sid": 9339, "pt": "\\nCausa dano contundente baixo."}
+{"sid": 9340, "pt": "\\nCausa dano extra se o alvo estiver atordoado por eletricidade."}
+{"sid": 9341, "pt": "Bloqueio de quarentena"}
+{"sid": 9342, "pt": "Distribuidor de ferramentas"}
+{"sid": 9343, "pt": "USAR"}
+{"sid": 9344, "pt": "Controle da porta"}
+{"sid": 9345, "pt": "CHAMAR ELEVADOR"}
+{"sid": 9346, "pt": "Bot aspirador"}
+{"sid": 9347, "pt": "indeterminado"}
+{"sid": 9348, "pt": "Pegue a ferramenta de coletar ADÃO"}
+{"sid": 9349, "pt": "Para derrotar Fontaine, você precisará da ferramenta de coletar ADÃO que a Irmãzinha deixou para você. Pegue-a."}
+{"sid": 9350, "pt": "Concluído"}
+{"sid": 9351, "pt": "Ponta Prometeu"}
+{"sid": 9352, "pt": "Objetivo concluído"}
+{"sid": 9353, "pt": "Você não pode sair enquanto houver um alarme de segurança ativo."}
+{"sid": 9354, "pt": "Máquina de venda quebrada"}
+{"sid": 9355, "pt": "Mesa"}
+{"sid": 9356, "pt": "Console de controle"}
+{"sid": 319, "pt": "O Sinclair Deluxe"}
+{"sid": 5450, "pt": "Controle Mestre"}
+{"sid": 5451, "pt": "APREENDIDO"}
+{"sid": 5452, "pt": "APREENDIDO pelas Indústrias Ryan"}
+{"sid": 5453, "pt": "Anúncio do plasmídeo de teleporte"}
+{"sid": 5454, "pt": "Anúncio da Futurísticos Fontaine"}
+{"sid": 5455, "pt": "Gás Oxy Fill"}
+{"sid": 5456, "pt": " Anúncio da Futurísticos Fontaine"}
+{"sid": 5457, "pt": "Anúncio do plasmídeo de teleporte"}
+{"sid": 5458, "pt": "MENTIROSO!"}
+{"sid": 5459, "pt": "PUTA!"}
+{"sid": 5460, "pt": "A Família Fontaine"}
+{"sid": 5461, "pt": "Escritório de Frank Fontaine"}
+{"sid": 5462, "pt": "Visitantes devem se registrar"}
+{"sid": 5463, "pt": "Por aqui para o show"}
+{"sid": 5464, "pt": "3º andar Finanças \\n 2º andar Marketing/Adm. \\n 1º andar Showroom/Laboratório"}
+{"sid": 5465, "pt": "Administração de marketing"}
+{"sid": 5466, "pt": "Para o showroom de plasmídeos"}
+{"sid": 5467, "pt": "Para o laboratório de plasmídeos"}
+{"sid": 5468, "pt": "Saída"}
+{"sid": 5469, "pt": "Descarte de resíduos"}
+{"sid": 5470, "pt": "Bem-vindo de volta, Delta"}
+{"sid": 5471, "pt": "Me ajude, por favor 5254"}
+{"sid": 5472, "pt": "Eu TENHO que deixar você ir!"}
+{"sid": 5473, "pt": "Você está demitido!"}
+{"sid": 5474, "pt": "Demitido"}
+{"sid": 5475, "pt": "Peep Show"}
+{"sid": 5476, "pt": "Candidata a coletora"}
+{"sid": 5477, "pt": "Candidato a protetor"}
+{"sid": 5478, "pt": "Celas de detenção"}
+{"sid": 5479, "pt": "Câmara de pacificação"}
+{"sid": 5480, "pt": "Achados da autópsia do Sujeito 1"}
+{"sid": 5481, "pt": "Datas de lançamento dos plasmídeos"}
+{"sid": 5482, "pt": "Cronograma"}
+{"sid": 5483, "pt": "Cronograma de indução da Série Alfa"}
+{"sid": 5484, "pt": "INDUÇÃO DE \\n CANDIDATOS DA \\n SÉRIE ALFA"}
+{"sid": 5485, "pt": "QUARENTA E CINCO"}
+{"sid": 5486, "pt": "CUIDADO! \\n Produtos químicos perigosos"}
+{"sid": 5487, "pt": "Vista roupa de proteção antes de entrar"}
+{"sid": 5488, "pt": "TODOS OS FUNCIONÁRIOS \\n DEVEM LAVAR \\n AS MÃOS"}
+{"sid": 5489, "pt": "Contenção de espécimes"}
+{"sid": 5490, "pt": "Observação de sujeitos"}
+{"sid": 5491, "pt": "Sala de vigilância"}
+{"sid": 5492, "pt": "UM"}
+{"sid": 5493, "pt": "DOIS"}
+{"sid": 5494, "pt": "TRÊS"}
+{"sid": 5495, "pt": "QUATRO"}
+{"sid": 5496, "pt": "QUARENTA E DOIS"}
+{"sid": 5497, "pt": "QUARENTA E TRÊS"}
+{"sid": 5498, "pt": "QUARENTA E QUATRO"}
+{"sid": 5499, "pt": "Deixe as peças de roupa nas caixas"}
+{"sid": 5500, "pt": "CONTROLE MESTRE"}
+{"sid": 5501, "pt": "Incinerar"}
+{"sid": 5502, "pt": "Autoridade de Transportes de Rapture"}
+{"sid": 5503, "pt": "Vamos RENASCER no útero frio do OCEANO"}
+{"sid": 5613, "pt": "Palco de demonstração"}
+{"sid": 5614, "pt": "Programação"}
+{"sid": 5615, "pt": "Oficinas"}
+{"sid": 5616, "pt": "O Café Deluxe"}
+{"sid": 5617, "pt": "REALOCANDO RECURSO: SUJEITO SIGMA. DESTINO: COVIL DE MINERVA"}
+{"sid": 5618, "pt": "Passagem da Apollo Airways"}
+{"sid": 5619, "pt": "PROCESSANDO PROTOCOLO DE SAÍDA DE RAPTURE"}
+{"sid": 5620, "pt": "RECEBENDO TRANSMISSÃO: DRA. BRIGID TENENBAUM"}
+{"sid": 5621, "pt": "Charles Porter:\\\\nConsidere se juntar à minha equipe. O movimento nazista precisa ser contido.\\\\n- Alan Turing"}
+{"sid": 5622, "pt": "Convite de casamento de Charles Milton e Pearl Porter"}
+{"sid": 5623, "pt": "Depois do teatro, venha à Sala Limbo. Atrações ao vivo toda noite! Sem couvert.  ANÚNCIO"}
+{"sid": 5624, "pt": "Mural da Robótica McClendon"}
+{"sid": 5625, "pt": "Covil de Minerva - Centro de tecnologia de Rapture"}
+{"sid": 5626, "pt": "Arquivos Air-Tite"}
+{"sid": 5627, "pt": "Eclusa"}
+{"sid": 5628, "pt": "Chef Automático"}
+{"sid": 5629, "pt": "Babá Eletrônica"}
+{"sid": 5630, "pt": "Sala de reuniões"}
+{"sid": 5631, "pt": "Sala de cabos"}
+{"sid": 5632, "pt": "Cabine de controle"}
+{"sid": 5633, "pt": "Impressora de controle"}
+{"sid": 5634, "pt": "Acesso ao núcleo"}
+{"sid": 5635, "pt": "Escritórios corporativos"}
+{"sid": 5636, "pt": "Somente funcionários"}
+{"sid": 5637, "pt": "Ala executiva"}
+{"sid": 5638, "pt": "Lounge"}
+{"sid": 5639, "pt": "Manutenção"}
+{"sid": 5640, "pt": "Novas contas"}
+{"sid": 5641, "pt": "Gerente de operações"}
+{"sid": 5642, "pt": "Recepção"}
+{"sid": 5643, "pt": "Banheiros"}
+{"sid": 5644, "pt": "Oficinas de robótica"}
+{"sid": 5645, "pt": "Depósito"}
+{"sid": 5646, "pt": "Projeto de sistemas"}
+{"sid": 5647, "pt": "Manutenção de turbinas"}
+{"sid": 5648, "pt": "Turbina"}
+{"sid": 5649, "pt": "Controle de ventilação"}
+{"sid": 5650, "pt": "Depósito"}
+{"sid": 5651, "pt": "Anúncio da Computação Central de Rapture"}
+{"sid": 5652, "pt": "O PENSADOR SABE"}
+{"sid": 5653, "pt": "PROPRIEDADE DE REED WAHL"}
+{"sid": 5654, "pt": "Anúncio dos Arquivos Air-Tite"}
+{"sid": 5655, "pt": "Caro Sr. Porter:\\\\nSoube da morte de sua esposa, Pearl. Envio-lhe por meio desta meus sinceros pêsames por sua grande perda.\\\\nCordialmente,\\\\nPrimeiro-Ministro Winston S. Churchill"}
+{"sid": 5656, "pt": "Anúncio de bots da Robótica McClendon"}
+{"sid": 5657, "pt": "Anúncio de computadores domésticos da Robótica McClendon"}
+{"sid": 5658, "pt": "Anúncio de aspiradores da Robótica McClendon"}
+{"sid": 5659, "pt": "Anúncio do Covil de Minerva"}
+{"sid": 5660, "pt": "Overdrive"}
+{"sid": 5661, "pt": "Diploma de matemática de Porter"}
+{"sid": 5662, "pt": "Adão"}
+{"sid": 5663, "pt": "NÃO ENTRE"}
+{"sid": 5664, "pt": "NÃO ENTRE, PORTER"}
+{"sid": 5665, "pt": "TRAIDOR"}
+{"sid": 5666, "pt": "Mentiras"}
+{"sid": 5667, "pt": "MEU"}
+{"sid": 5668, "pt": "PAPAI conhece o DR. GILBERT"}
+{"sid": 5669, "pt": "PAPAI conhece a TIA GRACIE"}
+{"sid": 5670, "pt": "PAPAI conhece o TIO STANLEY"}
+{"sid": 5671, "pt": "Anjo"}
+{"sid": 5672, "pt": "esconderijo"}
+{"sid": 5673, "pt": "O papai é o melhor"}
+{"sid": 5674, "pt": "Sempre segura com o papai"}
+{"sid": 5675, "pt": "Fique sempre perto de um amigo"}
+{"sid": 5676, "pt": "Todo dia é dia do papai"}
+{"sid": 5677, "pt": "O papai é TÃO FORTE"}
+{"sid": 5678, "pt": "Toda boa menina coleta"}
+{"sid": 5679, "pt": "Área de quarentena"}
+{"sid": 5680, "pt": "Ingressos"}
+{"sid": 5681, "pt": "Em cartaz: Jornada à Superfície"}
+{"sid": 5682, "pt": "Visite o museu"}
+{"sid": 5683, "pt": "Expresso Atlântico"}
+{"sid": 5684, "pt": "Salão El Dorado"}
+{"sid": 5685, "pt": "Salão do Futuro"}
+{"sid": 5686, "pt": "Jornada à Superfície "}
+{"sid": 5688, "pt": "Museu Memorial"}
+{"sid": 5689, "pt": "Saguão do metrô"}
+{"sid": 5690, "pt": "Burocracia"}
+{"sid": 5691, "pt": "Coerção"}
+{"sid": 5692, "pt": "Tribunal"}
+{"sid": 5693, "pt": "Toque de recolher"}
+{"sid": 5694, "pt": "Doença"}
+{"sid": 5695, "pt": "Leis"}
+{"sid": 5696, "pt": "Entrada \\n de manutenção\\n  Somente funcionários "}
+{"sid": 5697, "pt": "Opressão"}
+{"sid": 5698, "pt": "Decreto "}
+{"sid": 5699, "pt": "Sanções"}
+{"sid": 5700, "pt": "Tumulto"}
+{"sid": 5701, "pt": "Pop ''n'' Gum"}
+{"sid": 5702, "pt": "Feliz aniversário"}
+{"sid": 5703, "pt": "Caixa de pechinchas $.25"}
+{"sid": 5704, "pt": "Evolua hoje"}
+{"sid": 5705, "pt": "Lar, doce lar"}
+{"sid": 5706, "pt": "Manutenção do brinquedo: somente funcionários "}
+{"sid": 5707, "pt": "Por aqui "}
+{"sid": 5708, "pt": "Contramão"}
+{"sid": 5709, "pt": "Autoridade S.A."}
+{"sid": 5710, "pt": "Departamento de censura"}
+{"sid": 5711, "pt": "Conformidade & Cia."}
+{"sid": 5712, "pt": "Fuja para Rapture"}
+{"sid": 5713, "pt": "Escritório de Tarifas "}
+{"sid": 5714, "pt": "Esquina do Caos"}
+{"sid": 5715, "pt": "Av. do Colapso "}
+{"sid": 5716, "pt": "Bulevar da Perseguição"}
+{"sid": 5717, "pt": "Travessa do Serviço Social"}
+{"sid": 5718, "pt": "Interesses Especiais"}
+{"sid": 5719, "pt": "Av. dos Impostos"}
+{"sid": 5720, "pt": "Rua da Guerra"}
+{"sid": 5721, "pt": "Rua da Assistência Social"}
+{"sid": 5722, "pt": "Por aqui para a Cozinha do Amanhã"}
+{"sid": 5723, "pt": "Mapa das Diversões Ryan"}
+{"sid": 5724, "pt": "Escolha seu plasmídeo e evolua!"}
+{"sid": 5725, "pt": "Indústrias Ryan"}
+{"sid": 5726, "pt": "Segurança é responsabilidade de todos!"}
+{"sid": 5727, "pt": "Cuidado! Maquinário perigoso"}
+{"sid": 5728, "pt": "Cuidado! Sistemas de alarme de Rapture!"}
+{"sid": 5729, "pt": "A Bíblia Sagrada"}
+{"sid": 5730, "pt": "Lotz e Filhos"}
+{"sid": 5731, "pt": "Fechado"}
+{"sid": 5734, "pt": "Coquetel"}
+{"sid": 5735, "pt": "Coleção Cohen: belas-artes"}
+{"sid": 5736, "pt": "Teatro Tritão"}
+{"sid": 5737, "pt": "Gala de inauguração do Parque Dionísio"}
+{"sid": 5738, "pt": "Jardim de Lamb"}
+{"sid": 5739, "pt": "A perseguição: loucura de Dionísio"}
+{"sid": 5740, "pt": "Belas-artes Imago"}
+{"sid": 5741, "pt": "Jeremy esteve aqui!"}
+{"sid": 5742, "pt": "Estação do Expresso Atlântico"}
+{"sid": 5743, "pt": "O Carrossel"}
+{"sid": 5744, "pt": "Coleção Cohen"}
+{"sid": 5745, "pt": "O Calçadão"}
+{"sid": 5746, "pt": "Galeria Imago"}
+{"sid": 5747, "pt": "Galeria J. Fischer"}
+{"sid": 5748, "pt": "Piano Bar"}
+{"sid": 5749, "pt": "Cabine de Projeção"}
+{"sid": 5750, "pt": "Teatro"}
+{"sid": 5751, "pt": "Para os trens"}
+{"sid": 5752, "pt": "Galeria J. Fischer "}
+{"sid": 5753, "pt": "O Piano Bar"}
+{"sid": 5754, "pt": "Teatro Tritão"}
+{"sid": 5755, "pt": "Teatros Tritão: os melhores filmes de Rapture"}
+{"sid": 5756, "pt": "status dos dutos das coletoras"}
+{"sid": 5757, "pt": "Anúncio do gravador de voz pessoal ACCU-VOX"}
+{"sid": 5758, "pt": "Frutas de Arcádia: nada mais doce"}
+{"sid": 5759, "pt": "Anúncio da aspirina de ação rápida PAINDRAIN"}
+{"sid": 5760, "pt": "Anúncio do Expresso Atlântico"}
+{"sid": 5761, "pt": "Nossos trens chegam na hora quando VOCÊ chega na hora!"}
+{"sid": 5762, "pt": "A beleza de Arcádia"}
+{"sid": 5763, "pt": "Anúncio do filme O Sonho Negro"}
+{"sid": 5764, "pt": "Anúncio do uísque Pink Elephant"}
+{"sid": 5765, "pt": "Parque Dionísio: ENLOUQUEÇA!"}
+{"sid": 5766, "pt": "Anúncio dos charutos Blasich"}
+{"sid": 5767, "pt": "Anúncio da Haas Classy Clothes"}
+{"sid": 5768, "pt": "Com mais gás você é capaz!"}
+{"sid": 5769, "pt": "Talentoso? Popular? Cheio de energia? Inteligente?"}
+{"sid": 5770, "pt": "A Dentista Dândi tem a cura para o que aflige você!"}
+{"sid": 5771, "pt": "Anúncio dos Mexilhões Gordos"}
+{"sid": 5772, "pt": "Precisa de grana? Doe sangue! Nas Clínicas Fontaine"}
+{"sid": 5773, "pt": " Anúncio da impermeabilização NEVR-WET"}
+{"sid": 5774, "pt": "Anúncio do Salão El Dorado"}
+{"sid": 5775, "pt": "''Ligue-se'' com o Raio Elétrico! Anúncio de plasmídeo"}
+{"sid": 5776, "pt": "Encha o tanque de EVA!"}
+{"sid": 5777, "pt": "Anúncio das Carnes do Mar Sterner"}
+{"sid": 5778, "pt": " Anúncio dos jantares congelados Meal-Time"}
+{"sid": 5779, "pt": "Anúncio: Sala Limbo apresenta Grace Holloway"}
+{"sid": 5780, "pt": "Mastigue um hoje! Anúncio da goma Sunbeam"}
+{"sid": 5781, "pt": "Plasmídeos disponíveis! Anúncio do Salão do Futuro"}
+{"sid": 5782, "pt": "Anúncio do plasmídeo Incinerar"}
+{"sid": 5783, "pt": "Jornada à Superfície! Anúncio das Diversões Ryan"}
+{"sid": 5784, "pt": "Anúncio do Restaurante Kashmir"}
+{"sid": 5785, "pt": "Anúncio do King Pawn"}
+{"sid": 5786, "pt": "Você não está sozinho"}
+{"sid": 5787, "pt": "Rapture deixou você na fossa? Ligue para a Dra. Lamb"}
+{"sid": 5788, "pt": "Anúncio do submarino de luxo Austen Streamliner"}
+{"sid": 5789, "pt": "Anúncio do baile de máscaras de Rapture 1959"}
+{"sid": 5790, "pt": "O sabor que você lembra! Anúncio da Beef-e"}
+{"sid": 5791, "pt": "Noite das Damas toda semana! Anúncio do Bar da Sereia"}
+{"sid": 5792, "pt": "Anúncio da moda feminina Pin Money"}
+{"sid": 5793, "pt": "Anúncio dos brinquedos infláveis Greenfields"}
+{"sid": 5794, "pt": "Anúncio das gravatas de Wilson Freeman"}
+{"sid": 5795, "pt": "Guarde suas ferramentas!"}
+{"sid": 5796, "pt": "Os melhores e mais brilhantes de Rapture - 1952"}
+{"sid": 5797, "pt": "Anúncio da Farmácia Confiável"}
+{"sid": 5798, "pt": "Anúncio da Câmera de Pesquisa Genética"}
+{"sid": 5799, "pt": "Anúncio da Câmara Vital"}
+{"sid": 5800, "pt": "O que você vê adiante?"}
+{"sid": 5801, "pt": "Anúncio das batatinhas Salty's"}
+{"sid": 5802, "pt": "Anúncio do Sinclair Deluxe"}
+{"sid": 5803, "pt": "Anúncio do tônico Slim-Down!"}
+{"sid": 5804, "pt": "Um Lembrete de Rapture! Devagar, Mary!"}
+{"sid": 5805, "pt": "Anúncio do tônico antituberculose"}
+{"sid": 5806, "pt": "Anúncio do plasmídeo Telecinesia"}
+{"sid": 5807, "pt": "Anúncio do Air-Pure Deluxe"}
+{"sid": 5808, "pt": "A CÂMARA VITAL  \\n Traz você DE VOLTA à VIDA! Anúncio"}
+{"sid": 5809, "pt": "Anúncio do Clube das Mulheres"}
+{"sid": 5810, "pt": "Anúncio do Resort de Luxo Adônis"}
+{"sid": 5811, "pt": "Anúncio do spa e retiro Adônis"}
+{"sid": 5812, "pt": " Anúncio das Bonecas Nini Lyon"}
+{"sid": 5813, "pt": "Anúncio da Boutique Renata"}
+{"sid": 5814, "pt": "Anúncio do tônico genético Impulso Cerebral"}
+{"sid": 5815, "pt": "Anúncio do Café Hora do Chá"}
+{"sid": 5816, "pt": "Anúncio do leite substituto Calci-O"}
+{"sid": 5817, "pt": "Saúde e Felicidade pela GENÉTICA"}
+{"sid": 5818, "pt": "Enxerto Perfeito! Anúncio do tônico Magnetismo Animal"}
+{"sid": 5819, "pt": "Potencial ilimitado com plasmídeos"}
+{"sid": 5820, "pt": " Anúncio do tônico firmador de pele ReJuvena"}
+{"sid": 5821, "pt": " Anúncio das ferramentas de la Plante"}
+{"sid": 5822, "pt": "''Evolução em um frasco!''- Anúncio de plasmídeo"}
+{"sid": 5823, "pt": "Anúncio do plasmídeo Rajada Invernal"}
+{"sid": 5824, "pt": "Unidade e metamorfose"}
+{"sid": 5825, "pt": "Alagar/Drenar"}
+{"sid": 5826, "pt": "Jornaleiro "}
+{"sid": 5827, "pt": "Combustível"}
+{"sid": 5829, "pt": "FIQUE LONGE"}
+{"sid": 5830, "pt": "VOCÊ NÃO DEVIA TER VINDO"}
+{"sid": 5831, "pt": "A ASCENSÃO ESTÁ PRÓXIMA"}
+{"sid": 5832, "pt": "A Irmãzona está de OLHO"}
+{"sid": 5833, "pt": "O PAIZÃO CHEGOU"}
+{"sid": 5834, "pt": "UM SÓ COM ELA"}
+{"sid": 5835, "pt": "PARA SEMPRE NELA"}
+{"sid": 5836, "pt": "NÓS RENASCEMOS"}
+{"sid": 5837, "pt": "O fim de RYAN é o fim do EU"}
+{"sid": 5838, "pt": "Cada ''eu'' pelo ''NÓS''"}
+{"sid": 5839, "pt": "ENTREGUE-SE A ELA"}
+{"sid": 5840, "pt": "DEUS ESTÁ NO POVO"}
+{"sid": 5841, "pt": "IMAGO CHEGOU!"}
+{"sid": 5842, "pt": "Lamb nos guiará"}
+{"sid": 5843, "pt": "LAMB ESTÁ OBSERVANDO"}
+{"sid": 5844, "pt": "LAMB NOS GUIARÁ"}
+{"sid": 5845, "pt": "A fiLha do povo está cheganDo"}
+{"sid": 5846, "pt": "Rapture fracassou NÓS não"}
+{"sid": 5847, "pt": "Vamos RENASCER no útero frio do OCEANO"}
+{"sid": 5848, "pt": "VAMOS RENASCER NO ÚTERO FRIO DO OCEANO"}
+{"sid": 5849, "pt": "VAMOS RENASCER"}
+{"sid": 5850, "pt": "Rejeite a tirania do eu"}
+{"sid": 5851, "pt": "Nós nos lembramos do Sol!"}
+{"sid": 5852, "pt": "Ela é filha de TODOS nós!"}
+{"sid": 5853, "pt": "Ela é a NOSSA SALVAÇÃO"}
+{"sid": 5854, "pt": "Somos apenas as PEDRAS que pavimentam o CAMINHO"}
+{"sid": 5855, "pt": "A CASA DE PONTA-CABEÇA"}
+{"sid": 5856, "pt": "SOMOS TODOS FAMÍLIA"}
+{"sid": 5857, "pt": "NUNCA estamos sozinhos"}
+{"sid": 5858, "pt": "NOS ENCONTRAREMOS DE NOVO"}
+{"sid": 5859, "pt": "ELA CONHECE O CAMINHO"}
+{"sid": 5860, "pt": "Controle da porta "}
+{"sid": 5861, "pt": "Destrancada"}
+{"sid": 5862, "pt": "Suprimentos"}
+{"sid": 5863, "pt": "Pneumo"}
+{"sid": 5864, "pt": "Pátio de manutenção"}
+{"sid": 5865, "pt": "Projetos"}
+{"sid": 5866, "pt": "Escritórios de arquivo"}
+{"sid": 5867, "pt": "Somente pessoal autorizado"}
+{"sid": 5868, "pt": "Refeitório"}
+{"sid": 5869, "pt": "Controle da comporta"}
+{"sid": 5870, "pt": "Cozinha"}
+{"sid": 5871, "pt": "Linha 47 \\n Ramal Sudeste"}
+{"sid": 5872, "pt": "Cabine de segurança ferroviária"}
+{"sid": 5873, "pt": "Plataforma de reparos"}
+{"sid": 5874, "pt": "Junção 17 \\n  Pátio de reparos"}
+{"sid": 5875, "pt": "Centro de manobras"}
+{"sid": 5876, "pt": "Plataforma do trem"}
+{"sid": 5877, "pt": "Oficina"}
+{"sid": 5878, "pt": "Oficina 6B"}
+{"sid": 5879, "pt": "Anúncio do Museu de Rapture"}
+{"sid": 5880, "pt": "Controle do portão"}
+{"sid": 5881, "pt": "Horários dos trens"}
+{"sid": 5882, "pt": "Escritório do gerente"}
+{"sid": 5883, "pt": "Agência Jet Postal"}
+{"sid": 5884, "pt": "Autoridade de Transportes"}
+{"sid": 5885, "pt": "Mapa das linhas do Expresso Atlântico"}
+{"sid": 5886, "pt": "Depósito de ferramentas"}
+{"sid": 5891, "pt": "Gilbert Alexander \\n Funcionário \\n 9 out 1967"}
+{"sid": 5892, "pt": "Hop-Up Cola"}
+{"sid": 5893, "pt": "Desculpe a bagunça"}
+{"sid": 5894, "pt": "Aguarde para ser acomodado "}
+{"sid": 5895, "pt": "Quem é Atlas?"}
+{"sid": 5896, "pt": "Anúncio do gravador de voz ACCU-VOX"}
+{"sid": 5897, "pt": "Evolução em um frasco!"}
+{"sid": 5898, "pt": "Atenção! Tenham os documentos em mãos!"}
+{"sid": 5899, "pt": "Orfanato das Irmãzinhas"}
+{"sid": 5900, "pt": "Pneumo!"}
+{"sid": 5901, "pt": "Entregue num piscar de olhos!"}
+{"sid": 5902, "pt": "Rapture Open  - Patrocínio da Telecinesia"}
+{"sid": 5903, "pt": "Metrô de Rapture"}
+{"sid": 5904, "pt": "Amostra grátis!  "}
+{"sid": 5905, "pt": "Cuidado! Piso molhado!"}
+{"sid": 5906, "pt": "Bloqueio de segurança"}
+{"sid": 5907, "pt": "Boletim de hoje"}
+{"sid": 5908, "pt": "Baile de máscaras de Rapture 1959"}
+{"sid": 5909, "pt": "Aluga-se quarto"}
+{"sid": 5911, "pt": "Anúncio da Pilsner Poseidon"}
+{"sid": 5912, "pt": "Banheiro"}
+{"sid": 5913, "pt": "Cerveja Ale Ryan Club"}
+{"sid": 5914, "pt": "Escolha seu plasmídeo e evolua!"}
+{"sid": 5915, "pt": "Cerveja Wissmuller"}
+{"sid": 5916, "pt": "INTRUSO"}
+{"sid": 5917, "pt": "SEJA VIGILANTE"}
+{"sid": 5918, "pt": "ELE ESTÁ PERTO"}
+{"sid": 5919, "pt": "PROFANADOR"}
+{"sid": 5920, "pt": "ATIRE ASSIM QUE VIR"}
+{"sid": 5921, "pt": "DRA. LAMB"}
+{"sid": 5922, "pt": "Todo o meu amor, James"}
+{"sid": 5923, "pt": "Anúncio dos jantares congelados Meal-Time"}
+{"sid": 5924, "pt": "Doce Caridade"}
+{"sid": 5925, "pt": "Carrinho de comida"}
+{"sid": 5926, "pt": "A Sala Limbo"}
+{"sid": 5927, "pt": "Alga marinha"}
+{"sid": 5928, "pt": "CLÍNICA 0047"}
+{"sid": 5929, "pt": "Desculpe, estamos FECHADOS"}
+{"sid": 5931, "pt": "Mapa de fuga"}
+{"sid": 5932, "pt": "ALTA SEGURANÇA \\n AFASTE-SE"}
+{"sid": 5933, "pt": "VAMOS RENASCER NO ÚTERO DO OCEANO!"}
+{"sid": 5934, "pt": "VAMOS RENASCER..."}
+{"sid": 5935, "pt": "TNT"}
+{"sid": 5936, "pt": "Indústrias Fail-Safe"}
+{"sid": 5937, "pt": "A cama ruim não deixa você dormir?"}
+{"sid": 5938, "pt": "Luzes apagadas às 20 horas"}
+{"sid": 5939, "pt": "Absolutamente NADA de brigas!"}
+{"sid": 5940, "pt": "Posto de segurança"}
+{"sid": 5941, "pt": "Cansado de esperar pelo tratamento?"}
+{"sid": 5942, "pt": "Sala de controle"}
+{"sid": 5943, "pt": "Perséfone: centro de detenção"}
+{"sid": 5944, "pt": "Pacientes: fiquem com seu instrutor"}
+{"sid": 5945, "pt": "Detenção"}
+{"sid": 5946, "pt": "Enfermaria"}
+{"sid": 5947, "pt": "Terapia"}
+{"sid": 5948, "pt": "Plataforma de atracação"}
+{"sid": 5949, "pt": " Mapa das instalações"}
+{"sid": 5950, "pt": "ELA É O CAMINHO"}
+{"sid": 5951, "pt": "Rato imundo do caralho"}
+{"sid": 5952, "pt": "ESPERE"}
+{"sid": 5953, "pt": "Plataforma de atracação principal"}
+{"sid": 5954, "pt": "Esta é uma ÁREA DE SILÊNCIO"}
+{"sid": 5955, "pt": "Perigo de incêndio!"}
+{"sid": 5956, "pt": "LAMB CONHECE O CAMINHO"}
+{"sid": 5957, "pt": "Aviso"}
+{"sid": 5958, "pt": "Aviso da lavanderia"}
+{"sid": 5959, "pt": "Balcão de registro"}
+{"sid": 5960, "pt": "Triagem de detentos"}
+{"sid": 5961, "pt": "Aviso aos detentos"}
+{"sid": 5962, "pt": "Terapia "}
+{"sid": 5963, "pt": "Túnel de atracação"}
+{"sid": 5964, "pt": "Túnel de atracação"}
+{"sid": 5965, "pt": "Bloco de celas, quadrante norte"}
+{"sid": 5966, "pt": "Bloco de celas, quadrante sul"}
+{"sid": 5967, "pt": "Lavanderia"}
+{"sid": 5968, "pt": "Chuveiros"}
+{"sid": 5969, "pt": "Solitária "}
+{"sid": 5970, "pt": "Bloco A"}
+{"sid": 5971, "pt": "Bloco B"}
+{"sid": 5972, "pt": "Bloco C"}
+{"sid": 5973, "pt": "Bloco D"}
+{"sid": 5974, "pt": "Bloco de celas, ala norte"}
+{"sid": 5975, "pt": "Solitária"}
+{"sid": 5976, "pt": "Ala de Terapia"}
+{"sid": 5977, "pt": "Ala da Enfermaria"}
+{"sid": 5978, "pt": "Cirurgia"}
+{"sid": 5980, "pt": "Ala A"}
+{"sid": 5981, "pt": "Ala B"}
+{"sid": 5982, "pt": "Torre de Segurança"}
+{"sid": 5983, "pt": "Farmácia"}
+{"sid": 5984, "pt": "Posto de detentos"}
+{"sid": 5985, "pt": "Escritórios administrativos "}
+{"sid": 5986, "pt": "Escritórios administrativos"}
+{"sid": 5987, "pt": "Terapia intensiva"}
+{"sid": 5988, "pt": "Terapia recreativa"}
+{"sid": 5989, "pt": "Posto de Segurança A"}
+{"sid": 5990, "pt": "Posto de Segurança B"}
+{"sid": 5991, "pt": "Ala Pediátrica"}
+{"sid": 5992, "pt": "Dor não é o salário de homem algum "}
+{"sid": 5993, "pt": "CUIDADO! ÁREA DE RISCO BIOLÓGICO"}
+{"sid": 5994, "pt": "Deite-se quando houver disparos"}
+{"sid": 5995, "pt": "MÁSCARA OBRIGATÓRIA além deste ponto"}
+{"sid": 5996, "pt": "Mantenha as mãos dentro do espaço pessoal"}
+{"sid": 5997, "pt": "Silêncio! Proibido falar"}
+{"sid": 5998, "pt": "Escritório da Dra. Sofia Lamb"}
+{"sid": 5999, "pt": "Frutas boas-novas"}
+{"sid": 6009, "pt": "Uma citação de Andrew Ryan"}
+{"sid": 8672, "pt": "Frutas finas \\n Chiques!"}
+{"sid": 8673, "pt": "Em promoção!"}
+{"sid": 8674, "pt": "Queijo de qualidade Richards Farm Fresh"}
+{"sid": 8675, "pt": "Distribuidor de EVA"}
+{"sid": 8676, "pt": "Desligamento de bots"}
+{"sid": 8677, "pt": "El Ammo Bandito!"}
+{"sid": 8678, "pt": "Poder para o Povo - Futurísticos Fontaine"}
+{"sid": 8679, "pt": "Anúncio da Unidade de Saúde Prime"}
+{"sid": 8680, "pt": "Anúncio da Câmara Vital"}
+{"sid": 8681, "pt": "Inventário de segurança"}
+{"sid": 8682, "pt": "Seguro! Rápido! Acessível!"}
+{"sid": 8683, "pt": "Cuidados Econômicos"}
+{"sid": 8684, "pt": "Na reserva? Encha o tanque de EVA!"}
+{"sid": 8685, "pt": "Serviços Médicos Cura-Tudo"}
+{"sid": 8686, "pt": "Anúncio do Plasmi-Quik"}
+{"sid": 8687, "pt": "Anúncio dos aprimoramentos estéticos do Dr. Steinman"}
+{"sid": 8688, "pt": "Anúncio do kit de primeiros socorros Vitastat"}
+{"sid": 8691, "pt": "venha logo para me ENCONTRAR"}
+{"sid": 8692, "pt": "para o papai"}
+{"sid": 8693, "pt": "DE ELEANOR"}
+{"sid": 8694, "pt": "Espero que ajude"}
+{"sid": 8695, "pt": "por favor, se APRESSE, papai"}
+{"sid": 8696, "pt": "Unidade e metamorfose"}
+{"sid": 8811, "pt": "Adônis"}
+{"sid": 8812, "pt": "Anúncio do Jardim de Eva"}
+{"sid": 8813, "pt": "CAIU, CAIU A BABILÔNIA"}
+{"sid": 8814, "pt": "Posto de bem-estar\\n Kit de primeiros socorros GRÁTIS!"}
+{"sid": 8815, "pt": "Registro"}
+{"sid": 8816, "pt": "Sauna"}
+{"sid": 8817, "pt": "Pátio"}
+{"sid": 8818, "pt": "Elevadores"}
+{"sid": 8819, "pt": "Saguão"}
+{"sid": 8820, "pt": "Banhos de lama"}
+{"sid": 8821, "pt": "Terapias de plasmídeo"}
+{"sid": 8822, "pt": "Salão de bronzeamento"}
+{"sid": 8823, "pt": "Sala de tratamento 1"}
+{"sid": 8824, "pt": "Sala de tratamento 2"}
+{"sid": 8825, "pt": "Piscina e spa"}
+{"sid": 8826, "pt": "Bem-vindo a Rapture \\n Sua bela cidade"}
+{"sid": 8827, "pt": "Salão de Banquetes Deméter"}
+{"sid": 8828, "pt": "CUIDADO: ALTA TENSÃO \\n Gerador da sala da piscina"}
+{"sid": 8847, "pt": "Leitura da sorte"}
+{"sid": 8848, "pt": "Epstein, o Swami"}
+{"sid": 8849, "pt": "Sander Cohen - nem precisa perguntar"}
+{"sid": 8851, "pt": "Bebidas e tabacos finos"}
+{"sid": 8853, "pt": "Funerária Finais Acessíveis"}
+{"sid": 8855, "pt": "Oh, nossa! Que show de variedades -  Toda noite"}
+{"sid": 8858, "pt": "Sir Prize - Jogos de Azar"}
+{"sid": 8859, "pt": "Charutos Habana Especial"}
+{"sid": 8860, "pt": "''Bomba 5'' Subestação de controle de bombas 1958"}
+{"sid": 8861, "pt": "''Suas vestes purgatoriais''"}
+{"sid": 8862, "pt": "''Pelo qual somos salvos''"}
+{"sid": 8863, "pt": "''A efígie do seu captor derrotado''"}
+{"sid": 8864, "pt": "Eva"}
+{"sid": 8865, "pt": "Templo do Cordeiro"}
+{"sid": 8866, "pt": "Energia Hudson"}
+{"sid": 8867, "pt": "Vinhedos de Rapture 1919, Cabernet Sauvignon"}
+{"sid": 8868, "pt": "Descrentes não são bem-vindos"}
+{"sid": 8869, "pt": "Hortifrúti do Joe"}
+{"sid": 8870, "pt": "Salão da Sereia"}
+{"sid": 8871, "pt": "Estação de Manutenção nº 570"}
+{"sid": 8872, "pt": "Farmácia Vista do Oceano"}
+{"sid": 8873, "pt": "Maçã Envenenada"}
+{"sid": 8874, "pt": "Controle de torretas"}
+{"sid": 8875, "pt": "Parque Dionísio "}
+{"sid": 8876, "pt": "Futurísticos Fontaine "}
+{"sid": 8877, "pt": "A Pérola Rosa"}
+{"sid": 8878, "pt": "Estação de manutenção"}
+{"sid": 8879, "pt": "Orfanato"}
+{"sid": 8880, "pt": "Praça Pequeno Éden"}
+{"sid": 8881, "pt": "Praça Hedonê"}
+{"sid": 8882, "pt": "Estação de Bombeamento 5"}
+{"sid": 8883, "pt": "A Pérola Rosa "}
+{"sid": 8884, "pt": "Série recombinante?"}
+{"sid": 8885, "pt": "Sala de monitoramento de segurança"}
+{"sid": 9286, "pt": "Pneumo: o sistema de correio de Rapture"}
+{"sid": 9287, "pt": "Instalação de manutenção do Expresso Atlântico"}
+{"sid": 9288, "pt": "Diagrama da ferramenta de hackear"}
+{"sid": 9289, "pt": "Jet Postal"}
+{"sid": 9290, "pt": "Soluções Sinclair \\n Rebites-armadilha"}
+{"sid": 9291, "pt": "Segurança agora: use equipamento de proteção!"}
+{"sid": 9292, "pt": "Christen Smith"}
+{"sid": 9293, "pt": "CUIDADO! Olhe onde pisa!"}

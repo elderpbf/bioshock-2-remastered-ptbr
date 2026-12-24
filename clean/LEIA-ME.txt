@@ -1,0 +1,57 @@
+BioShock 2: Legacy Edition (antigo BioShock 2 Remastered) em português do Brasil
+================================================================================
+
+Tradução de fã, gratuita, sem ligação com a 2K. Traduz legendas, menus, objetivos, diários em áudio,
+mensagens de rádio, tônicos, placas, pôsteres, jornais e o Covil de Minerva (Minerva's Den).
+
+Foi feita com o Claude a partir dos textos em inglês do próprio jogo. Umas 60 frases curtas (placas e
+objetos) não têm texto em inglês e vieram das traduções oficiais em espanhol e francês da 2K. O que é
+igual ao primeiro jogo usa a mesma tradução dele, para os nomes baterem nos dois.
+Os arquivos da tradução são só texto do jogo. O único código é o INSTALAR.bat (com o instalar.ps1),
+que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloco de Notas e conferir.
+
+Feita para a versão da Steam, já com a atualização de dezembro de 2026. Na versão da Epic não foi
+testada.
+
+O primeiro jogo também tem tradução, em https://github.com/elderpbf/bioshock-remastered-ptbr
+
+
+Duas opções
+-----------
+
+- Nomes originais: Big Daddy, Big Sister, Little Sister, Splicer...
+- Nomes traduzidos: Paizão, Irmãzona, Irmãzinha, Enxertado...
+
+O resto do texto é igual nas duas.
+
+
+Como instalar
+-------------
+
+O jeito fácil é fechar o jogo, dar dois cliques em INSTALAR.bat e escolher a opção. Ele acha o jogo na
+Steam sozinho e copia os arquivos.
+
+Para instalar na mão:
+
+1. Na Steam, clique com o botão direito em BioShock 2 > Gerenciar > Ver arquivos locais.
+   A pasta do jogo continua se chamando BioShock 2 Remastered.
+2. Abra a pasta da opção que você quer (dentro deste zip).
+3. Copie a pasta ContentBaked dela para a pasta do jogo que abriu no passo 1.
+   Quando o Windows perguntar se quer substituir os arquivos, diga que sim.
+4. Abra o jogo.
+
+Depois de instalar, no jogo, vá em Opções e ligue as legendas de diálogo e as legendas de arte
+(esta última mostra o texto das placas e dos pôsteres). Sem elas, quase nada aparece traduzido.
+
+Para voltar ao inglês, na Steam, botão direito no jogo > Propriedades > Arquivos instalados >
+Verificar integridade dos arquivos do jogo.
+
+Se a Steam atualizar o jogo, ela pode trazer o inglês de volta. É só copiar de novo.
+
+
+Aviso
+-----
+
+Tradução de fã, sem fins comerciais e sem ligação com a 2K, a Take-Two ou os desenvolvedores.
+BioShock e as marcas relacionadas pertencem aos seus donos. Para usar, é preciso ter o jogo original.
+Use por sua conta. Testei no meu PC e não me responsabilizo por nada que aconteça no seu.

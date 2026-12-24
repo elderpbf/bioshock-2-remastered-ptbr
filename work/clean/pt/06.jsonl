@@ -1,0 +1,342 @@
+{"sid": 1531, "pt": "Paizões são os poderosos guarda-costas das Irmãzinhas.  Eles vagam pelas ruas de Rapture, zelando por suas Irmãzinhas e ajudando-as a procurar ''anjos'' -- cadáveres em decomposição que contêm ADÃO valioso.  Leal e quase irracional, um Paizão só se preocupa com a segurança da sua Irmãzinha. Quando ela é ameaçada, o Paizão a defende com toda a sua força formidável."}
+{"sid": 1532, "pt": "\\nPaizões nem sempre estão com suas Irmãzinhas -- se um Paizão está sozinho, ele vai até um duto próximo e chama uma Irmãzinha para o seu lado. Atacar um Paizão que não está escoltando uma Irmãzinha não compensa muito."}
+{"sid": 1533, "pt": "\\nEmbora você mesmo seja um Paizão protótipo, os aprimoramentos dos Paizões do modelo de produção fazem deles adversários formidáveis.  Esteja pronto para lutar até a morte se enfrentar um, e prepare-se com todas as vantagens que tiver -- plasmídeos, armadilhas, perigos do ambiente e segurança -- antes de atacar. "}
+{"sid": 1535, "pt": "Você é o Sujeito Delta, um 'Paizão' protótipo criado no programa Protetor / Coletora das Indústrias Ryan. Os protótipos originais de Paizão (chamados de Série Alfa) eram mais esguios e ágeis que os modelos de produção em massa que vieram depois, e cada um era ligado a uma única Irmãzinha."}
+{"sid": 1536, "pt": "\\nVocê foi capturado depois de descobrir Rapture durante uma expedição de mergulho. Sabendo que não podiam soltá-lo de volta à superfície para revelar os segredos de Rapture, eles o ''voluntariaram'' como cobaia do programa experimental. Você foi o primeiro Paizão com vínculo de par bem-sucedido com uma 'Irmãzinha', projetado para protegê-la, e só a ela, com a própria vida."}
+{"sid": 1537, "pt": "\\nEm Rapture, você é algo completamente único..."}
+{"sid": 1539, "pt": "Minas de proximidade são uma munição alternativa para o Lança-granadas."}
+{"sid": 1542, "pt": "Pressione <Mapping=GunButtAndDash> para um ataque corpo a corpo rápido."}
+{"sid": 1543, "pt": "\\nTodas as armas de longo alcance permitem um ataque rápido de coronhada.  Coronhadas causam dano mínimo, mas são úteis quando falta munição ou você está encurralado."}
+{"sid": 1544, "pt": "\\nPressione <Mapping=GunButtAndDash> com a Broca para golpear com ela, em vez de girá-la.  Isso causa bem mais dano que uma coronhada e deve ser usado como ataque corpo a corpo reserva."}
+{"sid": 1546, "pt": "Foguetes teleguiados são uma munição alternativa para o Lança-granadas."}
+{"sid": 1549, "pt": "O rádio e a câmera embutidos no seu traje permitem que seus amigos no trem vejam através dos seus olhos e se comuniquem com você dentro de Rapture."}
+{"sid": 1551, "pt": "Apesar dos estragos da abstinência de ADÃO, os Enxertados Cabeça de Chumbo mantiveram coordenação motora fina suficiente para mirar e atirar com pistolas, espingardas e metralhadoras. Um Enxertado Cabeça de Chumbo põe a sobrevivência em primeiro lugar e corre para se abrigar durante um tiroteio. Sua pontaria mortal faz de até um único deles uma ameaça formidável."}
+{"sid": 1553, "pt": "''A equação perfeita do Pensador previu cada movimento seu, Sigma. Ele sabia que você estaria aqui, sabe onde estará depois... e sabe que você... vai... fracassar.''"}
+{"sid": 1554, "pt": "\\nO engenheiro prático ao lado do matemático idealista Porter, Reed Wahl foi cofundador da Computação Central de Rapture. Quando o brilho do negócio se apagou, ele encontrou maneiras menos éticas de lucrar com as habilidades do Pensador. "}
+{"sid": 1555, "pt": "\\nWahl assumiu o comando do Covil de Minerva na ausência de Porter. Como aconteceu com grande parte da população de Rapture, o enxerto o levou à loucura, mas a mania dele tem um foco: o Pensador. Wahl é obcecado em realizar o potencial inexplorado do computador central por meio de uma 'Equação Preditiva' capaz de prever todos os eventos futuros, com perfeição."}
+{"sid": 1558, "pt": "Você pode pesquisar inimigos e ganhar vários bônus usando a Câmera de Pesquisa."}
+{"sid": 1559, "pt": "\\nA Câmera de Pesquisa é equipada como uma arma, mas não precisa de munição."}
+{"sid": 1560, "pt": "\\nPesquisar um inimigo inicia um cronômetro.  Enquanto ele estiver ativo, enfrentar o inimigo em combate rende Pontos de pesquisa.  Técnicas de luta criativas e únicas rendem mais pontos de pesquisa; repetir as mesmas ações vai ficando cada vez menos eficaz."}
+{"sid": 1561, "pt": "\\nCada inimigo só pode ser pesquisado uma vez, então faça o máximo de pontos que puder enquanto a câmera estiver filmando. Se perder a chance, você também pode fotografar um inimigo derrotado, mas ganhará pouquíssimos pontos."}
+{"sid": 1562, "pt": "\\nPesquisar cada tipo de inimigo rende bônus diferentes -- Tônicos, aprimoramentos e muito mais! Depois de pesquisar um inimigo uma vez, veja a tela de Pesquisa no menu <Mapping=ShowHelp> para um resumo completo das recompensas que o aguardam."}
+{"sid": 1564, "pt": "Pressione <Mapping=Fire> com a Câmera de Pesquisa equipada para iniciar uma sessão de pesquisa."}
+{"sid": 1565, "pt": "\\nA Câmera de Pesquisa não precisa de munição."}
+{"sid": 1567, "pt": "Pesquisar cada tipo de inimigo rende bônus diferentes -- Tônicos, aprimoramentos e muito mais! Depois de pesquisar um inimigo uma vez, veja a tela de Pesquisa no menu <Mapping=ShowHelp> para um resumo completo das recompensas que o aguardam."}
+{"sid": 1568, "pt": "\\nTodas essas recompensas SÓ podem ser obtidas pelo Sistema de Pesquisa, então saia por aí e comece a pesquisar!"}
+{"sid": 1570, "pt": "Marcar um inimigo com a Câmera de Pesquisa é só o começo da pesquisa.  Para progredir rápido, você precisará usar uma variedade de ferramentas, técnicas e combinações em batalha."}
+{"sid": 1571, "pt": "\\nSe o progresso da pesquisa parecer lento demais, tente combinar suas habilidades.  Por exemplo, atordoar um inimigo com Raio Elétrico e depois acertá-lo com a Broca rende mais progresso do que qualquer uma das duas coisas separadamente."}
+{"sid": 1572, "pt": "\\nObserve o Medidor de pesquisa no lado esquerdo da tela durante uma sessão de pesquisa.  Sempre que ele piscar, você fez algo que rende muito progresso.  Descubra essas técnicas e use-as para avançar mais rápido rumo às recompensas da pesquisa!"}
+{"sid": 1574, "pt": "Depois que você Adota uma Irmãzinha, ela fica vinculada a você.  Você não poderá Adotar outra até decidir o destino dela."}
+{"sid": 1575, "pt": "\\nIsso pode ser feito de duas maneiras.  Sempre que a Irmãzinha estiver no chão, você pode Colhê-la.  Isso remove a valiosa lesma de ADÃO do corpo dela e rende uma grande quantidade de ADÃO, mas ela não sobrevive ao processo.  Se quiser Resgatá-la, porém, você precisa encontrar um dos Dutos espalhados pela cidade."}
+{"sid": 1576, "pt": "\\nUma Irmãzinha que já fez duas Coletas pode levar você ao Duto mais próximo.  Mantenha <Mapping=HandleReload> pressionado para pedir que ela mostre o caminho."}
+{"sid": 1577, "pt": "\\nDiante de um Duto, você terá a escolha final entre Resgatá-la, purgando-a da loucura induzida pelo ADÃO, ou Colhê-la, tomando o valioso ADÃO para si.  As Irmãzinhas não sobrevivem à colheita.  Resgatar rende bem menos ADÃO, mas as Irmãzinhas podem compensar o seu esforço."}
+{"sid": 1580, "pt": "\\nAs Câmaras Vitais funcionam automaticamente -- não é preciso ativá-las."}
+{"sid": 1581, "pt": "\\nSe você for revivido com uma Irmãzinha ao seu lado, ela estará esperando por você do lado de fora da Câmara Vital.  Lembre-se de pegá-la antes de seguir em frente!"}
+{"sid": 1582, "pt": "\\nMunição básica: Rebite -- dano perfurante moderado."}
+{"sid": 1583, "pt": "\\nMunição alternativa: Rebite pesado -- dano antiblindagem moderado.  Especialmente mortal com tiros na cabeça."}
+{"sid": 1584, "pt": "\\nMunição alternativa: Rebite-armadilha -- fica cravado onde foi disparado e atira um segundo rebite quando um inimigo se aproxima."}
+{"sid": 1586, "pt": "Arpões-foguete são uma munição alternativa para o Lança-arpões."}
+{"sid": 1587, "pt": "\\nUm arpão equipado com um explosivo temporizado que detona após pouco tempo.  O rastro do foguete também incendeia objetos próximos."}
+{"sid": 1589, "pt": "Desde a sua fundação, a manutenção de Rapture exigia mergulhadores treinados, em trajes reforçados, caminhando pelo fundo do mar para estancar vazamentos e reforçar a superestrutura da cidade. Quando o ADÃO se tornou a força motriz de Rapture e as Irmãzinhas foram criadas para recuperar o recurso inestimável dos cadáveres, os ocupantes daqueles trajes de metal foram geneticamente alterados para se tornarem os protetores irracionais e pesadões das Irmãzinhas. Nesse novo papel, essas figuras imponentes ganharam o apelido de ''Paizões''."}
+{"sid": 1590, "pt": "\\nUma vez condicionado geneticamente nos laboratórios de pesquisa de Ponta Prometeu, um Paizão tem um único propósito: vagar por Rapture em busca de uma Irmãzinha para proteger. Uma vez emparelhado com uma Irmãzinha, o Paizão a segue como um cão fiel e afasta com fúria quem se aproximar dela.  Um Paizão comum tem capacidades mentais extremamente limitadas e nenhum livre-arbítrio.  Eles existem como ''sonâmbulos'' dóceis, que só lutam até a morte se a Irmãzinha for ameaçada."}
+{"sid": 1592, "pt": "O ADÃO se tornou a mercadoria mais valiosa de Rapture tanto pelo seu imenso poder quanto pela escassez: uma vez injetado em alguém, o ADÃO permanece no corpo indefinidamente. Se o Enxertado morre, seu ADÃO morre com ele."}
+{"sid": 1593, "pt": "\\nAs Irmãzinhas são a solução para esse problema. Irmãzinhas são meninas que receberam o implante da lesma marinha produtora de ADÃO. Com a lesma implantada, elas conseguem extrair ADÃO da corrente sanguínea de um cadáver, ingeri-lo e processá-lo de volta em ADÃO utilizável."}
+{"sid": 1594, "pt": "\\nAlém dessa capacidade de processamento, a lesma de ADÃO produz constantemente uma substância semelhante a células-tronco que regenera instantaneamente qualquer dano às Irmãzinhas, seja de balas, chamas ou outros ataques. Mas, como acontece com um Enxertado qualquer, a exposição ao ADÃO também leva as Irmãzinhas à loucura total."}
+{"sid": 1595, "pt": "\\nAs Irmãzinhas têm um único propósito: procurar cadáveres com ADÃO, extrair o sangue deles e processá-lo em uma carga de ADÃO utilizável. Sentindo remorso pelo seu papel na criação delas, a Dra. Tenenbaum desenvolveu um plasmídeo que permite purificar as Irmãzinhas, revertendo os efeitos do ADÃO em seus corpos e mentes, mas destruindo a valiosa lesma de ADÃO no processo."}
+{"sid": 1596, "pt": "Um parque temático dedicado a educar as crianças de Rapture sobre os perigos do mundo da superfície. Andrew Ryan estava convencido de que as crianças nascidas em Rapture desejariam deixar a cidade ao crescer, o que, por sigilo, ele não podia permitir. Ele encarregou Carlson Fiddle, um renomado engenheiro mecânico, de projetar um parque de diversões repleto de cenas animadas fascinantes, mas aterrorizantes, retratando os horrores do mundo que Rapture deixou para trás."}
+{"sid": 1597, "pt": "\\nAs Diversões Ryan giram em torno do elaborado brinquedo temático ''Jornada à Superfície''. O Salão do Futuro já atraiu os cidadãos de Rapture com os mais novos avanços tecnológicos e genéticos. Uma loja de presentes e o restaurante Salão El Dorado completam as atrações do parque."}
+{"sid": 1599, "pt": "''Entrem bem apertadinhos, rapazes! Rapture espera por vocês!'' -- trecho de anúncio de rádio das Sardinhas Fontaine Atlantic"}
+{"sid": 1600, "pt": "\\nEssas sardinhas em lata dão uma pequena quantidade de Saúde. Como toda comida e bebida, são consumidas imediatamente ao serem pegas."}
+{"sid": 1602, "pt": "O plasmídeo Batedor 2 permite usar ataques de plasmídeo adicionais no Modo Batedor e concede a capacidade de hackear máquinas por proximidade!"}
+{"sid": 1603, "pt": "\\nPressione <Mapping=UseActiveAbility> com o Batedor equipado para entrar no Modo Batedor.  Use o Batedor para ver perigos à frente e pegar Enxertados e a Segurança de surpresa."}
+{"sid": 1604, "pt": "\\nVocê pode até usar plasmídeos enquanto está de Batedor.  O Batedor 2 permite usar três ataques de plasmídeo antes de ser forçado de volta ao seu corpo.  Como antes, você também pode voltar a qualquer momento pressionando <Mapping=ExitScout>."}
+{"sid": 1605, "pt": "\\nSeu corpo será mais difícil de detectar pelos Enxertados enquanto você usa o Batedor, mas esconda-se o melhor que puder antes de sair em reconhecimento. "}
+{"sid": 1606, "pt": "\\nO Batedor 2 também permite hackear com total segurança!  Basta se aproximar de qualquer máquina hostil no Modo Batedor e pressionar <Mapping=HackHarvestAndExitScout> para começar a hackeá-la.  Isso custa uma pequena quantidade de EVA, e falhar no hack faz você voltar ao seu corpo automaticamente."}
+{"sid": 1609, "pt": "O plasmídeo Batedor permite deixar seu corpo para trás e explorar o mundo de Rapture em segurança!"}
+{"sid": 1610, "pt": "\\nPressione <Mapping=UseActiveAbility> com o Batedor equipado para entrar no Modo Batedor. Use o Batedor para ver perigos à frente e pegar Enxertados e a Segurança de surpresa."}
+{"sid": 1611, "pt": "\\nVocê pode até usar plasmídeos enquanto está de Batedor.  No início, só é possível usar dois ataques de plasmídeo, mas aprimoramentos do Batedor permitem usar mais!"}
+{"sid": 1612, "pt": "\\nUsar dois plasmídeos forçará você de volta ao seu corpo pouco depois.  Você também pode voltar a qualquer momento pressionando <Mapping=ExitScout>."}
+{"sid": 1615, "pt": "Batedor 3 foi cortado!  Ninguém deveria ver isto."}
+{"sid": 1617, "pt": "Painéis de desligamento de bots servem para cancelar Alarmes de segurança ativos e desligar quaisquer Bots de Segurança convocados pelo alarme.  Usar um Painel de desligamento de bots é gratuito."}
+{"sid": 1618, "pt": "\\nAlarmes também podem ser cancelados hackeando com sucesso o aparelho que os disparou originalmente, seja uma Câmera de Segurança ou um hack fracassado em outra máquina."}
+{"sid": 1620, "pt": "Bots de Segurança são a força bruta do sistema de segurança.  Quando um alarme soa, eles vão ao local onde a câmera viu você pela última vez.  Você pode se esconder deles, mas as câmeras dirão onde você está se for visto de novo durante um alarme ativo."}
+{"sid": 1622, "pt": "\\nQuando inativos, os bots podem ser hackeados por proximidade pressionando <Mapping=HackHarvestAndExitScout>.  Você também pode hackeá-los a qualquer momento, à distância, usando a Ferramenta de hackear."}
+{"sid": 1623, "pt": "\\nSe hackear um Bot de Segurança com sucesso, ele será reativado e seguirá você, ajudando a combater seus inimigos. Bots de Segurança hackeados não atacam seus inimigos por conta própria, mas se juntam ao ataque contra qualquer alvo que você mesmo tenha atacado."}
+{"sid": 1624, "pt": "\\nConseguir uma seção de BÔNUS AZUL ao hackear um Bot de Segurança fará com que ele cause mais dano aos seus inimigos!"}
+{"sid": 1628, "pt": "\\nVocê pode hackear Câmeras de Segurança e fazer com que trabalhem para você, então pense duas vezes antes de destruí-las!"}
+{"sid": 1629, "pt": "\\nConseguir uma seção de BÔNUS AZUL ao hackear uma Câmera aumentará a duração do Alarme quando ela vir um Enxertado inimigo!"}
+{"sid": 1631, "pt": "O plasmídeo Comando de Segurança 2 adiciona a capacidade de convocar um bot aliado a qualquer momento, sem precisar disparar um alarme nem hackeá-lo."}
+{"sid": 1632, "pt": "\\nPressione <Mapping=UseActiveAbility> para disparar o Comando de Segurança como antes e exigir a atenção de toda a segurança de Rapture."}
+{"sid": 1633, "pt": "\\nSegure <Mapping=UseActiveAbility> por um instante para invocar automaticamente um bot aliado.  Lembre-se de que você só controla dois bots por vez, então seu companheiro mais antigo vai embora voando se você invocar um terceiro."}
+{"sid": 1634, "pt": "\\nBots convocados lutam ao seu lado até a morte.  Eles também recebem nomes específicos ao serem convocados.  Se quiser manter seus amigos vivos por mais tempo, invista no Tônico Faz-Tudo para ganhar a capacidade de consertar bots aliados."}
+{"sid": 1638, "pt": "O plasmídeo Comando de Segurança permite distrair a segurança inimiga, comandar seus próprios bots aliados e marcar inimigos como alvos para toda a Segurança de Rapture."}
+{"sid": 1639, "pt": "\\nPressione <Mapping=UseActiveAbility> para disparar o Comando de Segurança."}
+{"sid": 1640, "pt": "\\nAcertar um inimigo com o Comando de Segurança o torna alvo de toda a Segurança de Rapture, tenha você hackeado o aparelho ou não.  Isso é especialmente útil para acertar um Enxertado que passa diante de uma Câmera não hackeada, ou para mandar seus próprios bots enfrentarem um alvo de longe."}
+{"sid": 1641, "pt": "\\nO Comando de Segurança também serve para distrair elementos da segurança inimiga.  Câmeras e Torretas darão atenção ao ponto onde o Comando de Segurança caiu e ignorarão todo o resto por um curto período."}
+{"sid": 1642, "pt": "\\nPor fim, o Comando de Segurança pode ser usado para mandar seus próprios bots hackeados fazerem exatamente o que você quer.  Eles darão prioridade a qualquer alvo atingido pelo Comando de Segurança e voarão para locais distantes que você marcar com o plasmídeo.  Use o Comando de Segurança para que seus bots reconheçam o terreno e abram caminho para você!"}
+{"sid": 1645, "pt": "O plasmídeo Comando de Segurança 3 adiciona a capacidade de convocar os bots de segurança mais fortes de Rapture: o Bot de Segurança de Elite."}
+{"sid": 1646, "pt": "\\nBots convocados lutam ao seu lado até a morte, e os convocados com o Comando de Segurança 3 são substancialmente mais fortes e resistentes que qualquer bot de segurança comum.  Eles também recebem nomes específicos ao serem convocados.  Se quiser manter seus amigos vivos por mais tempo, invista no Tônico Faz-Tudo para ganhar a capacidade de consertar bots aliados."}
+{"sid": 1650, "pt": "\\nVocê também pode encerrar um Alarme hackeando com sucesso o aparelho que o disparou.  Nesse caso, porém, os bots ativos voltarão voando para casa, em vez de ficarem inativos."}
+{"sid": 1651, "pt": "\\nCâmeras podem ser destruídas com suas armas.  Ataques antiblindagem ou elétricos são os mais eficazes.  O plasmídeo Comando de Segurança também pode ser usado para distrair ou redirecionar a Segurança inimiga."}
+{"sid": 1652, "pt": "\\nVocê também pode hackear Bots de Segurança, Câmeras e Torretas, então pense duas vezes antes de destruí-los!"}
+{"sid": 1653, "pt": "\\nDispara uma ampla rajada de projéteis, mais eficaz a curta distância."}
+{"sid": 1655, "pt": "\\nMunição alternativa: Projétil maciço -- dano antipessoal moderado.  Pode atravessar vários alvos."}
+{"sid": 1656, "pt": "\\nMunição alternativa: Cartucho de fósforo -- gruda nos inimigos, deixando-os em pânico, e explode após pouco tempo."}
+{"sid": 1658, "pt": "''Quem faz negócio há tanto tempo quanto eu aprende a escolher marca lendo o sinal dos tempos.''"}
+{"sid": 1659, "pt": "\\nUm empreendedor que põe o lucro acima de tudo - ética, honestidade e até a vida dos outros. Sinclair gosta de manter discrição e explora de bom grado qualquer um para ganhar um trocado. Na época áurea de Rapture, Sinclair fundou várias instituições lucrativas por meio de uma firma chamada Soluções Sinclair, incluindo as moradias baratas do Beco dos Miseráveis e testes domésticos de plasmídeos experimentais em viciados desesperados."}
+{"sid": 1660, "pt": "\\nQuando Rapture começou a ruir ao seu redor, ele viu uma oportunidade de negócio: reunir todos os incríveis avanços científicos descobertos pelas grandes mentes da cidade, levá-los de volta à superfície e vendê-los a quem desse mais."}
+{"sid": 1661, "pt": "\\nEle precisa de você para garantir sua fuga de Rapture, para poder voltar à superfície e concluir seu plano. Diferente de Andrew Ryan, ele não acha que o altruísmo seja mau, só que não dá lucro.  Ele está ajudando você para ajudar a si mesmo."}
+{"sid": 1662, "pt": "Um foco de vícios construído sobre as ruínas do distrito original de alvenaria de Rapture. Os grandes desenhistas, projetistas e construtores de Rapture já fizeram deste lugar sua casa, expressando sua criatividade e habilidade na construção dos prédios daqui.  Com o declínio da sociedade de Rapture e o fim da expansão da cidade, a demanda por nova arquitetura secou. Os prédios outrora belos, agora abandonados, foram ocupados por bordéis, bares clandestinos e destilarias ilegais de plasmídeos."}
+{"sid": 1663, "pt": "\\nO bordel Pérola Rosa domina o Beco das Sereias. A Estação de Bombeamento 5, responsável por regular a pressão da água em toda Rapture, fica no coração do distrito. Após a morte de Andrew Ryan, o Reverendo Simon Wales construiu ali uma catedral improvisada."}
+{"sid": 1665, "pt": "''Utopia não é um lugar... mas um povo. Ela existirá no momento em que formos dignos de ocupá-la.''"}
+{"sid": 1666, "pt": "\\nSofia Lamb é ao mesmo tempo psiquiatra formada em Oxford e idealista filosófica. Foi trazida a Rapture para aconselhar a população. Sua visão de mundo foi moldada pela experiência de ajudar os sobreviventes da explosão nuclear em Hiroshima. Ela própria estava muito perto da explosão, mas sobreviveu milagrosamente, só para descobrir que todos que conhecera nos últimos anos estavam mortos."}
+{"sid": 1667, "pt": "\\nA justificativa americana para o bombardeio, o 'bem maior', era uma perversão das crenças dela. Lamb acredita que as tendências genéticas voltadas ao eu condenaram o mundo da superfície, e por isso buscou refúgio na cidade submarina de Rapture."}
+{"sid": 1668, "pt": "\\nSua intenção ao se juntar ao grande experimento de Ryan era transformar a sociedade fechada em uma sociedade esclarecida por meio da psiquiatria, e por fim abolir o sofrimento humano entre os Utopistas. Sua filha, Eleanor, foi criada isolada das outras crianças, destinada a ser uma mente de nível genial treinada para promover a filosofia de Lamb.  Uma religião clandestina começou a se formar em torno dela, nascida dos marginalizados da cidade, e Lamb tirou pleno proveito disso."}
+{"sid": 1669, "pt": "\\nMas os ideais coletivistas de Lamb entraram em conflito direto com os de Andrew Ryan, e ela desapareceu misteriosamente durante a Queda de Rapture.  Mais tarde, cruzou o caminho do Sujeito Delta, matando o amado guarda-costas de Eleanor para tirá-la dos cuidados dele."}
+{"sid": 1670, "pt": "\\nAgora que Ryan e Fontaine se foram, Lamb voltou... e parece que tem um novo plano para Rapture..."}
+{"sid": 1672, "pt": "Projétil maciço é um tipo de munição alternativa para a Espingarda."}
+{"sid": 1673, "pt": "\\nUm único cartucho maciço, esta munição é particularmente eficaz contra alvos vulneráveis a dano antipessoal e pode atravessar vários alvos."}
+{"sid": 1675, "pt": "\\nDispara arpões de grande precisão.  Essa precisão e o bônus maior de tiro na cabeça fazem dele uma excelente arma de atirador. Os arpões podem ser recuperados dos inimigos caídos."}
+{"sid": 1676, "pt": "\\nMunição básica: Arpão comum -- grande quantidade de dano perfurante."}
+{"sid": 1677, "pt": "\\nMunição alternativa: Arpão-foguete -- um arpão equipado com um explosivo temporizado que detona após pouco tempo.  O rastro do foguete também incendeia objetos próximos."}
+{"sid": 1678, "pt": "\\nMunição alternativa: Arpão-armadilha -- cria um fio elétrico que, ao ser acionado, causa grande dano elétrico."}
+{"sid": 1680, "pt": "''Enxertado'' é o termo para os lunáticos errantes de Rapture, cuja mente e corpo foram distorcidos pela manipulação genética descontrolada com a substância ADÃO. Uma vez viciado em ADÃO, um Enxertado só se preocupa em conseguir mais. Eles veem qualquer desconhecido como uma possível fonte de ADÃO, inclusive você, em seu traje de metal."}
+{"sid": 1681, "pt": "\\nEnxertados se armam com qualquer arma que encontrem, de simples porretes a pistolas e metralhadoras. Alguns moldaram o corpo em novas formas, ganhando massa muscular enorme, a capacidade de rastejar por paredes e tetos e até o poder de teleporte."}
+{"sid": 1682, "pt": "\\nUm sistema de feromônios de controle mental permite que quem controla Rapture guie os Enxertados ao ataque. Os Enxertados podem trabalhar juntos, mas não se engane: depois que os efeitos do ADÃO tomam conta, não há como argumentar com um Enxertado."}
+{"sid": 1684, "pt": "Rebites são o tipo de munição básica da Pistola de rebites."}
+{"sid": 1685, "pt": "\\nEsses Rebites causam dano perfurante moderado."}
+{"sid": 1687, "pt": "Arpões são a munição básica do Lança-arpões."}
+{"sid": 1688, "pt": "\\nEsses arpões voam certeiros mesmo a longa distância.  Podem ser recuperados dos inimigos caídos."}
+{"sid": 1690, "pt": "O plasmídeo Invocar Eleanor permite chamar sua Irmãzinha, agora crescida, para ajudar durante o combate."}
+{"sid": 1691, "pt": "\\nPressione <Mapping=UseActiveAbility> para invocar Eleanor."}
+{"sid": 1692, "pt": "\\nEleanor começa mirando qualquer inimigo que você atingir com o plasmídeo.  Depois, ela ficará ao seu lado, continuando a lutar contra quem entrar no seu caminho, enquanto durar o efeito do plasmídeo.  Enquanto ela estiver invocada, você pode mudar o alvo dela atingindo outro inimigo com o plasmídeo."}
+{"sid": 1693, "pt": "\\nO traje de Irmãzona de Eleanor e anos de ingestão de ADÃO fazem dela uma aliada poderosa, capaz de equilibrar o jogo até na situação de combate mais desesperadora."}
+{"sid": 1696, "pt": "O plasmídeo Enxame de Insetos 2 invoca um Enxame de Insetos mais agressivo, que se divide entre vários alvos e causa dano adicional."}
+{"sid": 1697, "pt": "\\nPressione <Mapping=UseActiveAbility> para invocar um Enxame de Insetos."}
+{"sid": 1698, "pt": "\\nEnxames invocados pelo Enxame de Insetos 2 se espalham entre os alvos, dividindo-se em dois para atacar vários inimigos ao mesmo tempo.  "}
+{"sid": 1701, "pt": "O plasmídeo Enxame de Insetos permite invocar um enxame de abelhas mortais que procura e ataca inimigos próximos."}
+{"sid": 1702, "pt": "\\nUm Enxame de Insetos procura automaticamente inimigos próximos e os cerca, causando dano ao longo do tempo e muitas vezes confundindo suas ações."}
+{"sid": 1703, "pt": "\\nEnxames de Insetos duram um tempo limitado.  Se o alvo do Enxame morrer, ele continua buscando novos inimigos até se dispersar."}
+{"sid": 1705, "pt": "O plasmídeo Enxame de Insetos 3 dá uma nova habilidade aos seus enxames: qualquer inimigo morto por ele se torna uma mortal Bomba de Enxame."}
+{"sid": 1706, "pt": "\\nComo no Enxame de Insetos 2, os Enxames invocados pelo Enxame de Insetos 3 se espalham entre os alvos, dividindo-se em dois para atacar vários inimigos ao mesmo tempo.  Porém, qualquer inimigo morto pelo Enxame de Insetos 3 vira uma mortal Bomba de Enxame.  Inimigos que se aproximarem desse cadáver farão surgir mais um Enxame para atacá-los."}
+{"sid": 1708, "pt": "O plasmídeo Telecinesia 2 permite arremessar objetos com força ainda maior, para causar mais dano!"}
+{"sid": 1709, "pt": "\\nSegure <Mapping=UseActiveAbility> para puxar objetos na sua direção.  Continue segurando <Mapping=UseActiveAbility> para manter o objeto.  Solte <Mapping=UseActiveAbility> para arremessá-lo com grande força!  "}
+{"sid": 1710, "pt": "\\nSoltar <Mapping=UseActiveAbility> pela metade move o objeto para a frente da sua mira, permitindo usá-lo como escudo. Você também pode largar o objeto que estiver segurando pressionando <Mapping=HandleReload> a qualquer momento."}
+{"sid": 1711, "pt": "\\nA Telecinesia pode ser usada como arma quando falta munição.  Objetos mais pesados, como uma caixa registradora, podem ser devastadores.  Os objetos que você segura podem ser coletados ou revistados, o que também é útil para alcançar itens de difícil acesso."}
+{"sid": 1715, "pt": "O plasmídeo Telecinesia permite alcançar e mover objetos com a mente!"}
+{"sid": 1716, "pt": "\\nSegure <Mapping=UseActiveAbility> para puxar objetos na sua direção.  Continue segurando <Mapping=UseActiveAbility> para manter o objeto.  Solte <Mapping=UseActiveAbility> para arremessá-lo com grande força!"}
+{"sid": 1717, "pt": "\\nSegurar <Mapping=UseActiveAbility> mantém o objeto diante da sua mira, permitindo usá-lo como escudo. Você também pode largar o objeto que estiver segurando pressionando <Mapping=HandleReload> a qualquer momento."}
+{"sid": 1721, "pt": "O plasmídeo Telecinesia 3 permite pegar inimigos menores, como Enxertados Cabeça de Chumbo e Houdini!  Os inimigos ficam à sua mercê enquanto você os segura, então use seu poder com responsabilidade."}
+{"sid": 1722, "pt": "\\nSegure <Mapping=UseActiveAbility> para puxar objetos ou inimigos na sua direção.  Mantenha <Mapping=UseActiveAbility> pressionado para segurar o objeto.  Solte <Mapping=UseActiveAbility> para arremessá-lo com grande força!  Inimigos arremessados sofrem dano considerável no impacto."}
+{"sid": 1723, "pt": "\\nSoltar <Mapping=UseActiveAbility> pela metade move o objeto para a frente da sua mira, permitindo atacar Enxertados com suas armas enquanto os segura. Você também pode largar o objeto que estiver segurando pressionando <Mapping=HandleReload> a qualquer momento."}
+{"sid": 1724, "pt": "\\nA Telecinesia pode ser usada como arma quando falta munição.  Objetos mais pesados, como caixas registradoras, podem ser devastadores.  Os objetos que você segura podem ser coletados ou revistados, o que também é útil para alcançar itens de difícil acesso.  Com o poder extra de pegar inimigos menores, a Telecinesia 3 é um dos plasmídeos mais poderosos de Rapture."}
+{"sid": 1728, "pt": "''O que faz uma coisa como eu? Eu olho genes o dia inteiro, e nunca vejo o projeto do pecado.''"}
+{"sid": 1729, "pt": "\\nA brilhante geneticista que descobriu a substância milagrosa conhecida como ''ADÃO'' dentro de uma lesma-marinha e desenvolveu o processo de implantá-la em meninas para produzir as Irmãzinhas."}
+{"sid": 1730, "pt": "\\nBrigid Tenenbaum é uma sobrevivente: outrora fria e sem emoção, escapou do Holocausto ajudando seus captores em experimentos desumanos com seus próprios companheiros de campo de prisioneiros. Prosperou em Rapture corrompendo uma geração de meninas inocentes, condenando-as a serem Irmãzinhas, e, por extensão, criando o vício em ADÃO que destruiu a cidade. "}
+{"sid": 1731, "pt": "\\nMas, com a queda de Rapture, Tenenbaum mudou de ideia e sentiu remorso pela primeira vez. Desde então, busca redenção. Há muito tempo desenvolveu um plasmídeo para curar as Irmãzinhas e trabalhou para devolvê-las à humanidade e salvá-las todas de Rapture."}
+{"sid": 1732, "pt": "\\nAgora, ela tenta deter quem quer que seja o responsável pela criação das novas que vagam por Rapture."}
+{"sid": 1734, "pt": "''Eu escolhi o impossível. Eu escolhi... Rapture. Uma cidade onde o artista não temeria o censor. Onde o cientista não seria preso a uma moralidade mesquinha. Onde os grandes não seriam contidos pelos pequenos. E com o suor do seu rosto, Rapture pode se tornar a sua cidade também.'' -- Andrew Ryan"}
+{"sid": 1735, "pt": "\\nBatizada em 5 de novembro de 1946, Rapture é uma metrópole submarina espetacular no meio do Oceano Atlântico. A cidade é fruto da mente de Andrew Ryan, um rico industrial que buscava refúgio de toda forma de regulamentação e censura governamental. Rapture foi construída para atrair as mentes mais brilhantes do mundo da superfície, dando-lhes terreno fértil para desenvolver seus projetos sem limites, e para o livre mercado florescer sem entraves."}
+{"sid": 1736, "pt": "\\nRapture é formada por muitos edifícios fincados no fundo do oceano, espalhando-se por quilômetros para rivalizar com qualquer cidade da superfície. Depois que os trens do Expresso Atlântico caíram em desuso, os cidadãos de Rapture passaram a viajar de batisfera, um sistema de minissubmarinos. O oxigênio fresco vem das fazendas de árvores do distrito de Arcádia, e o Núcleo de Hefesto fornece energia a partir de enormes fontes geotérmicas no fundo do mar."}
+{"sid": 1738, "pt": "A cidade de Rapture prosperou por alguns anos depois de fundada, até que a substância ADÃO começou a mudar seus cidadãos, gene por gene. O ADÃO se tornou a mercadoria mais valiosa da sociedade: depois de viciada, a pessoa precisava de cada vez mais só para não desmoronar."}
+{"sid": 1739, "pt": "\\nNessa época, um vigarista chamado Frank Fontaine começou a oferecer serviços sociais aos pobres e oprimidos de Rapture, contrariando os princípios de autossuficiência de Ryan. Além disso, Fontaine investiu em atividades ilícitas, como contrabandear mercadorias da superfície. Depois de vários confrontos com a Segurança de Ryan, noticiou-se a morte de Fontaine."}
+{"sid": 1740, "pt": "\\nNessa época, uma figura misteriosa chamada Atlas surgiu e mobilizou as massas para se rebelarem e derrubarem Ryan, na tentativa de tomar a cidade de Rapture para si. Entre as disputas pelo suprimento de ADÃO e a violência revolucionária dirigida a Ryan e seus seguidores, Rapture foi dilacerada por dentro. "}
+{"sid": 1741, "pt": "\\nEssas tensões explodiram em guerra civil na véspera de Ano-Novo de 1959, quando os seguidores de Atlas atacaram o Restaurante Kashmir.  Logo os combates se espalharam pelas ruas e varreram Rapture. Quando a poeira finalmente baixou, mais de um ano depois, Fontaine, Ryan e Atlas estavam todos mortos. Os corredores de Rapture, marcados pela batalha, eram povoados apenas por Enxertados errantes, vasculhando desesperadamente os escombros atrás de uma rara dose de ADÃO."}
+{"sid": 1743, "pt": "''Qual é o segredo do sucesso da Computação Central de Rapture? O dispositivo de computação mais avançado do mundo: o Pensador!'' - trecho de anúncio da Computação Central de Rapture"}
+{"sid": 1744, "pt": "\\nO Pensador é o apelido da Rede Interpretadora de Dados Operacionais de Rapture, o computador central inventado por Charles Milton Porter para processar toda a automação de Rapture."}
+{"sid": 1745, "pt": "\\nO ADÃO permite que o Pensador processe dados na velocidade do pensamento. Seu poder de cálculo é inigualável."}
+{"sid": 1747, "pt": "Rebites-armadilha são um tipo de munição alternativa para a Pistola de rebites."}
+{"sid": 1748, "pt": "\\nQuando disparados, os Rebites-armadilha se cravam em objetos e atiram um segundo rebite quando um inimigo se aproxima.  Use-os para armar ciladas para seus inimigos. Rebites-armadilha não usados podem ser recolhidos e reutilizados."}
+{"sid": 1750, "pt": "Arpões-armadilha são uma munição alternativa para o Lança-arpões."}
+{"sid": 1751, "pt": "\\nEsses arpões engenhosos disparam um fio de tropeço eletrificado quando cravados em uma parede."}
+{"sid": 1753, "pt": "Torretas de segurança são pontos de artilharia que protegem áreas de Rapture.  Elas atacam você assim que o veem, haja ou não um alarme de segurança soando."}
+{"sid": 1754, "pt": "\\nTorretas podem ser hackeadas por proximidade quando não percebem você, ou quando estão Eletrizadas ou Congeladas, pressionando <Mapping=HackHarvestAndExitScout>.  Você também pode hackeá-las a qualquer momento, à distância, usando a Ferramenta de hackear."}
+{"sid": 1755, "pt": "\\nQuando você hackeia uma torreta com sucesso, ela passa a ignorar você e a atacar seus inimigos."}
+{"sid": 1756, "pt": "\\nConseguir uma seção de BÔNUS AZUL ao hackear uma Torreta fará com que ela cause mais dano aos seus inimigos!"}
+{"sid": 1758, "pt": "''Uma delícia cremosa, fresquinha? Valeu, mãe!'' -- texto publicitário do Bolo recheado de creme"}
+{"sid": 1759, "pt": "\\nEste delicioso bolo recheado de creme dá uma pequena quantidade de Saúde.  Como toda comida e bebida, é consumido imediatamente ao ser pego."}
+{"sid": 1761, "pt": "Pressione <Mapping=UseActiveAbility> para usar seu plasmídeo atual.  Você pode usar plasmídeos e armas ao mesmo tempo."}
+{"sid": 1762, "pt": "\\nPlasmídeos aprimorados estarão disponíveis mais adiante no jogo.  Muitos têm um Disparo Carregado.  Mantenha <Mapping=UseActiveAbility> pressionado para carregar um plasmídeo."}
+{"sid": 1766, "pt": "Os Bots Aspiradores foram criados pelos engenheiros da Robótica McClendon para manter Rapture limpa. Depois que a cidade caiu em ruínas, os bots continuaram à solta, sugando itens a torto e a direito antes de entrarem em curto. Destrua Bots Aspiradores para encontrar saque valioso. "}
+{"sid": 1768, "pt": "A Máquina de venda Circo das Pechinchas oferece uma variedade de itens à venda, em geral incluindo munição, kits de primeiros socorros e hipos de EVA.  Cada máquina oferece uma seleção diferente de itens."}
+{"sid": 1769, "pt": "\\nA maioria das Máquinas de venda tem itens na parte de baixo que só ficam disponíveis se você hackear a máquina com sucesso.  Um hack bem-sucedido também reduz os preços de todas as mercadorias.  Hackear costuma ser a única maneira de conseguir os tipos mais raros de munição e suprimentos de uma máquina do Circo das Pechinchas."}
+{"sid": 1770, "pt": "\\nConseguir uma seção de BÔNUS AZUL ao hackear uma máquina do Circo das Pechinchas faz cair um item grátis no compartimento de baixo.  Pegue-o antes de seguir em frente."}
+{"sid": 1772, "pt": "''Seis por dia, e a clínica fica vazia!'' -- jingle publicitário, Vitaminas William Strong"}
+{"sid": 1773, "pt": "\\nAs vitaminas dão uma pequena quantidade de Saúde. Como toda comida e bebida, são consumidas imediatamente ao serem pegas."}
+{"sid": 1775, "pt": "''A ocasião é perfeita... para Chechnya.'' -- texto publicitário da Vodca Chechnya"}
+{"sid": 1776, "pt": "\\nUma garrafa de vodca restaura uma pequena quantidade de Saúde, mas drena uma pequena quantidade de EVA.  Como toda comida e bebida, é consumida imediatamente ao ser pega."}
+{"sid": 1778, "pt": "''Dessalinização, agora na sua própria casa! Prática, acessível. Seja um indivíduo!'' -- texto do catálogo da Mendelsen & Waits Avanços Tecnológicos"}
+{"sid": 1779, "pt": "\\nUma jarra de água potável restaura uma pequena quantidade de EVA.  Como toda comida e bebida, é consumida imediatamente ao ser pega."}
+{"sid": 1781, "pt": "As máquinas ''Poder para o Povo'' permitem aprimorar suas armas.  Cada máquina só pode ser usada UMA vez, para adquirir UM dos aprimoramentos listados.  Há menos estações do que aprimoramentos possíveis, então escolha com sabedoria!"}
+{"sid": 1782, "pt": "\\nHá três aprimoramentos para cada arma, mas você precisa instalar os dois primeiros antes que o terceiro fique disponível.  "}
+{"sid": 1783, "pt": "\\nOs aprimoramentos variam de arma para arma.  Alguns aumentam o tamanho do carregador ou o dano, enquanto outros removem limitações da própria arma.  O terceiro aprimoramento costuma ser extremamente poderoso e adiciona novas habilidades às suas armas!  Por exemplo, o terceiro aprimoramento da Broca permite refletir balas e projéteis, enquanto o terceiro da Metralhadora faz as balas ricochetearem nas superfícies e contornarem cantos."}
+{"sid": 1785, "pt": "''É um coice!'' -- texto publicitário do Uísque Old Tom"}
+{"sid": 1786, "pt": "\\nUma garrafa de uísque restaura uma pequena quantidade de Saúde, mas drena uma pequena quantidade de EVA.  Como toda comida e bebida, é consumida imediatamente ao ser pega."}
+{"sid": 1788, "pt": "''Quer o melhor? Beba Tate. Poderia ser mais simples?'' -- Dan Tate, proprietário, Vinícolas Tate"}
+{"sid": 1789, "pt": "\\nUma garrafa de Merlot restaura uma pequena quantidade de Saúde, mas drena uma pequena quantidade de EVA.  Como toda comida e bebida, é consumida imediatamente ao ser pega."}
+{"sid": 1791, "pt": "O plasmídeo Rajada Invernal 2 adiciona a capacidade de carregar uma rajada mais poderosa, que envolve os inimigos em um Bloco de gelo sólido."}
+{"sid": 1792, "pt": "\\nPressione <Mapping=UseActiveAbility> para disparar uma Rajada Invernal normal.  Mantenha <Mapping=UseActiveAbility> pressionado para carregar um Bloco de gelo e solte <Mapping=UseActiveAbility> quando estiver totalmente carregado para disparar."}
+{"sid": 1793, "pt": "\\nInimigos congelados em um Bloco de gelo ficam congelados por mais tempo e deixam Saque ao se despedaçarem, na forma de uma Caixa trancada.  Um Bloco de gelo também lança estilhaços congelantes ao se despedaçar, que congelam qualquer inimigo que atingirem."}
+{"sid": 1794, "pt": "\\nBlocos de gelo também podem ser afetados por forças físicas intensas, como a Telecinesia 2 ou Arpões-foguete."}
+{"sid": 1797, "pt": "O plasmídeo Rajada Invernal permite disparar uma rajada super-resfriada das pontas dos dedos, congelando Enxertados por completo."}
+{"sid": 1798, "pt": "\\nPressione <Mapping=UseActiveAbility> para disparar a Rajada Invernal."}
+{"sid": 1799, "pt": "\\nInimigos congelados ficam praticamente imobilizados enquanto durar o congelamento.  Também podem ser despedaçados se você causar dano suficiente antes que descongelem.  A barra de vida normal do inimigo ganha uma sobreposição congelada, mostrando quanto dano é preciso causar para despedaçá-lo."}
+{"sid": 1800, "pt": "\\nA Rajada Invernal também pode ser usada em máquinas inimigas, como Bots, Câmeras e Torretas, para reduzir a velocidade do Jogo de hack."}
+{"sid": 1803, "pt": "O plasmídeo Rajada Invernal 3 aprimora o uso básico para Bloco de gelo e permite carregar um poderoso Assalto de Gelo."}
+{"sid": 1804, "pt": "\\nPressione <Mapping=UseActiveAbility> para disparar um Bloco de gelo instantaneamente.  Como na Rajada Invernal 2, inimigos selados em um Bloco de gelo ficam congelados por mais tempo e deixam saque, agora sem precisar carregar!"}
+{"sid": 1805, "pt": "\\nMantenha <Mapping=UseActiveAbility> pressionado para carregar um Assalto de Gelo contínuo.  Enquanto <Mapping=UseActiveAbility> estiver pressionado, você dispara uma rajada contínua de estilhaços congelantes, que congelam inimigos e causam dano constante.  Cuidado: isso consome EVA a uma velocidade alarmante."}
+{"sid": 1809, "pt": "''Veja os probleminhas de hoje escorrerem pelo ralo!'' -- cartaz publicitário, Aspirina PainDrain"}
+{"sid": 1810, "pt": "\\nUma dose de aspirina restaura uma quantidade moderada de EVA. Como toda comida e bebida, é consumida imediatamente ao ser pega."}
+{"sid": 1812, "pt": "As bandagens de gaze de Rapture são tratadas com diversas substâncias que alteram genes e reparam instantaneamente o seu corpo em nível celular. Aplicar um rolo de bandagens nos ferimentos dá um modesto aumento de Saúde.  São usadas imediatamente ao serem pegas."}
+{"sid": 1814, "pt": "''Seu dia não está completo sem um gostinho de Red Ribbon'' -- texto publicitário do Conhaque Red Ribbon"}
+{"sid": 1815, "pt": "\\nUma garrafa de conhaque restaura uma pequena quantidade de Saúde, mas drena uma pequena quantidade de EVA.  Como toda comida e bebida, é consumida imediatamente ao ser pega."}
+{"sid": 1817, "pt": "''Sou homem de Nico Time, sempre fui e sempre serei. Por quê? São bons de fumar e não custam nem meio tostão.'' -- Albert Milonakis, cliente"}
+{"sid": 1819, "pt": "Cofres são recipientes trancados com segurança.  A única maneira de abri-los é hackeá-los (ou pagar para pular o hack), mas eles sempre contêm itens valiosos."}
+{"sid": 1821, "pt": "\\nConseguir uma seção de BÔNUS AZUL ao hackear um Cofre rende um pouco de Dinheiro extra ao concluir o hack."}
+{"sid": 1823, "pt": "''Faça dele a sua assinatura.'' -- texto publicitário do Uísque escocês Lacan"}
+{"sid": 1824, "pt": "\\nUma garrafa de uísque escocês restaura uma pequena quantidade de Saúde, mas drena uma pequena quantidade de EVA.  Como toda comida e bebida, é consumida imediatamente ao ser pega."}
+{"sid": 1826, "pt": "''Com mais GÁS você é CAPAZ!'' -- texto publicitário do Refrigerante Hop-Up"}
+{"sid": 1827, "pt": "\\nA descarga de cafeína de uma garrafa de refrigerante restaura uma pequena quantidade de EVA. Como toda comida e bebida, é consumida imediatamente ao ser pega."}
+{"sid": 1829, "pt": "''Então hoje eu me encontrei com o Sinclair, da 'Soluções Sinclair'.  E ele tem trabalho pra mim, né? Ele me mostra aqueles dentes Steinman de mil dólares, dizendo que esse serviço vai 'mudar a história'...''"}
+{"sid": 1830, "pt": "\\nDescrevendo-se como ''repórter de primeira'' que já trabalhou no Rapture Tribune, Stanley foi contratado por Andrew Ryan para se infiltrar na Família de Rapture, a organização de Lamb. Sua missão era achar provas das ideias coletivistas de Lamb por trás do verniz de religião privada e sabotá-la de todas as formas possíveis.  Com o tempo, passou a se envolver em táticas muito mais agressivas contra dissidentes em Rapture."}
+{"sid": 1831, "pt": "\\nMas, quando Ryan foi morto, Stanley se viu preso àquela mentira e trabalha para Lamb desde então. Agora, ele quer esconder as provas dos crimes que cometeu contra ela e recrutou o Sujeito Delta para ajudá-lo a manter seu passado enterrado."}
+{"sid": 1833, "pt": "Dutos são o meio pelo qual as Irmãzinhas viajam em segurança por Rapture sem seus Paizões."}
+{"sid": 1834, "pt": "\\nAo levar uma Irmãzinha Adotada a um Duto, você terá a escolha final entre Resgatá-la, purgando-a da loucura induzida pelo ADÃO, ou Colhê-la, tomando o valioso ADÃO para si.  As Irmãzinhas não sobrevivem à colheita.  Resgatar rende bem menos ADÃO, mas as Irmãzinhas podem compensar o seu esforço."}
+{"sid": 6010, "pt": "Adoro as crianças da terceira série da Srta. Englert, mas nossa, eu NÃO fazia ideia do que ia enfrentar ao me oferecer como acompanhante desta festa do pijama de Ano-Novo nas Diversões Ryan... Donny... Donny! Desça daí dessa exposição, e eu já disse, cuspa esse chiclete! Você vai engasgar! (Suspiro) Os pais das crianças merecem uma noite de folga para curtir o Ano-Novo, mas eu já estou no limite-- Donny! Eu JÁ DISSE--"}
+{"sid": 6011, "pt": "Educação"}
+{"sid": 6013, "pt": "NPC sistêmico"}
+{"sid": 6023, "pt": "Adeus, Dr. Alexander"}
+{"sid": 6026, "pt": "A vida depois da irmandade"}
+{"sid": 6028, "pt": "Tão vindo pra minha casa esperando um show, mas vão ver é um <b><i> número de desaparecimento</b></i> . "}
+{"sid": 6030, "pt": "Adeus a Fontaine"}
+{"sid": 6032, "pt": "Abortar o experimento"}
+{"sid": 6033, "pt": "Bem, mais um Protetor pronto e entregue. A Série Alfa... estamos em... Sigma agora. Os candidatos humanos vêm com o Sinclair. Conheço os rostos deles; testamos centenas de plasmídeos neles. Agora, é claro... eles são o produto. Eu modifico os trajes de mergulho com eletrônica simples... e o Dr. Suchong os mantém dóceis."}
+{"sid": 6034, "pt": "Em particular, porém, acho-os perturbadores. Não há procedimento observado, nem modelo; cada homem foi modificado geneticamente de um jeito diferente antes da indução. E o Ryan se pergunta por que estamos com problemas de comportamento..."}
+{"sid": 6037, "pt": "Outro"}
+{"sid": 6038, "pt": "Série Alfa: fracasso"}
+{"sid": 6039, "pt": "A Dra. Lamb é quem paga as contas por aqui agora, então tenho trabalhado num projeto especial com ela, envolvendo as Irmãzinhas. O problema é que as irmãs estão ficando mais velhas. Ao chegarem à adolescência, o condicionamento delas começa a se corromper: ficam agressivas, selvagens. E os Enxertados de Rapture se tornaram letais demais: Paizões estão caindo aos montes. Hmm... talvez um problema possa ajudar a resolver o outro..."}
+{"sid": 6040, "pt": "Problemas e soluções"}
+{"sid": 6043, "pt": "Quando Sofia me confrontou sobre a filha dela, Eleanor... foi então que percebi o que eu tinha feito... quem foi a primeira ''Irmãzinha'' oficial. A culpa foi... bem, suicídio parecia pouco. Prometi servi-la, mas ela me pediu, em vez disso, que servisse ao mundo."}
+{"sid": 6044, "pt": "A primeira Irmãzinha"}
+{"sid": 6045, "pt": "Todo mundo sabia que, apesar da prisão de Sofia Lamb, Sinclair a fazia tratar seus hóspedes mais... instáveis naquela instalação horrível dele. E eu sabia que os protetores voltavam para lá à noite. Mas, de algum modo, Lamb conquistou em silêncio o controle do Sujeito Delta, bem debaixo do nariz de todos."}
+{"sid": 6046, "pt": "Ele entrou no meu escritório um dia, trêmulo... como se lutasse contra um demônio interior. Mas então, de um rádio escondido no traje dele, ouvi a voz de Lamb. Ela disse que tinha algo a me contar... sobre a filha dela."}
+{"sid": 6049, "pt": "Protótipo"}
+{"sid": 6050, "pt": "Para controlar o programa das Irmãzinhas, Sofia as vinculou aos Paizões com uma espécie de falsa paternidade. Teve êxito onde Suchong fracassou... e ele morreu por isso. "}
+{"sid": 6051, "pt": "O Sujeito Delta era o agente perfeito... o próprio guarda-costas da menina, o primeiro Protetor vinculado com sucesso a uma Irmãzinha. Depois disso, era só questão de tempo até Sofia libertar a pequena Eleanor do pessoal de Ryan. "}
+{"sid": 6052, "pt": "Disseram-me que ele morreu durante a fuga... coitado. A menina estava bem... crises de choro, mas fora isso, intacta."}
+{"sid": 6053, "pt": "Falsa paternidade"}
+{"sid": 6054, "pt": "Depois do que fiz com a filha de Sofia, devo a ela meu silêncio e mais. Só que vidas se perderam enquanto ela avançava com o plano... pessoas com quem trabalhei. O Dr. Suchong tinha que ser eliminado, com certeza... quando ele... quando Delta se livrou dele por ordem de Lamb, foram forçados a entregar a ela o projeto inteiro das Irmãzinhas, para que continuasse mesmo em cativeiro. Os protetores também."}
+{"sid": 6055, "pt": "Ninguém mais tinha a experiência de condicioná-los."}
+{"sid": 6056, "pt": "A cartada de Lamb"}
+{"sid": 6058, "pt": "Abandonado"}
+{"sid": 6059, "pt": "O gênio de Sofia Lamb é feito de empatia, de um profundo senso moral; só consigo descrevê-la como... uma espécie de... santa secular. "}
+{"sid": 6060, "pt": "Naturalmente, Ryan a prendeu... entregou-a a Sinclair para encarcerar em algum lugar, imagino que seja o mesmo onde nossas cobaias ficam à noite. Um dia ela conseguiu entrar em contato comigo... e mudou minha vida para sempre."}
+{"sid": 6061, "pt": "Uma santa secular"}
+{"sid": 6064, "pt": "Resolvendo o X"}
+{"sid": 6066, "pt": "Utilidade esgotada"}
+{"sid": 6067, "pt": "Depois que Ryan ''nacionalizou'' esta instalação, propôs-se que as Irmãzinhas fossem treinadas para <b><i> coletar </b></i> ADÃO, mas, sinceramente, tente ensinar um sonâmbulo a trocar um pneu e veja o que acontece. Sinclair insinuou que poderia resolver o problema se entregássemos a menina a ele. Estávamos perdidos, e Ryan queria resultados, então cedemos."}
+{"sid": 6068, "pt": "Treinando os sonâmbulos"}
+{"sid": 6073, "pt": "Fonte de voluntários"}
+{"sid": 6074, "pt": "[O experimento começou. Em breve todas as mentes de Rapture coexistirão em um só hospedeiro, um só corpo. SE funcionar. Tenho minhas dúvidas.]"}
+{"sid": 6077, "pt": "A Filha do Povo"}
+{"sid": 6081, "pt": "O lugar de Gil no plano"}
+{"sid": 6085, "pt": "Um novo modelo cognitivo"}
+{"sid": 6086, "pt": "Lamb: Pergunte-se, Sr. Meltzer...é melhor ser sumariamente executado como intruso nestas terras, ou ser reunido não só à sua filha Cindy, mas também à Família de Rapture?"}
+{"sid": 6089, "pt": "A escolha de Meltzer"}
+{"sid": 6091, "pt": "De certa forma, essa coisa triste, esse... meio homem tinha <b><i> escapado do eu</b></i> . Altamente inteligente, mas desprovido do chamado ''livre-arbítrio'', com todos os seus convenientes pontos cegos."}
+{"sid": 6092, "pt": "E se ele tivesse sido instruído a defender o bem comum? E se fosse um <b><i> voluntário</b></i> ?"}
+{"sid": 6093, "pt": "Meios de controle"}
+{"sid": 6094, "pt": "Visitei... o Jardim de Eva hoje... terminou mal. Minha semente... vendida ao inimigo. O motivo da meretriz, por ora, me escapa. Mas Atlas se aproxima... e aconteça o que acontecer, <b><i> não</b></i> serei feito escravo."}
+{"sid": 6096, "pt": "Traição"}
+{"sid": 6100, "pt": "Enfim a sós"}
+{"sid": 6101, "pt": "Ainda um vencedor, Delta! A turnê nunca foi a mesma sem você! E pensar que você estava tão chapado de ADÃO que nem conseguia ficar de pé quando enfiamos você naquela fantasia! O plano de aposentadoria da Família Fontaine cai como uma luva em você, meu rapaz!"}
+{"sid": 6102, "pt": "Alex, o Grande"}
+{"sid": 6103, "pt": "Plano de aposentadoria"}
+{"sid": 6104, "pt": "Acenda as luzes"}
+{"sid": 6106, "pt": "Cobaia Alexander"}
+{"sid": 6111, "pt": "Minha senha"}
+{"sid": 6114, "pt": "Vá aos laboratórios"}
+{"sid": 6116, "pt": "Saudações"}
+{"sid": 6118, "pt": "Me mate"}
+{"sid": 6120, "pt": "Encontre plantas impregnadas de ADÃO"}
+{"sid": 6121, "pt": "Sei o que você está tramando. Está atrás do meu cargo, não é? Com o <b><i> seu </b></i> currículo? Ha! Sabe que tipo de gente escolhemos para a Série Alfa? <b><i> Criminosos</b></i> , Delta. Vão rir de você na sala da diretoria! E expulsar você da cidade!"}
+{"sid": 6122, "pt": "Criminosos, Delta"}
+{"sid": 6123, "pt": "Ora, ora, ora... droga."}
+{"sid": 6124, "pt": "Alarme desativado"}
+{"sid": 6126, "pt": "Não toque no retransmissor!"}
+{"sid": 6128, "pt": "Demitido! Demitido!"}
+{"sid": 6130, "pt": "Insubordinação!"}
+{"sid": 6131, "pt": "O preço da grandeza é alto, Delta! Esses parasitas pró-trabalhadores clamam por carona grátis, mas lhes falta vontade para dirigir..."}
+{"sid": 6132, "pt": "Parasitas"}
+{"sid": 6133, "pt": "Ha ha haaa!"}
+{"sid": 6134, "pt": "Conheça o seu lugar, Delta! Aqui quem dá as ordens sou eu, e só eu posso cancelá-las!"}
+{"sid": 6135, "pt": "Conheça o seu lugar"}
+{"sid": 6136, "pt": "Infração"}
+{"sid": 6137, "pt": "Eu <b><i> projetei</b></i> esse aparelho, Delta! Você se atrapalha com ele feito um <b><i> babuíno</b></i> apaixonado!"}
+{"sid": 6138, "pt": "Seu babuíno"}
+{"sid": 6139, "pt": "Sim, <b><i> parabéns</b></i> ... você venceu uma batalha de inteligência contra um eletrodoméstico."}
+{"sid": 6141, "pt": "Continue mexendo"}
+{"sid": 6143, "pt": "Bu!"}
+{"sid": 6144, "pt": "Seus serviços não são mais necessários, senhor! Fora! Fora! Fooooora!"}
+{"sid": 6145, "pt": "Fora daqui"}
+{"sid": 6146, "pt": "Ainda mais risadas"}
+{"sid": 6147, "pt": "Mais risadas"}
+{"sid": 6148, "pt": "Risadas"}
+{"sid": 6149, "pt": "Então você é hacker? Gostei de você! Vou deixar passar esta vez, mas não faça de novo, tá?"}
+{"sid": 6150, "pt": "Você é hacker?"}
+{"sid": 6151, "pt": "Estou muito impressionado. Porém, avisei para não fazer de novo."}
+{"sid": 6152, "pt": "Impressionante"}
+{"sid": 6153, "pt": "Diga, você já conseguiu hackear um bot de segurança enquanto ele enche sua cara de balas?"}
+{"sid": 6154, "pt": "Surpresa!"}
+{"sid": 6155, "pt": "Impressionante, mas de que adianta hackear uma câmera se eu posso simplesmente fazer isto?"}
+{"sid": 6156, "pt": "Desfazer hack"}
+{"sid": 6157, "pt": "Bom trabalho! Vai dar bom uso a essa coisa? Prove."}
+{"sid": 6158, "pt": "Torreta útil"}
+{"sid": 6159, "pt": "Ah, que pena. Não se preocupe, ainda há várias dessas por aqui."}
+{"sid": 6160, "pt": "Que pena"}
+{"sid": 6161, "pt": "Hahahahaha! Nem viu chegar!"}
+{"sid": 6162, "pt": "Torreta traiçoeira"}
+{"sid": 6163, "pt": "Ei! Ei! Ei! Ei! Eu estou te vendo, sabia?"}
+{"sid": 6164, "pt": "Seja mais furtivo"}
+{"sid": 6165, "pt": "Tente ficar nas sombras, seu idiota!"}
+{"sid": 6166, "pt": "Fique nas sombras"}
+{"sid": 6167, "pt": "Você não é do tipo furtivo, né?"}
+{"sid": 6168, "pt": "Pouco furtivo"}
+{"sid": 6169, "pt": "Isso está ficando ridículo."}
+{"sid": 6170, "pt": "Basta"}
+{"sid": 6171, "pt": "Seu desgraçado! Estou cego! Ah, espera, não estou."}
+{"sid": 6172, "pt": "Cego!"}
+{"sid": 6173, "pt": "Você é mesmo do tipo destrutivo, não é?"}
+{"sid": 6174, "pt": "Tipo destrutivo"}
+{"sid": 6175, "pt": "Assassino!"}
+{"sid": 6176, "pt": "Coitadinho. Nunca fez mal a ninguém."}
+{"sid": 6177, "pt": "Coitadinho"}
+{"sid": 6178, "pt": "Aaaaai, ei, para com isso!"}
+{"sid": 6179, "pt": "Ai!"}
+{"sid": 6180, "pt": "Tsc, tsc, tsc. Essas coisas não dão em árvore, sabia? Não que a gente consiga plantar árvores aqui embaixo..."}
+{"sid": 6181, "pt": "Tsc, tsc"}
+{"sid": 6182, "pt": "Prefiro que esteja destruído a deixar você levar!"}
+{"sid": 6183, "pt": "Hacker teimoso"}
+{"sid": 6184, "pt": "Alexandre, o Grande, foi o primeiro magnata, Delta! Unificou a Grécia em menos de dois anos! Farei o mesmo... primeiro Rapture, e depois o globo inteiro! Uma poderosa nação corporativa, labutando para dividir as ações!"}
+{"sid": 6185, "pt": "Xará"}
+{"sid": 6186, "pt": "Eu ouvi isso!"}
+{"sid": 6187, "pt": "Delta... quanto à sua demissão... talvez eu tenha sido precipitado. Gostaria de voltar aos serviços de zeladoria? Deixe o resto dos meus retransmissores de segurança intactos e esqueceremos todo o assunto, hein?"}
+{"sid": 6188, "pt": "Reconsideração"}
+{"sid": 6191, "pt": "Mais terras a conquistar"}
+{"sid": 6192, "pt": "[Onde Gil fracassou, Eleanor terá êxito]"}
+{"sid": 6194, "pt": "A vontade dele"}
+{"sid": 6195, "pt": "O sacrifício de Gilbert"}
+{"sid": 6197, "pt": "O comprimento da corrente"}
+{"sid": 6198, "pt": "E foi aqui que <i> mudaram </i> a menina, vinculando-a a <i> você</i> . A criança que ela era... morreu nesta sala."}
+{"sid": 6199, "pt": "Planos frustrados"}
+{"sid": 6200, "pt": "Você não tem direito algum sobre ela -- sua concepção foi um dos maiores pecados de Rapture -- e ainda assim persiste. <b><i> Por quê</b></i> ?"}
+{"sid": 6201, "pt": "O vínculo de par se faz sentir"}
+{"sid": 6202, "pt": "Destrua os retransmissores"}
+{"sid": 6203, "pt": "Pois bem, a boa Dra. Lamb é esperta como poucos, tá escondida em algum lugar lá embaixo. Dizem que ela deixou algum tipo de... intermediário encarregado de manter a ralé longe."}
+{"sid": 6204, "pt": "Pra chegar até Lamb, você precisa descobrir quem é."}
+{"sid": 6205, "pt": "Encontre o intermediário"}
+{"sid": 6208, "pt": "Encontre Eleanor"}
+{"sid": 6209, "pt": "Muito bem, chefe, hora de alimentar os peixes. Volte ao tanque do Alexander."}
+{"sid": 6210, "pt": "Hora de atrair Gil"}
+{"sid": 6211, "pt": "Agora é só jogar essa... comida de lesma que você coletou na máquina de alimentação ali na lateral do tanque."}
+{"sid": 6212, "pt": "Alimente Gil"}

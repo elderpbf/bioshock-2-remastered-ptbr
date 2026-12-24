@@ -1,0 +1,562 @@
+{"sid": 8011, "en": "You've Done It!", "where": "levelspecific_mda [mda_r_port_jammerget_01] friendlyname"}
+{"sid": 8012, "en": "To the Mainframe", "where": "levelspecific_mda [mda_r_port_jammerget_02] friendlyname"}
+{"sid": 8013, "en": "Righting Wrongs", "where": "levelspecific_mda [mda_r_port_letsdothis_01] friendlyname"}
+{"sid": 8014, "en": "It's been dark in the Den for a while now - there should be a lighting control panel around here somewhere...", "where": "levelspecific_mda [mda_r_port_lights_01] entry"}
+{"sid": 8015, "en": "Reset the Power Relay", "where": "levelspecific_mda [mda_r_port_lights_01a] friendlyname"}
+{"sid": 8016, "en": "Find the Power Relay", "where": "levelspecific_mda [mda_r_port_lights_02a] friendlyname"}
+{"sid": 8017, "en": "I was away from Minerva's Den for quite some time. When I came back, my staff was... like this. They are lost to the world now. You're doing them a favor.", "where": "levelspecific_mda [mda_r_port_lvlexp_01] entry"}
+{"sid": 8018, "en": "Lost to the World", "where": "levelspecific_mda [mda_r_port_lvlexp_01] friendlyname"}
+{"sid": 8019, "en": "The Lancer", "where": "levelspecific_mda [mda_r_port_lvlexp_02] friendlyname"}
+{"sid": 8020, "en": "Bring Retrieval Codes Back", "where": "levelspecific_mda [mda_r_port_lvlexp_03] friendlyname"}
+{"sid": 8021, "en": "Those little fellows go around sucking up anything and everything. Not good for much these days aside from getting underfoot.", "where": "levelspecific_mda [mda_r_port_lvlexp_04] entry"}
+{"sid": 8022, "en": "It's loss that brought me to Rapture... the loss of my wife, Pearl... all because of another man's war. The Thinker is all I've got now, and its programming is the blueprint. \\n\\nDr. Tenenbaum understands. With the machine code in hand, she and I can return to the surface... and I can continue my life's work.", "where": "levelspecific_mda [mda_r_port_motivation_01] entry"}
+{"sid": 8023, "en": "I dreamed of a computer that could think for itself... and using Rapture's technology, I made that dream reality. \\n\\nThe Thinker tackles abstract problems, analyzes them, and forms its own conclusions. New, genuine <i> thought</i> ... up out of the machine. \\n\\nI can't leave it here to rot in Rapture. You and me... we're giving The Thinker a new lease on life.", "where": "levelspecific_mda [mda_r_port_motivation_02] entry"}
+{"sid": 8024, "en": "A Thinking Computer", "where": "levelspecific_mda [mda_r_port_motivation_02] friendlyname"}
+{"sid": 8025, "en": "To the Executive Wing", "where": "levelspecific_mda [mda_r_port_myoffice_01] friendlyname"}
+{"sid": 8026, "en": "You must be Sigma. Tenenbaum said she was sending help, but I think I hit the jackpot. The name's Charles Milton Porter... just Milton's fine. Head up to my office... I have something you'll need.", "where": "levelspecific_mda [mda_r_port_portintro_01] entry"}
+{"sid": 8027, "en": "Come to My Office", "where": "levelspecific_mda [mda_r_port_portintro_01] friendlyname"}
+{"sid": 8028, "en": "Hello?", "where": "levelspecific_mda [mda_r_port_portintro_01a] friendlyname"}
+{"sid": 8029, "en": "You must be Sigma. Tenenbaum said she was sending help, but you're an Alpha Series? I think I hit the jackpot. The name's Charles Milton Porter. Before we get started, you'd better find a way to turn on the lights in here.", "where": "levelspecific_mda [mda_r_port_portintro_01c] entry"}
+{"sid": 8030, "en": "Watch your back - splicers everywhere now. I used to <b> run</b> this place - but not anymore. Head on up to my office.", "where": "levelspecific_mda [mda_r_port_portintro_02] entry"}
+{"sid": 8031, "en": "Watch Out", "where": "levelspecific_mda [mda_r_port_portintro_02] friendlyname"}
+{"sid": 8032, "en": "That was Reed Wahl. He was my partner here, once, and a close friend. But he stuck a knife in my back and took Rapture Central Computing away from me.", "where": "levelspecific_mda [mda_r_port_reedintro_01b] entry"}
+{"sid": 8033, "en": "Wahl. He was a brilliant engineer - we saw eye-to-eye, once, long ago. But the splicing made him paranoid, delusional. He'd murder us both to keep the Thinker here.", "where": "levelspecific_mda [mda_r_port_reedintro_02] entry"}
+{"sid": 8034, "en": "Wahl Wants to Keep The Thinker", "where": "levelspecific_mda [mda_r_port_reedintro_02] friendlyname"}
+{"sid": 8035, "en": "Reed Wahl in Charge", "where": "levelspecific_mda [mda_r_port_reed_01] friendlyname"}
+{"sid": 8036, "en": "Wahl's become obsessed with perfecting his ''predictive equation.'' The Thinker can do plenty, but tell the future? No... the splicing drove him mad. Wahl can rot here in Rapture for all I care. We'll make a copy of The Thinker and return to the land of the living.", "where": "levelspecific_mda [mda_r_port_reed_02] entry"}
+{"sid": 8037, "en": "No Seat for Wahl in the Bathysphere", "where": "levelspecific_mda [mda_r_port_reed_02] friendlyname"}
+{"sid": 8038, "en": "Beginning Scan", "where": "levelspecific_mda [mda_r_port_scan_01] friendlyname"}
+{"sid": 8039, "en": "Sigma! The main cooling turbine is in overdrive! The controls should be down below!", "where": "levelspecific_mda [mda_r_port_turbines_01] entry"}
+{"sid": 8040, "en": "Look Below for the Controls", "where": "levelspecific_mda [mda_r_port_turbines_01] friendlyname"}
+{"sid": 8041, "en": "That son of a bitch, Wahl. He flooded the clean chamber leading to Mainframe Access. If you can get the ventilation systems up and running, it should siphon the water back out.", "where": "levelspecific_mda [mda_r_port_unflooddir_01] entry"}
+{"sid": 8042, "en": "Get the Water Out", "where": "levelspecific_mda [mda_r_port_unflooddir_01] friendlyname"}
+{"sid": 8043, "en": "To Climate Control", "where": "levelspecific_mda [mda_r_port_unflooddir_01b] friendlyname"}
+{"sid": 8044, "en": "Back to the Mainframe", "where": "levelspecific_mda [mda_r_port_unflooddir_02] friendlyname"}
+{"sid": 8045, "en": "Leaking Coolant", "where": "levelspecific_mda [mda_r_port_unfreeze_01] friendlyname"}
+{"sid": 8046, "en": "Thaw the Ice", "where": "levelspecific_mda [mda_r_port_unfreeze_02] friendlyname"}
+{"sid": 8047, "en": "Melt the Ice", "where": "levelspecific_mda [mda_r_port_unfreeze_03] friendlyname"}
+{"sid": 8048, "en": "The Power Supply Coil is standing by. There should be a breaker switch all the way up top...", "where": "levelspecific_mda [mda_r_port_unfreeze_04] entry"}
+{"sid": 8049, "en": "Breaker Switch is On Top", "where": "levelspecific_mda [mda_r_port_unfreeze_04] friendlyname"}
+{"sid": 8050, "en": "Look Around", "where": "levelspecific_mda [mda_r_port_uphacknag_01] friendlyname"}
+{"sid": 8051, "en": "Be Careful!", "where": "levelspecific_mda [mda_r_port_voltwarnin_01] friendlyname"}
+{"sid": 8052, "en": "Welcome back, Milton...\\n\\nEnding Personality Duplication function.", "where": "levelspecific_mda [mda_r_port_welcomback_01] entry"}
+{"sid": 8053, "en": "Welcome, Milton", "where": "levelspecific_mda [mda_r_port_welcomback_02] friendlyname"}
+{"sid": 8054, "en": "Look at you, Sigma. You think that Porter is your ally... but The Thinker knows better. The Thinker... <i> knows</i> !", "where": "levelspecific_mda [mda_r_reed_attack_01] entry"}
+{"sid": 8055, "en": "The Thinker Knows", "where": "levelspecific_mda [mda_r_reed_attack_01] friendlyname"}
+{"sid": 8056, "en": "Porter's time is done, friend. And now you collude with this traitor to steal The Thinker away from me? (to self) ''Sigma...'' must be removed from the equation.", "where": "levelspecific_mda [mda_r_reed_attack_02] entry"}
+{"sid": 8057, "en": "Sigma is Troublesome", "where": "levelspecific_mda [mda_r_reed_attack_02] friendlyname"}
+{"sid": 8058, "en": "Loyal to a Traitor?", "where": "levelspecific_mda [mda_r_reed_attack_03] friendlyname"}
+{"sid": 8059, "en": "Porter worries you with Sofia Lamb's torpedoes? Hah! He fills your head with foolish visions of freedom. I can provide you more <i> immediate</i> concerns.", "where": "levelspecific_mda [mda_r_reed_attack_04] entry"}
+{"sid": 8060, "en": "Something to Worry About", "where": "levelspecific_mda [mda_r_reed_attack_04] friendlyname"}
+{"sid": 8061, "en": "Listen to This!", "where": "levelspecific_mda [mda_r_reed_attack_05] friendlyname"}
+{"sid": 8062, "en": "Only We are Left!", "where": "levelspecific_mda [mda_r_reed_attack_06] friendlyname"}
+{"sid": 8063, "en": "Come!", "where": "levelspecific_mda [mda_r_reed_bossbattle_01] friendlyname"}
+{"sid": 8064, "en": "Do What You Will", "where": "levelspecific_mda [mda_r_reed_gather_01] friendlyname"}
+{"sid": 8065, "en": "The End of the Equation", "where": "levelspecific_mda [mda_r_reed_gravget_01] friendlyname"}
+{"sid": 8066, "en": "No, Not Yet!", "where": "levelspecific_mda [mda_r_reed_hatesplr_01] friendlyname"}
+{"sid": 8067, "en": "Hah!", "where": "levelspecific_mda [mda_r_reed_hatesplr_02] friendlyname"}
+{"sid": 8068, "en": "He Takes It", "where": "levelspecific_mda [mda_r_reed_hatesplr_03] friendlyname"}
+{"sid": 8069, "en": "He Steps Forward", "where": "levelspecific_mda [mda_r_reed_hatesplr_03b] friendlyname"}
+{"sid": 8070, "en": "Good", "where": "levelspecific_mda [mda_r_reed_hatesplr_03c] friendlyname"}
+{"sid": 8071, "en": "Faster!", "where": "levelspecific_mda [mda_r_reed_hatesplr_06] friendlyname"}
+{"sid": 8072, "en": "Predictable!", "where": "levelspecific_mda [mda_r_reed_hatesplr_07] friendlyname"}
+{"sid": 8073, "en": "On Schedule", "where": "levelspecific_mda [mda_r_reed_hatesplr_08] friendlyname"}
+{"sid": 8074, "en": "Self-Fulfilment", "where": "levelspecific_mda [mda_r_reed_hatesplr_09] friendlyname"}
+{"sid": 8075, "en": "I knew it! <b><i> You</b></i> <b> are <i> Porter</b></i> . The machine deceived me! This is why its prediction ends here!<p><p>It believes you will save it! But you are not a scientist - only I have the <i> will</i> to carry on the experiment!", "where": "levelspecific_mda [mda_r_reed_idporter_01d] entry"}
+{"sid": 8076, "en": "Make yourself at home, Sigma! Soon you also will be rusting here among the<i> trash </i> - used up by Porter, and tossed on the <i> heap</i> .", "where": "levelspecific_mda [mda_r_reed_outside_01] entry"}
+{"sid": 8077, "en": "You Belong Here", "where": "levelspecific_mda [mda_r_reed_outside_01] friendlyname"}
+{"sid": 8078, "en": "Is that <b><i> you</i> </b> at last, Porter? Or some... new shadow, some dupe to pit against me? ...", "where": "levelspecific_mda [mda_r_reed_reedintro_01] entry"}
+{"sid": 8079, "en": "The Thinker's Chosen One", "where": "levelspecific_mda [mda_r_reed_reedintro_01b] friendlyname"}
+{"sid": 8080, "en": "Sigma? This is what they call you? And you think Porter is your <b><i> ally</b></i> ? <p>(laugh) A sad story. For you, the truth is ... just a new class of torture.", "where": "levelspecific_mda [mda_r_reed_taunt_01] entry"}
+{"sid": 8081, "en": "Innocent", "where": "levelspecific_mda [mda_r_reed_taunt_01] friendlyname"}
+{"sid": 8082, "en": "You Are Not Part of the Formula!", "where": "levelspecific_mda [mda_r_reed_taunt_02] friendlyname"}
+{"sid": 8083, "en": "Uncertainty?", "where": "levelspecific_mda [mda_r_reed_taunt_03] friendlyname"}
+{"sid": 8084, "en": "I read to you now from the machine's prediction. ''Sigma enters Minerva's Den. Encounters hostility.'' ''Sigma enters Wahl's chambers.'' You see? The Thinker has chosen <b><i>me!\\n</b></i>\\n<b><i> It does not care what I once did!\\n</b></i>", "where": "levelspecific_mda [mda_r_reed_taunt_05] entry"}
+{"sid": 8085, "en": "The Thinker's Forecast", "where": "levelspecific_mda [mda_r_reed_taunt_05] friendlyname"}
+{"sid": 8086, "en": "Porter thinks he can set the cosmos right? Start over? Pfah. You are the <b><i> bitch of fate</i> , </b> my friend. Only the Thinker and I can finish the equation. <p><p>The machine stays <b><i> here</b></i> !", "where": "levelspecific_mda [mda_r_reed_taunt_06] entry"}
+{"sid": 8087, "en": "Bitch of Fate", "where": "levelspecific_mda [mda_r_reed_taunt_06] friendlyname"}
+{"sid": 8088, "en": "You created the Thinker, Porter - but <b><i>I</b></i> fulfill its <b><i> potential!</b></i>\\n\\n<b><i>Again</b></i> you force my hand! I would kill the father - the father who is not worthy of the child!", "where": "levelspecific_mda [mda_r_reed_taunt_08] entry"}
+{"sid": 8089, "en": "The Child", "where": "levelspecific_mda [mda_r_reed_taunt_08] friendlyname"}
+{"sid": 8090, "en": "Hacking?", "where": "levelspecific_mda [mda_r_reed_taunt_09] friendlyname"}
+{"sid": 8091, "en": "Success?", "where": "levelspecific_mda [mda_r_reed_taunt_10] friendlyname"}
+{"sid": 8092, "en": "Foolish New Toy!", "where": "levelspecific_mda [mda_r_reed_taunt_11] friendlyname"}
+{"sid": 8093, "en": "The Thinker's perfect equation has predicted your every move, Sigma. It knew you would be here, it knows where you'll be next... and it knows that you... will... <i> fail</i> .", "where": "levelspecific_mda [mda_r_reed_taunt_12] entry"}
+{"sid": 8094, "en": "Failure", "where": "levelspecific_mda [mda_r_reed_taunt_12] friendlyname"}
+{"sid": 8095, "en": "The Thinker Awaits", "where": "levelspecific_mda [mda_r_reed_taunt_15] friendlyname"}
+{"sid": 8096, "en": "Not Yet!", "where": "levelspecific_mda [mda_r_reed_taunt_16] friendlyname"}
+{"sid": 8097, "en": "At least this will come as a surprise to <b><i>you</b></i> ...", "where": "levelspecific_mda [mda_r_reed_turbineson_01] entry"}
+{"sid": 8098, "en": "Sigh", "where": "levelspecific_mda [mda_r_reed_turbineson_01] friendlyname"}
+{"sid": 8099, "en": "Why Do You Resist?", "where": "levelspecific_mda [mda_r_reed_whoareyou_01] friendlyname"}
+{"sid": 8100, "en": "The Surface is No Place for You", "where": "levelspecific_mda [mda_r_reed_whoareyou_02] friendlyname"}
+{"sid": 8101, "en": "Is it your deep love for Porter and for Tenenbaum? Huh! You hardly know them, Sigma! You have never... even... <i> met</i> them!", "where": "levelspecific_mda [mda_r_reed_whoareyou_03] entry"}
+{"sid": 8102, "en": "Whom Do You Follow?", "where": "levelspecific_mda [mda_r_reed_whoareyou_03] friendlyname"}
+{"sid": 8103, "en": "Who Is Porter?", "where": "levelspecific_mda [mda_r_reed_whoareyou_04] friendlyname"}
+{"sid": 8104, "en": "Ryan's secret police came for Porter, long ago. And now he has... <i> reappeared</i> in Minerva's Den? A man sent to Persephone does not just open his cell door and <i>walk</i> home...", "where": "levelspecific_mda [mda_r_reed_whoareyou_05] entry"}
+{"sid": 8105, "en": "How Did Porter Return?", "where": "levelspecific_mda [mda_r_reed_whoareyou_05] friendlyname"}
+{"sid": 8106, "en": "I've <i>tried</i> to keep you from the heart of the machine! You did not listen! When the pangs of familiarity sting you, my friend... you will have only yourself to blame.", "where": "levelspecific_mda [mda_r_reed_whoareyou_06] entry"}
+{"sid": 8107, "en": "Blame Yourself", "where": "levelspecific_mda [mda_r_reed_whoareyou_06] friendlyname"}
+{"sid": 8108, "en": "Reward for Your Efforts", "where": "levelspecific_mda [mda_r_tene_dlc3shill_01] friendlyname"}
+{"sid": 8109, "en": "Gift in the Pneumo at Air-Tite", "where": "levelspecific_mda [mda_r_tene_dlc3shill_02] friendlyname"}
+{"sid": 8110, "en": "You see now the reason for all this trickery. Please, confirm your genetic signature, so that we may launch the bathysphere.", "where": "levelspecific_mda [mda_r_tene_finale_01a] entry"}
+{"sid": 8111, "en": "Genetic Signature", "where": "levelspecific_mda [mda_r_tene_finale_01a] friendlyname"}
+{"sid": 8112, "en": "You see now the reason for all this trickery. Please, confirm your genetic signature, so that we may launch the bathysphere and return to the surface together.", "where": "levelspecific_mda [mda_r_tene_finale_01b] entry"}
+{"sid": 8113, "en": "You see now why I let the machine speak for you. Though the memories of your past life are dim, the voice you heard was familiar... comforting. It was the only way. Please, step to the console and confirm your genetic signature.", "where": "levelspecific_mda [mda_r_tene_finale_01c] entry"}
+{"sid": 8114, "en": "You see now why I let the machine speak for you. Though the memories of your past life are dim, the voice you heard was familiar... comforting. On the surface, we will rebuild this incredible device that you invented, and, I hope, return you to the man you once were. Please, step up to the console and confirm your genetic signature.", "where": "levelspecific_mda [mda_r_tene_finale_01d] entry"}
+{"sid": 8115, "en": "Explanation", "where": "levelspecific_mda [mda_r_tene_finale_01d] friendlyname"}
+{"sid": 8116, "en": "You see now why I let the machine speak for you. Though the memories of your past life are dim, the voice you heard was familiar... comforting. On the surface, we will rebuild this incredible device that you invented, and, I hope, return you to the man you once were. Through this work, we ensure that no one again might share your fate. Please, step up to the console and confirm your genetic signature.", "where": "levelspecific_mda [mda_r_tene_finale_01e] entry"}
+{"sid": 8117, "en": "You see now why I let the machine speak for you, Mr. Porter. We needed a voice that would be familiar... comforting. Your own. With that copy of The Thinker's programming, we may return to the surface... and use it to restore you to the man you once were. Please, collect the print-out and meet me at your bathysphere dock.\\n\\nTake your time, Mr. Porter. I will be waiting.", "where": "levelspecific_mda [mda_r_tene_finale_01h] entry"}
+{"sid": 8118, "en": "Meet Me at the Bathysphere", "where": "levelspecific_mda [mda_r_tene_finale_01h] friendlyname"}
+{"sid": 8119, "en": "The Thinker's Loyalty", "where": "levelspecific_mda [mda_r_tene_finale_02b] friendlyname"}
+{"sid": 8120, "en": "Subject Sigma...Subject Sigma! Can you hear me, Sigma? This is Doctor Tenenbaum speaking. I cannot know how much memory you retain: you are an Alpha Series Big Daddy, trapped here in Minerva's Den. But, if you are willing, we may both leave this place.", "where": "levelspecific_mda [mda_r_tene_plrwakeup_01] entry"}
+{"sid": 8121, "en": "Rise", "where": "levelspecific_mda [mda_r_tene_plrwakeup_01] friendlyname"}
+{"sid": 8122, "en": "I awaken you for a reason, Sigma. There is someone here in Minerva's Den who must escape Rapture. Both of your lives are hanging in the balance. Please, use an airlock to get inside. Find Charles Milton Porter.", "where": "levelspecific_mda [mda_r_tene_plrwakeup_02] entry"}
+{"sid": 8123, "en": "Find Charles Milton Porter", "where": "levelspecific_mda [mda_r_tene_plrwakeup_02] friendlyname"}
+{"sid": 8124, "en": "Can you hear me, Sigma? This is Doctor Tenenbaum speaking. I cannot know how much memory you retain: you are an Alpha Series Big Daddy, trapped here in Minerva's Den. But, if you are willing, we may both leave this place.", "where": "levelspecific_mda [mda_r_tene_plrwakeup_02b] entry"}
+{"sid": 8125, "en": "H... Herr Sigma! It is Dr. Tenenbaum! With the computer disabled, Minerva's Den is falling to pieces! No pressure regulation, no air supply! You must defeat Wahl and bring The Thinker back to full power!", "where": "levelspecific_mda [mda_r_tene_reedfight_01] entry"}
+{"sid": 8126, "en": "Defeat Wahl", "where": "levelspecific_mda [mda_r_tene_reedfight_01] friendlyname"}
+{"sid": 8127, "en": "Take the Punchcard", "where": "levelspecific_mda [mda_r_tene_reedfight_02] friendlyname"}
+{"sid": 8128, "en": "Mainframe reactivated. Confirming user's genetic identity. Genetic identity confirmed: Alpha Series Subject Sigma. Former Identity: Charles... Milton... Porter.", "where": "levelspecific_mda [mda_r_thin_confid_01] entry"}
+{"sid": 8129, "en": "Confirming Identity", "where": "levelspecific_mda [mda_r_thin_confid_01] friendlyname"}
+{"sid": 8130, "en": "Ending Personality Duplication", "where": "levelspecific_mda [mda_r_thin_finale_03a] friendlyname"}
+{"sid": 8131, "en": "Ending Personality Duplication function.", "where": "levelspecific_mda [mda_r_thin_finale_03b] entry"}
+{"sid": 8132, "en": "Genetic Identity Confirmed", "where": "levelspecific_mda [mda_r_thin_geneticid_01] friendlyname"}
+{"sid": 8134, "en": "Hacked Signal Beacon", "where": "levelspecific_mdb [signalbeaconhacked] friendlyname"}
+{"sid": 8135, "en": "Reed's Override Key", "where": "levelspecific_mdc [reedkey] friendlyname"}
+{"sid": 8136, "en": "TAKE PLASMID", "where": "levelspecific_pre [fakeelectrobolt] useverbtext"}
+{"sid": 8137, "en": "Lesson two: If you see a dead generator, check for leaks<b><i> before</b></i> you charge up the gennie!", "where": "levelspecific_pre [pre_l_kate_poolroom_01] entry"}
+{"sid": 8138, "en": "Attention: Workers!", "where": "levelspecific_pre [pre_l_kate_poolroom_01] friendlyname"}
+{"sid": 8144, "en": "To My Daughter", "where": "levelspecific_pre [pre_l_lamb_eleanor] friendlyname"}
+{"sid": 8147, "en": "They Called It Rapture", "where": "levelspecific_pre [pre_l_mark_ramble] friendlyname"}
+{"sid": 8149, "en": "''Stephen,'' I tell him, ''if you want to be fit, come swim laps with me, the old-fashioned way. It's your <i> mind</i> that's atrophying.'' Maybe I'll start sneaking some Brain Boost into his daily regimen...", "where": "levelspecific_pre [pre_l_rj_fitness_01] entry"}
+{"sid": 8150, "en": "Fitness", "where": "levelspecific_pre [pre_l_rj_fitness_01] friendlyname"}
+{"sid": 8151, "en": "Generation", "where": "levelspecific_pre [pre_l_ryan_adonis_01] friendlyname"}
+{"sid": 8155, "en": "Escape from Rapture", "where": "levelspecific_pre [pre_l_samm_escape] friendlyname"}
+{"sid": 8157, "en": "Someone is making new Little Ones... continuing <b><i> my</b></i> work, <b><i> my</b></i> sins. Even if I am to die for it -- I must stop them.", "where": "levelspecific_pre [pre_l_tene_zengrdn_07] entry"}
+{"sid": 8158, "en": "Return", "where": "levelspecific_pre [pre_l_tene_zengrdn_07] friendlyname"}
+{"sid": 8159, "en": "Ryan. The man founded Rapture to exalt personal liberty. Yet as of this moment, Delta, you are his property. Tell me - how free do you feel?", "where": "levelspecific_pre [pre_r_lamb_coatcheck_05] entry"}
+{"sid": 8160, "en": "How Free", "where": "levelspecific_pre [pre_r_lamb_coatcheck_05] friendlyname"}
+{"sid": 8161, "en": "Poor Andrei. He has already lost the people, but he will be the last man in Rapture to see it.", "where": "levelspecific_pre [pre_r_lamb_coatcheck_06] entry"}
+{"sid": 8162, "en": "Poor Andrei", "where": "levelspecific_pre [pre_r_lamb_coatcheck_06] friendlyname"}
+{"sid": 8163, "en": "And this, of course is the 'Angel' she's been conditioned to find. The blood in this cadaver contains ADAM, Delta. It's a very precious genetic material - and <b><i> everyone </b></i> in Rapture wants it. Only a 'Little Sister' can reclaim it.", "where": "levelspecific_pre [pre_r_lamb_coatcheck_08] entry"}
+{"sid": 8164, "en": "Only a Little Sister", "where": "levelspecific_pre [pre_r_lamb_coatcheck_08] friendlyname"}
+{"sid": 8165, "en": "Splicer. Why would he lurk at the scene of the crime? Stay alert, Delta. There may be more than one.", "where": "levelspecific_pre [pre_r_lamb_coatcheck_09] entry"}
+{"sid": 8166, "en": "Stay Alert", "where": "levelspecific_pre [pre_r_lamb_coatcheck_09] friendlyname"}
+{"sid": 8167, "en": "Remember, Delta, you must remain unseen. ", "where": "levelspecific_pre [pre_r_lamb_coatcheck_10] entry"}
+{"sid": 8168, "en": "Rapture civilians may take you for a maintenance worker, but they've never seen a Little Sister. She... she may startle them. ", "where": "levelspecific_pre [pre_r_lamb_coatcheck_10] entry"}
+{"sid": 8169, "en": "She May Startle Them", "where": "levelspecific_pre [pre_r_lamb_coatcheck_10] friendlyname"}
+{"sid": 8170, "en": "Subject Delta, stop her immediately! You mustn't lose her!", "where": "levelspecific_pre [pre_r_lamb_coatcheck_12] entry"}
+{"sid": 8171, "en": "Stop Her", "where": "levelspecific_pre [pre_r_lamb_coatcheck_12] friendlyname"}
+{"sid": 8172, "en": "Remember, Delta! Your weapons are in safety lock!", "where": "levelspecific_pre [pre_r_lamb_coatcheck_14] entry"}
+{"sid": 8173, "en": "Safety Lock", "where": "levelspecific_pre [pre_r_lamb_coatcheck_14] friendlyname"}
+{"sid": 8174, "en": "Come on, man! Find her!", "where": "levelspecific_pre [pre_r_lamb_coatcheck_15] entry"}
+{"sid": 8175, "en": "Find Her", "where": "levelspecific_pre [pre_r_lamb_coatcheck_15] friendlyname"}
+{"sid": 8176, "en": "This facility is owned by Ryan Industries, Delta. To them, you are slave labor - entirely disposable.", "where": "levelspecific_pre [pre_r_lamb_deal_01] entry"}
+{"sid": 8177, "en": "But I know the man behind that mask of yours. Do what I ask, and I will reacquaint you with him.", "where": "levelspecific_pre [pre_r_lamb_deal_01] entry"}
+{"sid": 8178, "en": "Entirely Disposable", "where": "levelspecific_pre [pre_r_lamb_deal_01] friendlyname"}
+{"sid": 8179, "en": "It has been some time since your...transformation, Subject Delta. You've been a kind of sleepwalker ever since, like all Big Daddies.", "where": "levelspecific_pre [pre_r_lamb_deal_02] entry"}
+{"sid": 8180, "en": "But I have taken measures to awaken you.", "where": "levelspecific_pre [pre_r_lamb_deal_02] entry"}
+{"sid": 8181, "en": "Sleepwalker", "where": "levelspecific_pre [pre_r_lamb_deal_02] friendlyname"}
+{"sid": 8182, "en": "There's been an incident here in Rapture - one which grants your...owners a chance to test the girl in the field. You, Delta, are entrusted with her protection.", "where": "levelspecific_pre [pre_r_lamb_deal_03a] entry"}
+{"sid": 8183, "en": "There's been an incident here in Rapture - one which grants your...owners a chance to test the girl in the field. As a Big Daddy, Delta, you are entrusted with her protection.", "where": "levelspecific_pre [pre_r_lamb_deal_03b] entry"}
+{"sid": 8184, "en": "I wish to be clear with you, Subject Delta. I will aid in your escape - but I'm not acting on your behalf. We are each prisoners of Ryan, in our own way. The girl there is my...was my daughter, Eleanor Lamb.", "where": "levelspecific_pre [pre_r_lamb_deal_04] entry"}
+{"sid": 8185, "en": "You have plainly seen what they've done to her. With your help - I intend to free us all.", "where": "levelspecific_pre [pre_r_lamb_deal_04] entry"}
+{"sid": 8186, "en": "What Lamb Intends", "where": "levelspecific_pre [pre_r_lamb_deal_04] friendlyname"}
+{"sid": 8187, "en": "Understand, Delta - your keepers will have engaged the safety lock on your weapons until you are directly threatened. Be cautious.", "where": "levelspecific_pre [pre_r_lamb_deal_05] entry"}
+{"sid": 8188, "en": "Before you depart, you must pick up my daughter and carry her - or she will fall behind.", "where": "levelspecific_pre [pre_r_lamb_deal_06a] entry"}
+{"sid": 8189, "en": "Before you move on, you must pick up the girl and carry her - or she will fall behind.", "where": "levelspecific_pre [pre_r_lamb_deal_06b] entry"}
+{"sid": 8190, "en": "Pick Her Up", "where": "levelspecific_pre [pre_r_lamb_deal_06b] friendlyname"}
+{"sid": 8191, "en": "I know that you're unable to remember much, Delta - but perhaps that is a blessing. For some of us, memory is just a ledger of our losses.", "where": "levelspecific_pre [pre_r_lamb_deal_07] entry"}
+{"sid": 8192, "en": "Memory is a Ledger", "where": "levelspecific_pre [pre_r_lamb_deal_07] friendlyname"}
+{"sid": 8193, "en": "You are ready to leave the belly of the beast, I think. Please proceed to the maintenance elevators and take the one labeled 'Welcome Pavilion.'", "where": "levelspecific_pre [pre_r_lamb_deal_08] entry"}
+{"sid": 8194, "en": "Maintenance Elevator", "where": "levelspecific_pre [pre_r_lamb_deal_08] friendlyname"}
+{"sid": 8195, "en": "Good evening, Subject Delta. I imagine you're feeling a little disoriented. My name is Sofia Lamb - and I must warn you that you are being watched. Your observers are unaware that you can hear me, so I will offer what aid I can. For now, however, you must play along. Please...follow the young lady there.", "where": "levelspecific_pre [pre_r_lamb_disorient_01] entry"}
+{"sid": 8196, "en": "You Are Being Watched", "where": "levelspecific_pre [pre_r_lamb_disorient_01] friendlyname"}
+{"sid": 8197, "en": "Pick up the drill there, you will need it.", "where": "levelspecific_pre [pre_r_lamb_drilltrain_02] entry"}
+{"sid": 8198, "en": "Pick Up the Drill", "where": "levelspecific_pre [pre_r_lamb_drilltrain_02] friendlyname"}
+{"sid": 8199, "en": "It's time to get you out of here. I am sending an elevator down to the maintenance junction ahead. Take the one which leads to the 'Welcome Pavilion.'", "where": "levelspecific_pre [pre_r_lamb_elev_01] entry"}
+{"sid": 8200, "en": "Take the Elevator", "where": "levelspecific_pre [pre_r_lamb_elev_01] friendlyname"}
+{"sid": 8201, "en": "They expect you to depart, Delta...to return to Ryan headquarters, as ordered. But first, you must pick up the Little Sister there.", "where": "levelspecific_pre [pre_r_lamb_elev_02] entry"}
+{"sid": 8202, "en": "Return to Headquarters", "where": "levelspecific_pre [pre_r_lamb_elev_02] friendlyname"}
+{"sid": 8203, "en": "My god. The splicers are rioting all over the city now. From paradise to perdition, in a single breath. ", "where": "levelspecific_pre [pre_r_lamb_escape_01] entry"}
+{"sid": 8204, "en": "So ends the dream.", "where": "levelspecific_pre [pre_r_lamb_escape_01] entry"}
+{"sid": 8205, "en": "So Ends the Dream", "where": "levelspecific_pre [pre_r_lamb_escape_01] friendlyname"}
+{"sid": 8206, "en": "Damn it, where is she going? There shouldn't be any ADAM up here...", "where": "levelspecific_pre [pre_r_lamb_follow_01] entry"}
+{"sid": 8207, "en": "No ADAM Up There", "where": "levelspecific_pre [pre_r_lamb_follow_01] friendlyname"}
+{"sid": 8208, "en": "What... what happened here? This does not bode well.", "where": "levelspecific_pre [pre_r_lamb_follow_02] entry"}
+{"sid": 8209, "en": "Secure the area, Delta, please... make sure the killer is gone for certain. We cannot make a scene.", "where": "levelspecific_pre [pre_r_lamb_follow_02] entry"}
+{"sid": 8210, "en": "Cannot Make a Scene", "where": "levelspecific_pre [pre_r_lamb_follow_02] friendlyname"}
+{"sid": 8211, "en": "The vial there, Delta, near the Gatherer's Garden machine. Please...pick it up.", "where": "levelspecific_pre [pre_r_lamb_gettk_02a] entry"}
+{"sid": 8212, "en": "Pick Up the Vial", "where": "levelspecific_pre [pre_r_lamb_gettk_02a] friendlyname"}
+{"sid": 8213, "en": "My apologies for the headache, Delta. Believe me - your new Plasmid was worth the price. A plasmid is a sort of...genetic weapon, woven into your DNA. Telekinesis will allow you to clear the blockage ahead.", "where": "levelspecific_pre [pre_r_lamb_gettk_02b] entry"}
+{"sid": 8214, "en": "My apologies for the headache, Delta. Believe me - your new Plasmid was worth the price.", "where": "levelspecific_pre [pre_r_lamb_gettk_02c] entry"}
+{"sid": 8215, "en": "A plasmid is a sort of ... genetic weapon, woven into your DNA.", "where": "levelspecific_pre [pre_r_lamb_gettk_02c] entry"}
+{"sid": 8216, "en": "Telekinesis will allow you to clear the blockage ahead.", "where": "levelspecific_pre [pre_r_lamb_gettk_02c] entry"}
+{"sid": 8217, "en": "A Genetic Weapon", "where": "levelspecific_pre [pre_r_lamb_gettk_02c] friendlyname"}
+{"sid": 8218, "en": "Do you see that Gatherer's Garden machine? I'm afraid that in order to ensure your escape, we're going to have to make an ... adjustment to your DNA. ", "where": "levelspecific_pre [pre_r_lamb_gettk_03] entry"}
+{"sid": 8219, "en": "Just... pick up the vial there.", "where": "levelspecific_pre [pre_r_lamb_gettk_03] entry"}
+{"sid": 8220, "en": "DNA Adjustment", "where": "levelspecific_pre [pre_r_lamb_gettk_03] friendlyname"}
+{"sid": 8221, "en": "Do you see that Gatherer's Garden machine? I'm afraid that in order to ensure your escape, we're going to have to make an...adjustment to your DNA. Just...pick up the vial there.", "where": "levelspecific_pre [pre_r_lamb_gettk_03a] entry"}
+{"sid": 8222, "en": "They've barricaded the door, but that should no longer trouble you. Use Telekinesis to clear the way.", "where": "levelspecific_pre [pre_r_lamb_gettk_04] entry"}
+{"sid": 8223, "en": "Use Telekinesis", "where": "levelspecific_pre [pre_r_lamb_gettk_04] friendlyname"}
+{"sid": 8224, "en": "You see? Now, you can reach out with a thought and turn any object into a missile.", "where": "levelspecific_pre [pre_r_lamb_gettk_05] entry"}
+{"sid": 8225, "en": "That gang of splicers up ahead would make an ideal target...", "where": "levelspecific_pre [pre_r_lamb_gettk_05] entry"}
+{"sid": 8226, "en": "Any Object is a Missile", "where": "levelspecific_pre [pre_r_lamb_gettk_05] friendlyname"}
+{"sid": 8227, "en": "Steady, Delta. With Telekinesis, you can snatch those rockets out of the air and hurl them right back. ", "where": "levelspecific_pre [pre_r_lamb_gettk_06] entry"}
+{"sid": 8228, "en": "Hit the turret with one, and you'll take out the whole mob.", "where": "levelspecific_pre [pre_r_lamb_gettk_06] entry"}
+{"sid": 8229, "en": "Take Out the Whole Mob", "where": "levelspecific_pre [pre_r_lamb_gettk_06] friendlyname"}
+{"sid": 8230, "en": "Now, follow the signs to the metro station. I have a vehicle waiting for you...a submarine.", "where": "levelspecific_pre [pre_r_lamb_gettk_07] entry"}
+{"sid": 8231, "en": "You will rendezvous with me here, and we'll make our escape whilst the bastards fight it out...", "where": "levelspecific_pre [pre_r_lamb_gettk_07] entry"}
+{"sid": 8232, "en": "Stolen a Vehicle", "where": "levelspecific_pre [pre_r_lamb_gettk_07] friendlyname"}
+{"sid": 8233, "en": "Good show, Subject Delta...very well done. You have liberated Eleanor from the hands of a Tyrant. However...I bear responsibility for bonding her with you. And the father imprint is deep indeed.", "where": "levelspecific_pre [pre_r_lamb_goodbye_01] entry"}
+{"sid": 8234, "en": "But to create a thing is to know the breaking of it. Your death, I feel...can only be a mercy.", "where": "levelspecific_pre [pre_r_lamb_goodbye_01] entry"}
+{"sid": 8235, "en": "Goodbye, Subject Delta. I am sorry to end it this way.", "where": "levelspecific_pre [pre_r_lamb_goodbye_01] entry"}
+{"sid": 8236, "en": "Only a Mercy", "where": "levelspecific_pre [pre_r_lamb_goodbye_01] friendlyname"}
+{"sid": 8237, "en": "Subject Delta!? Are you intact? Can you hear me?", "where": "levelspecific_pre [pre_r_lamb_kashmir_03] entry"}
+{"sid": 8238, "en": "Are You Intact", "where": "levelspecific_pre [pre_r_lamb_kashmir_03] friendlyname"}
+{"sid": 8239, "en": "That was far too close. I knew about the bomb - but I hadn't planned for you to be so near...", "where": "levelspecific_pre [pre_r_lamb_kashmir_08] entry"}
+{"sid": 8240, "en": "Far Too Close", "where": "levelspecific_pre [pre_r_lamb_kashmir_08] friendlyname"}
+{"sid": 8241, "en": "Rapture is in a panic, Delta, and your weapons are live - this is our moment.", "where": "levelspecific_pre [pre_r_lamb_kashmir_10a] entry"}
+{"sid": 8242, "en": "I will guide you out, but there are splicers everywhere... hold them off!", "where": "levelspecific_pre [pre_r_lamb_kashmir_10a] entry"}
+{"sid": 8243, "en": "Hold Them Off", "where": "levelspecific_pre [pre_r_lamb_kashmir_10a] friendlyname"}
+{"sid": 8244, "en": "Rapture is in a panic, Delta - this is our moment! ", "where": "levelspecific_pre [pre_r_lamb_kashmir_10b] entry"}
+{"sid": 8245, "en": "Rapture is in a Panic", "where": "levelspecific_pre [pre_r_lamb_kashmir_10b] friendlyname"}
+{"sid": 8246, "en": "It won't be long before Ryan's thugs come looking for my daughter. Pick her up and get her out of there!", "where": "levelspecific_pre [pre_r_lamb_kashmir_11] entry"}
+{"sid": 8247, "en": "Ryan's Thugs", "where": "levelspecific_pre [pre_r_lamb_kashmir_11] friendlyname"}
+{"sid": 8248, "en": "If you don't wish to die here, Delta, then I suggest you pick up that child.", "where": "levelspecific_pre [pre_r_lamb_kashmir_13] entry"}
+{"sid": 8249, "en": "Pick Up That Child", "where": "levelspecific_pre [pre_r_lamb_kashmir_13] friendlyname"}
+{"sid": 8250, "en": "Good evening, Subject Delta. I imagine you're feeling a little disoriented.", "where": "levelspecific_pre [pre_r_lamb_lambintro_01] entry"}
+{"sid": 8251, "en": "My name is Sofia Lamb - and I must warn you that you are being watched. Your observers are unaware that you can hear me, so I will offer what aid I can.", "where": "levelspecific_pre [pre_r_lamb_lambintro_01] entry"}
+{"sid": 8252, "en": "For now, however, you must play along. Please...follow the young lady there.", "where": "levelspecific_pre [pre_r_lamb_lambintro_01] entry"}
+{"sid": 8253, "en": "The pavilion to which I am sending you now is an opportunity, Delta...", "where": "levelspecific_pre [pre_r_lamb_pavilion_01] entry"}
+{"sid": 8254, "en": "Ryan's people will not expect you anywhere near it tonight, least of all in an attempt to escape.", "where": "levelspecific_pre [pre_r_lamb_pavilion_01] entry"}
+{"sid": 8255, "en": "Escape Attempt", "where": "levelspecific_pre [pre_r_lamb_pavilion_01] friendlyname"}
+{"sid": 8256, "en": "If anyone is out there, I warn you - if you look for us, come armed and prepared to fight. We have a secure booth in the station proper, but the Splicers are everywhere, and they know only how to kill...", "where": "levelspecific_pre [pre_r_lamb_remkids_14] entry"}
+{"sid": 8257, "en": "Good show, Subject Delta... very well done. I'm afraid you deserve ... a far better reward than this... ", "where": "levelspecific_pre [pre_r_lamb_torpedo_01] entry"}
+{"sid": 8258, "en": "A Better Reward", "where": "levelspecific_pre [pre_r_lamb_torpedo_01] friendlyname"}
+{"sid": 8259, "en": "It's nothing, Eleanor. Nothing at all, sweetheart. Now ... close your eyes for mummy...", "where": "levelspecific_pre [pre_r_lamb_torpedo_03] entry"}
+{"sid": 8260, "en": "Close Your Eyes", "where": "levelspecific_pre [pre_r_lamb_torpedo_03] friendlyname"}
+{"sid": 8262, "en": "Contact", "where": "levelspecific_pre [pre_r_tene_poolroom2_01a] friendlyname"}
+{"sid": 8263, "en": "Mayday. Mayday. This is Brigid Tenenbaum. We have children in need of rescue. ", "where": "levelspecific_pre [pre_r_tene_sos_01] entry"}
+{"sid": 8264, "en": "We are in Atlantic Express Station #6. We have no ADAM. Repeat, no ADAM here. Splicers will be shot.", "where": "levelspecific_pre [pre_r_tene_sos_01] entry"}
+{"sid": 8265, "en": "Mayday", "where": "levelspecific_pre [pre_r_tene_sos_01] friendlyname"}
+{"sid": 8266, "en": "If you can hear this and you are willing to help take back the city, find us at Atlantic Express Train Station #6.", "where": "levelspecific_pre [pre_r_tene_sos_02] entry"}
+{"sid": 8267, "en": "Train Station Number 6", "where": "levelspecific_pre [pre_r_tene_sos_02] friendlyname"}
+{"sid": 8268, "en": "If anyone is out there, I warn you - if you look for us, come armed and prepared to fight. ", "where": "levelspecific_pre [pre_r_tene_sos_03] entry"}
+{"sid": 8269, "en": "We have a secure booth in the station, but the Splicers are everywhere, and they know only how to kill...", "where": "levelspecific_pre [pre_r_tene_sos_03] entry"}
+{"sid": 8270, "en": "Come Armed", "where": "levelspecific_pre [pre_r_tene_sos_03] friendlyname"}
+{"sid": 8271, "en": "Teamwork", "where": "levelspecific_pre [pre_r_tene_seawalk_01] friendlyname"}
+{"sid": 8272, "en": "Survivors", "where": "levelspecific_pre [pre_r_tene_seawalk_02] friendlyname"}
+{"sid": 8273, "en": "Here we are. Security discovered his body roughly an hour ago. and your owners saw it as an opportunity. Vultures. Please... guard the girl as they expect you to... our moment will come.", "where": "levelspecific_pre2 [renameme2] entry"}
+{"sid": 8274, "en": "Pump Control", "where": "levelspecific_red [questobject_pumpcontrol] friendlyname"}
+{"sid": 8275, "en": "Conspicuous Switch", "where": "levelspecific_red [red_hiddensafecontrol] friendlyname"}
+{"sid": 8277, "en": "Double Standard", "where": "levelspecific_red [red_l_dusk_splcsex_01] friendlyname"}
+{"sid": 8278, "en": "And that religious rights debate -- hahahaha! Gotta wonder if she staged it <b><i> just</b></i> to watch Ryan squirm up there in his monkey suit.", "where": "levelspecific_red [red_l_font_lamb_01] entry"}
+{"sid": 8279, "en": "Lamb's only problem is she really <b><i> buys into</b></i> the whole song an' dance! Savin' the world - hah! Rapture just ain't her town.", "where": "levelspecific_red [red_l_font_lamb_01] entry"}
+{"sid": 8281, "en": "An Empty Niche", "where": "levelspecific_red [red_l_font_lamb_01] friendlyname"}
+{"sid": 8283, "en": "The Rumbler", "where": "levelspecific_red [red_l_gilp_rumbler_01] friendlyname"}
+{"sid": 8285, "en": "The Pair Bond Mechanism", "where": "levelspecific_red [red_l_gilp_symbiosis_01] friendlyname"}
+{"sid": 8286, "en": "Sure, I've had some Johns in my time and they've all got their kinks, but I think Rupert beats all. Keeps wanting me to splice up 'in the act'... says it'll heighten it for both of us. I said I ain't doing it for the heights I'm doing it for the scratch. Besides, Danny would have a fit if I started needling. He does it himself, of course. But what's good for the gander gets the goose thrown off the Drop!", "where": "levelspecific_red [red_l_gil_motivator_01] entry"}
+{"sid": 8287, "en": "Sometimes if you make a diary... you can play it later and it's almost like you have a friend. My name is Eleanor. I'm six and... I'm not an orphan. I had Mummy, and Auntie Grace... even if Uncle Stanley was bad. Tomorrow the doctor comes to visit. He says I'm very special. I asked why and he smiles.", "where": "levelspecific_red [red_l_lbs_diary_01] entry"}
+{"sid": 8288, "en": "My Name is Eleanor", "where": "levelspecific_red [red_l_lbs_diary_01] friendlyname"}
+{"sid": 8289, "en": "I'm all alone here. Mr. Diary. You're my <b><i> whispering friend</b></i> .", "where": "levelspecific_red [red_l_lbs_docapt_01] entry"}
+{"sid": 8291, "en": "I'm <b><i> not</b></i> an orphan. Mum's alive somewhere. And Aunt Gracie is still probably looking for me.", "where": "levelspecific_red [red_l_lbs_docapt_01] entry"}
+{"sid": 8292, "en": "Eleanor Lamb: Well, Mr. Diary - Mum's got a new security system, to stop me from seeing Amir and the other kids. But security's just made of bits and bobs, like you are - and now we're the best of friends, isn't that right?", "where": "levelspecific_red [red_l_lbs_runaway_01] entry"}
+{"sid": 8293, "en": "Anyway, Amir's got a whole book about the <b><i> surface </b></i> - it has India and Ireland, and... and everywhere!", "where": "levelspecific_red [red_l_lbs_runaway_01] entry"}
+{"sid": 8294, "en": "Yes, <b><i> all right</b></i> , Mr. Diary - if you must know, I do think Amir's kind of pretty, for a dog eater.", "where": "levelspecific_red [red_l_lbs_runaway_01] entry"}
+{"sid": 8295, "en": "<u> Sofia Lamb</u> : Eleanor! Come back here at once! ", "where": "levelspecific_red [red_l_lbs_runaway_01] entry"}
+{"sid": 8296, "en": "Misbehaving", "where": "levelspecific_red [red_l_lbs_runaway_01] friendlyname"}
+{"sid": 8298, "en": "<b> Sofia Lamb: </b> Grace. I know you all too well. Want of child defines you. But biological loyalty turns us against the rest of the world, whom we <b><i> ought </b></i> to love in <b><i> equal measure</b></i> . Your poverty is testament to that... but your voice inspires the people.", "where": "levelspecific_red [red_l_lamb_butterfly_02] entry"}
+{"sid": 8300, "en": "Therapy with Grace 2", "where": "levelspecific_red [red_l_lamb_butterfly_02] friendlyname"}
+{"sid": 8302, "en": "But in ADAM, their genes remain, ready to be tested against a moral vessel. Utopia cannot precede the <b><i> Utopian</b></i> . It will exist the moment we are fit to occupy it.", "where": "levelspecific_red [red_l_lamb_evolve_01] entry"}
+{"sid": 8303, "en": "The Requirements of Utopia", "where": "levelspecific_red [red_l_lamb_evolve_01] friendlyname"}
+{"sid": 8307, "en": "Lamb's Operation", "where": "levelspecific_red [red_l_mark_cult_01] friendlyname"}
+{"sid": 8308, "en": "Plasmid Shipment", "where": "levelspecific_red [red_l_owner_bar_01] friendlyname"}
+{"sid": 8310, "en": "And there on me liquor rack... was a bottle of <b><i> sacramental wine </b></i> from me dear brother Simon. And of course, the vintage date on the label is the code to enter his territory. ", "where": "levelspecific_red [red_l_pbro_code_01] entry"}
+{"sid": 8311, "en": "The Date is the Code", "where": "levelspecific_red [red_l_pbro_code_01] friendlyname"}
+{"sid": 8312, "en": "Tonight, I had a pain in me head, and this time it wasn't the whining of the hooers. So naturally I came upstairs to murder it with drink.", "where": "levelspecific_red [red_l_pbro_code_01a] entry"}
+{"sid": 8313, "en": "And there on me liquor rack...was a bottle of <b><i> sacramental wine </b></i> from me dear brother Simon. His way of saying: 'things have gone to shite! Come pray with Doctor Lamb - we're mad as March feckin' hares!'", "where": "levelspecific_red [red_l_pbro_code_01a] entry"}
+{"sid": 8314, "en": "And of course, the vintage date on the label is the code to enter his territory. I should pass his bleedin' wine through me system and send it back warm.", "where": "levelspecific_red [red_l_pbro_code_01a] entry"}
+{"sid": 8315, "en": "Tonight, I had a pain in me head, so naturally I came up to me office to murder it with drink. And there on the liquor rack...was a bottle of <b><i> sacramental wine </b></i> from me dear brother Simon.", "where": "levelspecific_red [red_l_pbro_code_01b] entry"}
+{"sid": 8316, "en": "And of course, the vintage date on the label is the code to enter his territory. I should pass his bleedin wine through me system and send it back warm.", "where": "levelspecific_red [red_l_pbro_code_01b] entry"}
+{"sid": 8317, "en": "And of course, the vintage date on the label is the code to enter his territory. 1919. I should pass his bleedin' wine through me system and send it back warm.", "where": "levelspecific_red [red_l_pbro_code_02] entry"}
+{"sid": 8318, "en": "1919 is the Code", "where": "levelspecific_red [red_l_pbro_code_02] friendlyname"}
+{"sid": 8319, "en": "Tonight, I had a pain in me head, and this time it wasn't the whining of the hooers. So naturally I came up to me office to murder it with drink. And there on me liquor rack...was a bottle of <b><i> sacramental wine </b></i> from me dear brother Simon. And of course, the vintage date on the label is the code to enter his territory. Nineteen - nineteen. I should pass his bleedin' wine through me system and send it back warm.", "where": "levelspecific_red [red_l_pbro_code_03a] entry"}
+{"sid": 8320, "en": "Tonight, I had a pain in me head, so naturally I came up to my office to murder it with drink.", "where": "levelspecific_red [red_l_pbro_code_03b] entry"}
+{"sid": 8321, "en": "And there on me liquor rack...was a bottle of <b><i> sacramental wine </b></i> from me dear brother Simon. ", "where": "levelspecific_red [red_l_pbro_code_03b] entry"}
+{"sid": 8322, "en": "And of course, the vintage date on the label is the code to enter his territory. Nineteen - nineteen. I should pass his bleedin' wine through me system and send it back warm.", "where": "levelspecific_red [red_l_pbro_code_03b] entry"}
+{"sid": 8323, "en": "Wales an' Wales", "where": "levelspecific_red [red_l_pbro_preacher_01] friendlyname"}
+{"sid": 8324, "en": "Blasted Simon. So Rapture leaks... cryin' about it's <b><i> only gonna add to the surplus o' moisture</b></i> , isn't it?", "where": "levelspecific_red [red_l_pbro_preacher_02] entry"}
+{"sid": 8325, "en": "Nothin's to say it's our design, but Simon goes to see Doctor Lamb anyway- beset by guilt 'cause we can't find another contract... And he comes out the other side sayin' he's always wanted to take the orders -- he's '<b><i> Father Simon Wales</b></i> ' now!", "where": "levelspecific_red [red_l_pbro_preacher_02] entry"}
+{"sid": 8326, "en": "'Father Simon Wales'", "where": "levelspecific_red [red_l_pbro_preacher_02] friendlyname"}
+{"sid": 8328, "en": "Escaping the Ego", "where": "levelspecific_red [red_l_pchr_1of3_01] friendlyname"}
+{"sid": 8329, "en": "Andrew Ryan left us wandering confused and alone amongst yesterday's wreckage. But Sofia Lamb shows us that we are <i> not </i> alone, we are <i> together</i> , as a family. So when you see a man brought to his knees, recognize that he is your brother, and pull him up. ", "where": "levelspecific_red [red_l_pchr_2of3_01] entry"}
+{"sid": 8331, "en": "Guidance of Lamb", "where": "levelspecific_red [red_l_pchr_2of3_01] friendlyname"}
+{"sid": 8334, "en": "The Creed of the Faithful", "where": "levelspecific_red [red_l_pchr_3of3_01] friendlyname"}
+{"sid": 8335, "en": "Daniel... you and I drafted Rapture's blueprint <b><i> together</b></i> ... 'Wales and Wales, Architects.' Do you remember? But Andrew Ryan led us astray, my brother... turned us from the Almighty.", "where": "levelspecific_red [red_l_pchr_code_01] entry"}
+{"sid": 8336, "en": "Doctor Lamb offers you <b><i> salvation</b></i> , Daniel. I ask only for proof that the barest flicker of faith remains in you. I left a gift for you at the Pink Pearl, in your... offices.Find the code on it, brother, and we shall pray together for your sorry soul.", "where": "levelspecific_red [red_l_pchr_code_01] entry"}
+{"sid": 8337, "en": "Lamb's Salvation", "where": "levelspecific_red [red_l_pchr_code_01] friendlyname"}
+{"sid": 8339, "en": "One True God", "where": "levelspecific_red [red_l_pchr_rant_01] friendlyname"}
+{"sid": 8340, "en": "Ignorant of the One True God, and believing itself to be the sole craftsman of the firmament - the demi-urge breathed life into the Earth. And so it wrought the <i> crude and base </i> design men call...''natural selection''.", "where": "levelspecific_red [red_l_pchr_rant_02] entry"}
+{"sid": 8341, "en": "Life was cast in moving clay - one ineffable spark of the sublime creator, thrust by the worm into imperfect flesh and ascending only over eons of ignorance, pain...and sin.", "where": "levelspecific_red [red_l_pchr_rant_02] entry"}
+{"sid": 8342, "en": "Pain...and Sin", "where": "levelspecific_red [red_l_pchr_rant_02] friendlyname"}
+{"sid": 8343, "en": "Too late did the One God wake, and saw what the demi-urge had done. The Lord then cast the worm into the sea, where it lay for thousands of years...", "where": "levelspecific_red [red_l_pchr_rant_03] entry"}
+{"sid": 8344, "en": "The Demi-Urge Sins", "where": "levelspecific_red [red_l_pchr_rant_03] friendlyname"}
+{"sid": 8345, "en": "But now let us speak of <b><i> today</b></i> , my children.", "where": "levelspecific_red [red_l_pchr_rant_04] entry"}
+{"sid": 8346, "en": "The demi-urge tempted Andrew Ryan, and I was his disciple - a blind architect myself. Arrogant of my gifts, I raised this...shrine to the pride of man. <b><i> Rapture</b></i> .", "where": "levelspecific_red [red_l_pchr_rant_04] entry"}
+{"sid": 8347, "en": "Ryan's Disciple", "where": "levelspecific_red [red_l_pchr_rant_04] friendlyname"}
+{"sid": 8348, "en": "Then we - the slaves of Ryan, <i> discovered</i> the worm where the Lord had cast it down, right here in the ocean! And in envy of the Lord, we didst take its dread power into our blood, naming it ''ADAM'' in mockery of the One True God!", "where": "levelspecific_red [red_l_pchr_rant_05] entry"}
+{"sid": 8349, "en": "And lo, as we bent our shapes to suit our perverse whims, our false church of Rapture was beset by flood and war! And in the folly of my pride didst I weep!", "where": "levelspecific_red [red_l_pchr_rant_05] entry"}
+{"sid": 8350, "en": "False Church Of Rapture", "where": "levelspecific_red [red_l_pchr_rant_05] friendlyname"}
+{"sid": 8351, "en": "But hark; for a secret son was born unto Ryan - the immaculate, begat of the profane. And the son was brought with Godspeed to the sacred age of nineteen.", "where": "levelspecific_red [red_l_pchr_rant_06] entry"}
+{"sid": 8352, "en": "Then, though he spake not a word, did the son of Ryan <i> smite</i> down the father in sublime judgment, and the dynasty of sin was as dust!", "where": "levelspecific_red [red_l_pchr_rant_06] entry"}
+{"sid": 8353, "en": "The Son of Ryan went hence from Rapture after the death of the Father, but he will return to save us from the demi-urge within!", "where": "levelspecific_red [red_l_pchr_rant_06] entry"}
+{"sid": 8354, "en": "The Secret Son", "where": "levelspecific_red [red_l_pchr_rant_06] friendlyname"}
+{"sid": 8356, "en": "I have built for ye this great temple and gathered your flock, yet still you are <b><i> silent</b></i> . Will ye not strike me poor brother blind so he may at last behold your glory, as was done to Paul on the road to Damascus?", "where": "levelspecific_red [red_l_pchr_rant_07] entry"}
+{"sid": 8358, "en": "A Silent God", "where": "levelspecific_red [red_l_pchr_rant_07] friendlyname"}
+{"sid": 8359, "en": "Okay, again I record, in the English for practice. So the sacred father come by today all upset, and...he say Ryan arrested the lady head-shrinker, whassername, Lamb - so we gotta lock up the church now with a code. I say good riddance; some of my girls wanna stop turning the trick when they talk to that bitch. Any way, the padre's new code is 1919.", "where": "levelspecific_red [red_l_pimp_lamb_01] entry"}
+{"sid": 8360, "en": "Bury Her Memory", "where": "levelspecific_red [red_l_ryan_lamb_01] friendlyname"}
+{"sid": 8361, "en": "Security Override", "where": "levelspecific_red [red_l_secexp_broth_01] friendlyname"}
+{"sid": 8362, "en": "Tonight, I had a pain in me head, and this time it wasn't the whining of the hooers. So naturally I came up to my office to murder it with drink.", "where": "levelspecific_red [red_l_sinc_gulag_01] entry"}
+{"sid": 8364, "en": "But that's not why <b> I</b> favor it. The place started out as the mason's quarter, all builders an' architects, proper as you please. An' it just tickles me when someone in a fancy hat falls in the mud.", "where": "levelspecific_red [red_l_sinc_rlghtdec_01] entry"}
+{"sid": 8366, "en": "Farther to Fall", "where": "levelspecific_red [red_l_sinc_rlghtdec_01] friendlyname"}
+{"sid": 8368, "en": "The Beast", "where": "levelspecific_red [red_p_pchr_entrchurch_01] friendlyname"}
+{"sid": 8369, "en": "Window Control Switch", "where": "levelspecific_red [red_peepshowswitch] friendlyname"}
+{"sid": 8370, "en": "INSERT 10 DOLLARS", "where": "levelspecific_red [red_peepshowswitch] useverbtext"}
+{"sid": 8371, "en": "I've got the maddening notion that I owe you my <b><i> life</b></i> , stranger...such as it is. I'm sending a care package to the Pneumo along your way. I'd be grateful if you didn't tell Doctor Lamb.", "where": "levelspecific_red [red_r_grac_saved_01] entry"}
+{"sid": 8372, "en": "Grace", "where": "levelspecific_red [red_r_grac_saved_01] creatorfriendlyname"}
+{"sid": 8373, "en": "Reward", "where": "levelspecific_red [red_r_grac_saved_01] friendlyname"}
+{"sid": 8374, "en": "I've got the maddening notion that I owe you my <b><i> life</b></i> , stranger... such as it is. I'm sending a care package to the Pneumo along your way. I'd appreciate it if you didn't tell Doctor Lamb.", "where": "levelspecific_red [red_r_grac_spargrac_01] entry"}
+{"sid": 8375, "en": "A Little Thank-You", "where": "levelspecific_red [red_r_grac_spargrac_01] friendlyname"}
+{"sid": 8376, "en": "From the City's Ashes", "where": "levelspecific_red [red_r_lamb_entrdiony_02a] friendlyname"}
+{"sid": 8377, "en": "Look... it is the world for which you strive. You are alone.", "where": "levelspecific_red [red_r_lamb_entrdiony_02b] entry"}
+{"sid": 8378, "en": "Alone", "where": "levelspecific_red [red_r_lamb_entrdiony_02b] friendlyname"}
+{"sid": 8381, "en": "Higher Calling", "where": "levelspecific_red [red_r_lamb_faith_01] friendlyname"}
+{"sid": 8383, "en": "The faithful do not die in fear, as you did... we <b><i> achieve</b></i> martyrdom.", "where": "levelspecific_red [red_r_lamb_martyrdom_01] entry"}
+{"sid": 8384, "en": "Martyrdom", "where": "levelspecific_red [red_r_lamb_martyrdom_01] friendlyname"}
+{"sid": 8386, "en": "What Lies Ahead", "where": "levelspecific_red [red_r_lamb_nearsiren_01] friendlyname"}
+{"sid": 8387, "en": "Listen, Delta...Rapture herself cries out in pain. You are a gruesome old cancer from which she longs to recover.", "where": "levelspecific_red [red_r_lamb_return_02] entry"}
+{"sid": 8388, "en": "Ask yourself...how many lives must you extinguish to reach me? Is your own death <i> so</i> great a loss?", "where": "levelspecific_red [red_r_lamb_return_02] entry"}
+{"sid": 8389, "en": "Rapture's Cancer", "where": "levelspecific_red [red_r_lamb_return_02] friendlyname"}
+{"sid": 8390, "en": "Subject Delta, I want you to commit this moment to memory for me -- this... howling, brutish slog through the dark. <b><i> This is who we are</b></i> .", "where": "levelspecific_red [red_r_lamb_return_03] entry"}
+{"sid": 8391, "en": "This Is Who We Are", "where": "levelspecific_red [red_r_lamb_return_03] friendlyname"}
+{"sid": 8392, "en": "Ask yourself, Delta... you, who have suffered beyond measure at the hands of men like Ryan... what is the cost of paradise? To end pain... to end <b><i> sin</b></i> ... what must we pay? ", "where": "levelspecific_red [red_r_lamb_sins_01] entry"}
+{"sid": 8393, "en": "<b><i> Eleanor </b></i> is my answer<b><i> .</b></i>", "where": "levelspecific_red [red_r_lamb_sins_01] entry"}
+{"sid": 8394, "en": "A Girl of Great Price", "where": "levelspecific_red [red_r_lamb_sins_01] friendlyname"}
+{"sid": 8395, "en": "Now, Family -- Rise for Eleanor! Rise for the Lamb!", "where": "levelspecific_red [red_r_pchr_aentrchurch_01] entry"}
+{"sid": 8396, "en": "Know this, Beast... Daniel's body may go cold... but <b><i> his</b></i> soul rests with the child of the Lamb. ", "where": "levelspecific_red [red_r_pchr_danielkill_01] entry"}
+{"sid": 8397, "en": "You shall roast and blacken in the pit, and it'll be a <b><i> grieving brother sends you there</b></i> ...", "where": "levelspecific_red [red_r_pchr_danielkill_01] entry"}
+{"sid": 8398, "en": "Vengeance", "where": "levelspecific_red [red_r_pchr_danielkill_01] friendlyname"}
+{"sid": 8399, "en": "Hear me, O ye who would slay the Mother of the Lamb! Ye shall never reach the Garden!", "where": "levelspecific_red [red_r_pchr_intro_02b] entry"}
+{"sid": 8400, "en": "O Ye of Little Faith", "where": "levelspecific_red [red_r_pchr_plrentrlvl_01] friendlyname"}
+{"sid": 8401, "en": "I know ye, Beast...ye slouch toward Bethlehem, meaning to slaughter the Lamb in her Garden. But you are plagued with ADAM, the unholy appetite...your own nature will devour ye.", "where": "levelspecific_red [red_r_pchr_quest_05] entry"}
+{"sid": 8402, "en": "The ADAM plague", "where": "levelspecific_red [red_r_pchr_quest_05] friendlyname"}
+{"sid": 8403, "en": "Daniel! No! Ye murdering bastard...ye shall roast and blacken in eternal hellfire, and it'll be a grievin' brother sends ye there!", "where": "levelspecific_red [red_r_pchr_quest_08] entry"}
+{"sid": 8404, "en": "Eternal Hellfire", "where": "levelspecific_red [red_r_pchr_quest_08] friendlyname"}
+{"sid": 8405, "en": "Your sin itself marches to meet you, Beast - <b><i> and its name is Legion!</b></i>", "where": "levelspecific_red [red_r_pchr_quest_13] entry"}
+{"sid": 8406, "en": "The Legion", "where": "levelspecific_red [red_r_pchr_quest_13] friendlyname"}
+{"sid": 8407, "en": "Ye believe the so-called 'Big-Sister' is a mere monster? Nay, Beast. She is the daughter of the Lamb! Do ye not see?", "where": "levelspecific_red [red_r_pchr_quest_14] entry"}
+{"sid": 8408, "en": "You and I are vile children of the <b><i> false ADAM</b></i> ...seed of the serpent! But the baby Eleanor will be reborn <b><i> immaculate</b></i> ...free of our coils, our Earthly chains!", "where": "levelspecific_red [red_r_pchr_quest_14] entry"}
+{"sid": 8409, "en": "Baby Eleanor", "where": "levelspecific_red [red_r_pchr_quest_14] friendlyname"}
+{"sid": 8410, "en": "Know this, slave of Ryan...the mother Lamb is the holy word made flesh. When last the messiah left us, he held a golden key to all Rapture...and Sofia Lamb bears it now!", "where": "levelspecific_red [red_r_pchr_quest_17] entry"}
+{"sid": 8411, "en": "This was <b><i> providence</b></i> , Beast...for the scion of the Lamb - young Eleanor - is our <b><i> salvation</b></i> ...", "where": "levelspecific_red [red_r_pchr_quest_17] entry"}
+{"sid": 8412, "en": "Rapture's Golden Key", "where": "levelspecific_red [red_r_pchr_quest_17] friendlyname"}
+{"sid": 8413, "en": "Come, Beast! I am square with my God and need fear no evil. Can ye say the same?", "where": "levelspecific_red [red_r_pchr_quest_20] entry"}
+{"sid": 8414, "en": "Fear No evil", "where": "levelspecific_red [red_r_pchr_quest_20] friendlyname"}
+{"sid": 8415, "en": "Your sin itself marches to meet you, Beast -- <b><i> and its name is Legion!</b></i>", "where": "levelspecific_red [red_r_pchr_usecode_01] entry"}
+{"sid": 8416, "en": "The Wages of Sin", "where": "levelspecific_red [red_r_pchr_usecode_01] friendlyname"}
+{"sid": 8417, "en": "Eleanor Lamb is our <b><i> salvation,</b></i> demon... you shall not rob us of our final reward!", "where": "levelspecific_red [red_r_pchr_usecode_02] entry"}
+{"sid": 8418, "en": "Fighting for Our Salvation", "where": "levelspecific_red [red_r_pchr_usecode_02] friendlyname"}
+{"sid": 8419, "en": "Come on Back to the Train", "where": "levelspecific_red [red_r_sinc_comeback_01] friendlyname"}
+{"sid": 8420, "en": "Does Daniel Have the Code?", "where": "levelspecific_red [red_r_sinc_danielkill_01a] friendlyname"}
+{"sid": 8421, "en": "Search Daniel for the Code", "where": "levelspecific_red [red_r_sinc_danielkill_01b] friendlyname"}
+{"sid": 8423, "en": "Daniel Has the Code", "where": "levelspecific_red [red_r_sinc_daniel_01] friendlyname"}
+{"sid": 8426, "en": "Go to Dionysus Park", "where": "levelspecific_red [red_r_sinc_divertpump_01] friendlyname"}
+{"sid": 8429, "en": "Get to Dionysus Park!", "where": "levelspecific_red [red_r_sinc_entrdiony_02d] friendlyname"}
+{"sid": 8430, "en": "Almost to Dionysus Park", "where": "levelspecific_red [red_r_sinc_entrdiony_04a] friendlyname"}
+{"sid": 8431, "en": "Not Comin' Back Here", "where": "levelspecific_red [red_r_sinc_flood_01] friendlyname"}
+{"sid": 8432, "en": "Drain It First", "where": "levelspecific_red [red_r_sinc_gosanag_01] friendlyname"}
+{"sid": 8434, "en": "Find the Code", "where": "levelspecific_red [red_r_sinc_insidmaint_01] friendlyname"}
+{"sid": 8435, "en": "Well son, I do wish I could give ya the Rapture grand tour, but I'll have to save the lengthy version for my memoirs...Now, this here's the red light district. The kinda place you go to scratch an itch you're ashamed of - even in a town with no laws. Hell, before I met the missus, you an' I coulda come down here an' have ourselves a high old time.But it wasn't always so - the place started out as the masons' quarter, all builders an' architects, proper as you please. Like a lot of the ladies down here, Siren Alley was born with a more respectable name...but only God remembers what it was...", "where": "levelspecific_red [red_r_sinc_intro_01] entry"}
+{"sid": 8436, "en": "Sinclair's Tour", "where": "levelspecific_red [red_r_sinc_intro_01] friendlyname"}
+{"sid": 8437, "en": "No, no - we lost him, I saw him sink! Son, if you're still breathin', find a way into Dionysus Park an' meet up with us!", "where": "levelspecific_red [red_r_sinc_intro_06] entry"}
+{"sid": 8438, "en": "We Lost Him!", "where": "levelspecific_red [red_r_sinc_intro_06] friendlyname"}
+{"sid": 8439, "en": "Now hold on. Lamb hasn't licked us yet. You're right next to Siren Alley, chief...and I remember a pumpin' station back there.", "where": "levelspecific_red [red_r_sinc_intro_08] entry"}
+{"sid": 8440, "en": "Get to those pumps - an' you can jury rig 'em to drain out Dionysus Park instead! That'll letcha stroll right in after us.", "where": "levelspecific_red [red_r_sinc_intro_08] entry"}
+{"sid": 8441, "en": "Drain Dionysus Park", "where": "levelspecific_red [red_r_sinc_intro_08] friendlyname"}
+{"sid": 8442, "en": "Prepare for Flooding", "where": "levelspecific_red [red_r_sinc_killpchr_01] friendlyname"}
+{"sid": 8445, "en": "Make Ready", "where": "levelspecific_red [red_r_sinc_killpchr_02a] friendlyname"}
+{"sid": 8446, "en": "Search the Father for the Key", "where": "levelspecific_red [red_r_sinc_killpchr_03] friendlyname"}
+{"sid": 8448, "en": "Kid? Come on, wake up now... <b><i> There</b></i> you are -- I thought you'd given up the ghost! ", "where": "levelspecific_red [red_r_sinc_neardionys_01] entry"}
+{"sid": 8451, "en": "Draining the Floodwater", "where": "levelspecific_red [red_r_sinc_neardionys_01] friendlyname"}
+{"sid": 8452, "en": "Kid? Come on, wake up now... <b><i> there </b></i> you are - I thought you rode that torpedo into the great hereafter! ", "where": "levelspecific_red [red_r_sinc_neardionys_01a] entry"}
+{"sid": 8454, "en": "Slim Pickings", "where": "levelspecific_red [red_r_sinc_neardionys_01a] friendlyname"}
+{"sid": 8457, "en": "Simon Wales", "where": "levelspecific_red [red_r_sinc_nearmaint_02] friendlyname"}
+{"sid": 8458, "en": "The Pearl was among the ritziest lodgings in Rapture. But durin' the war, the residents put <b><i> themselves </b></i> up for sale... Daniel's office is on the top floor, I believe.", "where": "levelspecific_red [red_r_sinc_pinkpearl_01] entry"}
+{"sid": 8459, "en": "Daniel's Office", "where": "levelspecific_red [red_r_sinc_pinkpearl_01] friendlyname"}
+{"sid": 8460, "en": "Check the Pneumo", "where": "levelspecific_red [red_r_sinc_pneumo_01] friendlyname"}
+{"sid": 8462, "en": "Heads Up for Wales", "where": "levelspecific_red [red_r_sinc_preacher_01] friendlyname"}
+{"sid": 8463, "en": "Heads Up", "where": "levelspecific_red [red_r_sinc_preacher_02] friendlyname"}
+{"sid": 8464, "en": "Father Wales used to recruit for Lamb outta the cathouses an' flophouses, anywhere people had nothin' left but hope. ", "where": "levelspecific_red [red_r_sinc_preacher_03] entry"}
+{"sid": 8465, "en": "Almost makes a fella consider gettin' into the revival racket.", "where": "levelspecific_red [red_r_sinc_preacher_03] entry"}
+{"sid": 8466, "en": "Father Wales Recruiting", "where": "levelspecific_red [red_r_sinc_preacher_03] friendlyname"}
+{"sid": 8467, "en": "An Outlawed Religion", "where": "levelspecific_red [red_r_sinc_preacher_04] friendlyname"}
+{"sid": 8469, "en": "Scrounging The Place", "where": "levelspecific_red [red_r_sinc_quest_01] friendlyname"}
+{"sid": 8470, "en": "Ah, now through this junction is the rest o' the Alley, includin' the very pumpin' station we're after. Father Wales and his Bible thumpers live inside it.", "where": "levelspecific_red [red_r_sinc_quest_02] entry"}
+{"sid": 8471, "en": "Wales And His Followers", "where": "levelspecific_red [red_r_sinc_quest_02] friendlyname"}
+{"sid": 8472, "en": "Mm-hm. Looks like the good Father's kept up the code locks. Time was, only way to join with Doc Lamb was to beg an audience with Simon first...maybe you can locate one o' his people.", "where": "levelspecific_red [red_r_sinc_quest_03] entry"}
+{"sid": 8473, "en": "Begging For The Code", "where": "levelspecific_red [red_r_sinc_quest_03] friendlyname"}
+{"sid": 8474, "en": "Sounds like Wales's brother Daniel operates the Pink Pearl now. That's a high class brothel, son, on your side o' the door. See if you can find that code with Daniel.", "where": "levelspecific_red [red_r_sinc_quest_04] entry"}
+{"sid": 8475, "en": "A High Class Brothel", "where": "levelspecific_red [red_r_sinc_quest_04] friendlyname"}
+{"sid": 8476, "en": "The Pearl was among the ritziest lodgings in Rapture. But durin' the war, the residents put <b><i> themselves</b></i> up for sale by owner...", "where": "levelspecific_red [red_r_sinc_quest_06] entry"}
+{"sid": 8477, "en": "Daniel's office is on the top floor, I believe.", "where": "levelspecific_red [red_r_sinc_quest_06] entry"}
+{"sid": 8478, "en": "Residents For Sale By Owner", "where": "levelspecific_red [red_r_sinc_quest_06] friendlyname"}
+{"sid": 8480, "en": "Hunting Daniel", "where": "levelspecific_red [red_r_sinc_quest_07] friendlyname"}
+{"sid": 8481, "en": "Looting Daniel's Corpse", "where": "levelspecific_red [red_r_sinc_quest_09] friendlyname"}
+{"sid": 8482, "en": "Found the code, did ya? Alright, time to hightail it back to that door an' punch those numbers in.", "where": "levelspecific_red [red_r_sinc_quest_10] entry"}
+{"sid": 8483, "en": "Found The Code!", "where": "levelspecific_red [red_r_sinc_quest_10] friendlyname"}
+{"sid": 8484, "en": "Oh, son - It's Wales again! Damned holy roller's cut the power on ya - you're trapped 'til the back-ups kick in. I'll try to help you prepare for a dogpile! Check the Pneumo!", "where": "levelspecific_red [red_r_sinc_quest_11a] entry"}
+{"sid": 8485, "en": "The Preacher's Trap", "where": "levelspecific_red [red_r_sinc_quest_11a] friendlyname"}
+{"sid": 8486, "en": "Oh, son - It's Wales again! Damned holy roller's cut the power on ya - you're trapped 'til the back-ups kick in. Try to hold 'em off!", "where": "levelspecific_red [red_r_sinc_quest_11b] entry"}
+{"sid": 8487, "en": "Hold 'Em Off!", "where": "levelspecific_red [red_r_sinc_quest_11b] friendlyname"}
+{"sid": 8489, "en": "Atta boy, sport! We're all cheerin' - even ol' Tenenbaum nearly had herself a facial expression!", "where": "levelspecific_red [red_r_sinc_quest_15] entry"}
+{"sid": 8490, "en": "Now, I think you're closin' in on Simon's underground ''temple''. They're down in Pumping Station #5, the exact facility we need to commandeer.", "where": "levelspecific_red [red_r_sinc_quest_15] entry"}
+{"sid": 8491, "en": "Closing In On The Church", "where": "levelspecific_red [red_r_sinc_quest_15] friendlyname"}
+{"sid": 8492, "en": "Heads Up!", "where": "levelspecific_red [red_r_sinc_quest_18] friendlyname"}
+{"sid": 8493, "en": "You're going to need to kill Wales to get to the pump...he nearly destroyed our railcar the first time. He won't let you reach us alive.", "where": "levelspecific_red [red_r_sinc_quest_18a] entry"}
+{"sid": 8494, "en": "Must Kill Wales", "where": "levelspecific_red [red_r_sinc_quest_18a] friendlyname"}
+{"sid": 8495, "en": "Wales' Pump Control Key", "where": "levelspecific_red [red_r_sinc_quest_19] friendlyname"}
+{"sid": 8496, "en": "Get the Key off Wales", "where": "levelspecific_red [red_r_sinc_quest_20] friendlyname"}
+{"sid": 8497, "en": "A Tough Hombre", "where": "levelspecific_red [red_r_sinc_quest_21] friendlyname"}
+{"sid": 8498, "en": "Damn kid, we can see the floodwater recedin' all around the station! The pressure seal at Dionysus Park should break now. By the time you get there, the water should be low enough to enter. Get a move on!", "where": "levelspecific_red [red_r_sinc_quest_22] entry"}
+{"sid": 8499, "en": "FloodWater", "where": "levelspecific_red [red_r_sinc_quest_22] friendlyname"}
+{"sid": 8500, "en": "Get Outta There", "where": "levelspecific_red [red_r_sinc_return_03] friendlyname"}
+{"sid": 8501, "en": "Nearing the Pumping Station", "where": "levelspecific_red [red_r_sinc_rtrn2maint_01] friendlyname"}
+{"sid": 8502, "en": "Get Daniel!", "where": "levelspecific_red [red_r_sinc_topfloor_03] friendlyname"}
+{"sid": 8504, "en": "Hold On!", "where": "levelspecific_red [red_r_sinc_torpedotrn_01] friendlyname"}
+{"sid": 8507, "en": "Get to Pumping Station #5", "where": "levelspecific_red [red_r_sinc_usecode_03a] friendlyname"}
+{"sid": 8508, "en": "Delta! Are you with us? We are still moving -", "where": "levelspecific_red [red_r_tene_intro_05] entry"}
+{"sid": 8509, "en": "Are You With Us?", "where": "levelspecific_red [red_r_tene_intro_05] friendlyname"}
+{"sid": 8510, "en": "Delta...we are inside Dionysus Park now, but the place is flooded - we are trapped by water. The emergency pumps here have failed, so the park has sealed itself.", "where": "levelspecific_red [red_r_tene_intro_07] entry"}
+{"sid": 8511, "en": "Inside a Flooded Dionysus Park", "where": "levelspecific_red [red_r_tene_intro_07] friendlyname"}
+{"sid": 8512, "en": "Herr Delta, listen...I will not ask you to spare Wales as I did with Grace. He is too far gone... there is no saving him...if you find him, you must kill or be killed.", "where": "levelspecific_red [red_r_tene_quest_16] entry"}
+{"sid": 8513, "en": "Father Wales Must Die", "where": "levelspecific_red [red_r_tene_quest_16] friendlyname"}
+{"sid": 8514, "en": "...I...I fear even to <b><i> watch</b></i> through your eyes. The water itself is not the danger for you...but there is nothing more wild than animals in drowning panic. Beware...", "where": "levelspecific_red [red_r_tene_return_01] entry"}
+{"sid": 8515, "en": "Wild Animals", "where": "levelspecific_red [red_r_tene_return_01] friendlyname"}
+{"sid": 8516, "en": "You are almost to the airlock to Dionysus Park! Hurry now, back out into the ocean before you are sealed in with the flooding alarms!", "where": "levelspecific_red [red_r_tene_return_04a] entry"}
+{"sid": 8517, "en": "Closing In On Dionysus Park", "where": "levelspecific_red [red_r_tene_return_04a] friendlyname"}
+{"sid": 8518, "en": "You are almost at the airlock to Dionysus Park! Hurry now!", "where": "levelspecific_red [red_r_tene_return_04b] entry"}
+{"sid": 8519, "en": "Security Shutdown", "where": "levelspecific_red [red_securityswitch] friendlyname"}
+{"sid": 8520, "en": "Turret Controls", "where": "levelspecific_red [red_turretswitch] friendlyname"}
+{"sid": 8521, "en": "DEACTIVATE", "where": "levelspecific_red [red_turretswitch] useverbtext"}
+{"sid": 8524, "en": "Patching Rapture", "where": "levelspecific_wel [wel_l_cor_leaks_01] friendlyname"}
+{"sid": 8526, "en": "Improving on Suchong's Work", "where": "levelspecific_wel [wel_l_gilp_betterbond_01] friendlyname"}
+{"sid": 8527, "en": "Ryan: White is not black, Doctor Lamb -- down is not up, and straw is not gold. Look around you. Rapture is no miracle - it is a product of reason, impossible unless one and one are two, and A equates to A.", "where": "levelspecific_wel [wel_l_lamb_solvelamb_01] entry"}
+{"sid": 8528, "en": "Lamb: And yet... alone, each man is a prisoner to bias. Dream, delusion... or the pain of a phantom limb -- to one man, they are as real as rain.", "where": "levelspecific_wel [wel_l_lamb_solvelamb_01] entry"}
+{"sid": 8529, "en": "Reality is consensus... and the people are losing faith. Take a walk, Andrew. It is raining in Rapture... and you have simply <b><i> chosen</b></i> not to notice.", "where": "levelspecific_wel [wel_l_lamb_solvelamb_01] entry"}
+{"sid": 8530, "en": "Ryan vs Lamb: Reality", "where": "levelspecific_wel [wel_l_lamb_solvelamb_01] friendlyname"}
+{"sid": 8531, "en": "Know the Beast", "where": "levelspecific_wel [wel_l_lamb_toeleanor_02] friendlyname"}
+{"sid": 8532, "en": "These... <i> people</i> are hooked on some kind of genetic wonder-drug called ADAM. I've read the word ''Splicers'' scribbled on walls like a warning. One of them... cornered me, and Christ, his <b><i> face</b></i> - I had a gun, but I choked - and then out of nowhere we both heard this... <b><i> singing </b></i> and he took off like hell on wheels. ", "where": "levelspecific_wel [wel_l_mark_kitchen_01] entry"}
+{"sid": 8534, "en": "What Happened to the People?", "where": "levelspecific_wel [wel_l_mark_kitchen_01] friendlyname"}
+{"sid": 8535, "en": "There would <i> be</i> no Rapture without me. No city without the Atlantic Express. Ryan took his first grand tour of Rapture on my flagship coach! ", "where": "levelspecific_wel [wel_l_mill_railroad_01] entry"}
+{"sid": 8537, "en": "Just a Fad", "where": "levelspecific_wel [wel_l_mill_railroad_01] friendlyname"}
+{"sid": 8541, "en": "The Great Chain Rattles", "where": "levelspecific_wel [wel_l_ryan_mntlhlth_01] friendlyname"}
+{"sid": 8543, "en": "A Useful Tool", "where": "levelspecific_wel [wel_l_tene_situation_01] friendlyname"}
+{"sid": 8546, "en": "The Situation", "where": "levelspecific_wel [wel_l_tene_trainstatn_01] friendlyname"}
+{"sid": 8548, "en": "Father, It's Me", "where": "levelspecific_wel [wel_r_bsis_elnrgiftrm_01d] friendlyname"}
+{"sid": 8549, "en": "Citizens of Rapture, commit these images to memory - this is Subject Delta. ", "where": "levelspecific_wel [wel_r_lamb_ambush_01] entry"}
+{"sid": 8550, "en": "Behind that mask hides an enemy of the people, without soul or sympathy. It is in his nature to violate everything we hold dear. For home, for faith...and for <b><i> family</b></i> , it is our duty to take up arms and drive him back into the sea!", "where": "levelspecific_wel [wel_r_lamb_ambush_01] entry"}
+{"sid": 8551, "en": "Alerting the Media", "where": "levelspecific_wel [wel_r_lamb_ambush_01] friendlyname"}
+{"sid": 8552, "en": "I recognize you. That symbol on your hand marks you a dead man... yet here you are...", "where": "levelspecific_wel [wel_r_lamb_gotobooth_08] entry"}
+{"sid": 8553, "en": "Ten years, Subject Delta...Why now? This...this bears consideration...", "where": "levelspecific_wel [wel_r_lamb_gotobooth_08] entry"}
+{"sid": 8555, "en": "I had to shoot down the craft I led you to, Delta.", "where": "levelspecific_wel [wel_r_lamb_gotobooth_09] entry"}
+{"sid": 8556, "en": "Your... sacrifice was the only way Ryan's thugs would accept the loss of my daughter, Eleanor.", "where": "levelspecific_wel [wel_r_lamb_gotobooth_09] entry"}
+{"sid": 8557, "en": "I knew she would survive the crash, you see.", "where": "levelspecific_wel [wel_r_lamb_gotobooth_09] entry"}
+{"sid": 8558, "en": "How, I wonder...did you?", "where": "levelspecific_wel [wel_r_lamb_gotobooth_09] entry"}
+{"sid": 8559, "en": "Your Sacrifice Explained", "where": "levelspecific_wel [wel_r_lamb_gotobooth_09] friendlyname"}
+{"sid": 8560, "en": "Subject Delta, listen carefully. Rapture is in my care, now, and you are a dangerous relic of her former days. ", "where": "levelspecific_wel [wel_r_lamb_gotobooth_11a] entry"}
+{"sid": 8561, "en": "Andrew Ryan failed the people, but the dream of utopia is merely dormant.", "where": "levelspecific_wel [wel_r_lamb_gotobooth_11a] entry"}
+{"sid": 8562, "en": "Rebirth is coming.", "where": "levelspecific_wel [wel_r_lamb_gotobooth_11a] entry"}
+{"sid": 8563, "en": "Your...return poses a risk to the common good, one I'm afraid I cannot abide...", "where": "levelspecific_wel [wel_r_lamb_gotobooth_11a] entry"}
+{"sid": 8564, "en": "Counsel", "where": "levelspecific_wel [wel_r_lamb_gotobooth_11a] friendlyname"}
+{"sid": 8565, "en": "You, Delta, are a dangerous relic of our former days. Now, I have made it clear to these men that you are not to suffer.", "where": "levelspecific_wel [wel_r_lamb_gotobooth_13] entry"}
+{"sid": 8566, "en": "Not to Suffer", "where": "levelspecific_wel [wel_r_lamb_gotobooth_13] friendlyname"}
+{"sid": 8567, "en": "Ahh, you arrive...", "where": "levelspecific_wel [wel_r_lamb_staircase_01a] entry"}
+{"sid": 8568, "en": "Arrived", "where": "levelspecific_wel [wel_r_lamb_staircase_01a] friendlyname"}
+{"sid": 8569, "en": "No Place for You", "where": "levelspecific_wel [wel_r_lamb_staircase_01b] friendlyname"}
+{"sid": 8570, "en": "I know you will come for Eleanor to save yourself. But Rapture is in my care now, and I promise... you shall <b><i> never </b></i> reach her alive.", "where": "levelspecific_wel [wel_r_lamb_staircase_01c] entry"}
+{"sid": 8572, "en": "I know of your bond with Eleanor, Delta. To save yourself, you <b><i> will </b></i> come for her.", "where": "levelspecific_wel [wel_r_lamb_staircase_01d] entry"}
+{"sid": 8574, "en": "I know you... that symbol on your hand marks you a dead man. ", "where": "levelspecific_wel [wel_r_lamb_woobsy_01] entry"}
+{"sid": 8575, "en": "Ten years, Subject Delta... since I watched you put a gun to your head -- and pull the trigger.", "where": "levelspecific_wel [wel_r_lamb_woobsy_01] entry"}
+{"sid": 8576, "en": "I don't know how you survived, but the last time we met, I neglected to bury you. I shall make no such error now.", "where": "levelspecific_wel [wel_r_lamb_woobsy_01] entry"}
+{"sid": 8577, "en": "Gentlemen. Prepare the body.", "where": "levelspecific_wel [wel_r_lamb_woobsy_01] entry"}
+{"sid": 8578, "en": "Cleanup", "where": "levelspecific_wel [wel_r_lamb_woobsy_01] friendlyname"}
+{"sid": 8582, "en": "Act of Love", "where": "levelspecific_wel [wel_r_lamb_woobsy_01a] friendlyname"}
+{"sid": 8584, "en": "The name's Augustus Sinclair, sport. Esquire. It's a shame they cornered ol' Tenenbaum. She an' I shared a mutual interest in <b> Fontaine Headquarters</b> - the very same place you'll find Eleanor Lamb.", "where": "levelspecific_wel [wel_r_sinc_trainstn2_05] entry"}
+{"sid": 8586, "en": "Ol' Tenenbaum an' I share an interest in the ol' <b> Fontaine buildin'</b> - the very same place you'll find Eleanor Lamb.", "where": "levelspecific_wel [wel_r_sinc_trainstn2_05a] entry"}
+{"sid": 8588, "en": "Introduction and a Proposition", "where": "levelspecific_wel [wel_r_sinc_trainstn2_05a] friendlyname"}
+{"sid": 8590, "en": "In the Ticket Booth", "where": "levelspecific_wel [wel_r_tene_airlock_01b] friendlyname"}
+{"sid": 8591, "en": "We must leave this place. Now that Lamb has seen it, it is lost to us. But with you, at last - we can take the fight to her.", "where": "levelspecific_wel [wel_r_tene_ambush_03a] entry"}
+{"sid": 8592, "en": "Fontaine Futuristics is on the other side of the city and the railway is the only way there now.", "where": "levelspecific_wel [wel_r_tene_ambush_03a] entry"}
+{"sid": 8593, "en": "<i> Bitte</i> . Please...start the train for us.", "where": "levelspecific_wel [wel_r_tene_ambush_03a] entry"}
+{"sid": 8594, "en": "Start the Train", "where": "levelspecific_wel [wel_r_tene_ambush_03a] friendlyname"}
+{"sid": 8595, "en": "The test camera in your helmet, it broadcasts a kind of TV signal. I will watch through your eyes and help as I can.", "where": "levelspecific_wel [wel_r_tene_ambush_05] entry"}
+{"sid": 8596, "en": "Test Camera", "where": "levelspecific_wel [wel_r_tene_ambush_05] friendlyname"}
+{"sid": 8597, "en": "I send you some EVE through the Pneumo to restore your Plasmids. Hurry now!", "where": "levelspecific_wel [wel_r_tene_ambush_10] entry"}
+{"sid": 8598, "en": "Sends EVE", "where": "levelspecific_wel [wel_r_tene_ambush_10] friendlyname"}
+{"sid": 8599, "en": "Over Here", "where": "levelspecific_wel [wel_r_tene_booth_01] friendlyname"}
+{"sid": 8600, "en": "Zap them to stun, then strike them fast!", "where": "levelspecific_wel [wel_r_tene_electrohint_01] entry"}
+{"sid": 8601, "en": "More Electro-Bolt", "where": "levelspecific_wel [wel_r_tene_electrohint_01] friendlyname"}
+{"sid": 8602, "en": "Your Electro-Bolt stuns with a zap, but used in water it is the wrath of God!", "where": "levelspecific_wel [wel_r_tene_electrohint_02] entry"}
+{"sid": 8603, "en": "Electro-Bolt Explained", "where": "levelspecific_wel [wel_r_tene_electrohint_02] friendlyname"}
+{"sid": 8604, "en": "Zap them in the water, it is like the wrath of God!", "where": "levelspecific_wel [wel_r_tene_electrohint_03] entry"}
+{"sid": 8605, "en": "Zap in the Water", "where": "levelspecific_wel [wel_r_tene_electrohint_03] friendlyname"}
+{"sid": 8608, "en": "The name of <b><i> your </b></i> Little One is Eleanor Lamb. Daughter of Sofia. She is kept at Fontaine Futuristics, on the other side of the city. You must go there and <b><i> save her</b></i> ... before it is too late.", "where": "levelspecific_wel [wel_r_tene_elevator_01] entry"}
+{"sid": 8609, "en": "You and Your Goal", "where": "levelspecific_wel [wel_r_tene_elevator_01] friendlyname"}
+{"sid": 8610, "en": "Please... listen. When I left Rapture long ago...my only wish was to be forgotten. Now, I am dying - rotting from the inside. Yet I smile when I hear this news ...for it seemed I would be free from the past.", "where": "levelspecific_wel [wel_r_tene_elevator_03a] entry"}
+{"sid": 8611, "en": "But somehow, Sofia Lamb is making new Little Ones ...continuing my work... my sins. She rules the whole city from Fontaine Futuristics. To stop her, I must go there -- and I ask you to help me. To take the city back.", "where": "levelspecific_wel [wel_r_tene_elevator_03a] entry"}
+{"sid": 8612, "en": "Lamb Making New Little Sisters", "where": "levelspecific_wel [wel_r_tene_elevator_03a] friendlyname"}
+{"sid": 8613, "en": "If we make a deal to work together, I am thinking I can help to fix what they have done to you, to save the man inside the monster. With all the ADAM that Lamb is holding, I could make you human once more.", "where": "levelspecific_wel [wel_r_tene_elevator_04b] entry"}
+{"sid": 8614, "en": "Lamb's ADAM Could Help You", "where": "levelspecific_wel [wel_r_tene_elevator_04b] friendlyname"}
+{"sid": 8616, "en": "Lamb Tries to Stop You", "where": "levelspecific_wel [wel_r_tene_geardoor_02b] friendlyname"}
+{"sid": 8617, "en": "The body of Rapture is nearly dead. Sometimes, we must give it a little jolt, ja?", "where": "levelspecific_wel [wel_r_tene_getelectro_01a] entry"}
+{"sid": 8618, "en": "I am sending a Plasmid through the Pneumo for you. I do this in the hope that you will help us.", "where": "levelspecific_wel [wel_r_tene_getelectro_01a] entry"}
+{"sid": 8619, "en": "First Plasmid", "where": "levelspecific_wel [wel_r_tene_getelectro_01a] friendlyname"}
+{"sid": 8620, "en": "The lock is broken. You must use Electro-Bolt to zap it open.", "where": "levelspecific_wel [wel_r_tene_getelectro_02] entry"}
+{"sid": 8621, "en": "Electro-Bolt Lock", "where": "levelspecific_wel [wel_r_tene_getelectro_02] friendlyname"}
+{"sid": 8622, "en": "Splicers! Watch out!", "where": "levelspecific_wel [wel_r_tene_gotobooth_02] entry"}
+{"sid": 8623, "en": "Now, most who survive are like this. The Splicers crave the ADAM more and more - it rewrites the DNA even as it destroys the mind. ", "where": "levelspecific_wel [wel_r_tene_gotobooth_03] entry"}
+{"sid": 8624, "en": "The lust for ADAM brought war to Rapture... nearly ten years past.", "where": "levelspecific_wel [wel_r_tene_gotobooth_03] entry"}
+{"sid": 8625, "en": "Effects of ADAM", "where": "levelspecific_wel [wel_r_tene_gotobooth_03] friendlyname"}
+{"sid": 8626, "en": "Quick now, get to the elevator!", "where": "levelspecific_wel [wel_r_tene_gotobooth_12] entry"}
+{"sid": 8627, "en": "To the Elevator", "where": "levelspecific_wel [wel_r_tene_gotobooth_12] friendlyname"}
+{"sid": 8628, "en": "Lamb's splicers have shorted the elevator! I will try to repair from here...", "where": "levelspecific_wel [wel_r_tene_gotobooth_14] entry"}
+{"sid": 8629, "en": "Elevator out of Service", "where": "levelspecific_wel [wel_r_tene_gotobooth_14] friendlyname"}
+{"sid": 8630, "en": "The elevator is there! Get in!", "where": "levelspecific_wel [wel_r_tene_gotobooth_15] entry"}
+{"sid": 8631, "en": "Elevator is Ready", "where": "levelspecific_wel [wel_r_tene_gotobooth_15] friendlyname"}
+{"sid": 8632, "en": "Lamb Has Found You", "where": "levelspecific_wel [wel_r_tene_splic_02] friendlyname"}
+{"sid": 8633, "en": "Into the Elevator!", "where": "levelspecific_wel [wel_r_tene_staircase_03] friendlyname"}
+{"sid": 8634, "en": "So you are a Big Daddy.", "where": "levelspecific_wel [wel_r_tene_teneintro_02a] entry"}
+{"sid": 8635, "en": "You have found us, which means you understand our distress call. A Big Daddy who can reason ... is something unique. And for me, you are - what is the word? Godsend. ", "where": "levelspecific_wel [wel_r_tene_teneintro_02a] entry"}
+{"sid": 8636, "en": "Please. Come upstairs to the ticket window in the train station.", "where": "levelspecific_wel [wel_r_tene_teneintro_02a] entry"}
+{"sid": 8637, "en": "You Understand", "where": "levelspecific_wel [wel_r_tene_teneintro_02a] friendlyname"}
+{"sid": 8639, "en": "Splicers", "where": "levelspecific_wel [wel_r_tene_toolstrg_01a] friendlyname"}
+{"sid": 8640, "en": "Splicers Serve Lamb", "where": "levelspecific_wel [wel_r_tene_toolstrg_01b] friendlyname"}
+{"sid": 8641, "en": "Proper Tool", "where": "levelspecific_wel [wel_r_tene_toolstrg_02a] friendlyname"}
+{"sid": 8642, "en": "Open the Door", "where": "levelspecific_wel [wel_r_tene_toolstrg_02b] friendlyname"}
+{"sid": 8644, "en": "Farewell", "where": "levelspecific_wel [wel_r_tene_trainstn2_03b] friendlyname"}
+{"sid": 8646, "en": "Take the Train", "where": "levelspecific_wel [wel_r_tene_trainstn2_04] friendlyname"}
+{"sid": 8647, "en": "Shared Enemy", "where": "levelspecific_wel [wel_r_tene_woobsy_02] friendlyname"}
+{"sid": 8649, "en": "Here. In the ticket booth.", "where": "levelspecific_wel [wel_s_bsis_elnrgiftrm_01a] entry"}
+{"sid": 8662, "en": "\\nWhen someone who has spliced up ADAM can't maintain a constant supply, their bodies and minds begin falling apart. They crave ADAM more and more, eventually turning into so-called ''Splicers,'' who care only for their next fix.", "where": "manual [adam] entry"}
+{"sid": 8663, "en": "\\nA bottle of absinthe will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.", "where": "manual [absinthe] entry"}
+{"sid": 8664, "en": "Tap <Mapping=MouseWheelDownPressed> to switch your current weapon.", "where": "manual [changingweapons] entry"}
+{"sid": 8665, "en": "\\nFor example, Armor-Piercing bullets do more damage to metal opponents like Security Cameras and Turrets.", "where": "manual [damagetypes] entry"}
+{"sid": 8666, "en": "An EVE Hypo fully fills your EVE bar (no matter what its current level), so that you can use your Plasmids.", "where": "manual [evehypo] entry"}
+{"sid": 8667, "en": "The Little Sisters move through Rapture and collect ADAM from corpses.  After collecting ADAM, they return to their vents.", "where": "manual [gatherer] entry"}
+{"sid": 8668, "en": "\\nOr you can Harvest her immediately for a large ADAM reward.", "where": "manual [gatherer] entry"}
+{"sid": 8669, "en": "\\nThough you are a prototype Big Daddy yourself, the refinements to the production model Big Daddies present a formidable foe.  Be ready for a fight to the death if you engage one, and prepare with every advantage you may have -- Plasmids, traps, environmental hazards and security -- before you attack.", "where": "manual [protector] entry"}
+{"sid": 8670, "en": "\\nThere are three Upgrades for each weapon, but you must install the first two before the third is available.", "where": "manual [weaponupgrade] entry"}
+{"sid": 8671, "en": "\\nA pack of cigarettes will give you a very small boost of EVE.  WARNING:  May cause health complications.", "where": "manual [cigarettes] entry"}
+{"sid": 9037, "en": " Sorry to lock you out, Winston, but with Crichton snooping around, a girl can't take any chances. I left you a genie key in the R&D supply closet. It's dumped into the biohazard bindon't worry, every since the hoovers have been modded to get fat on bio-waste, the bins have been standing empty.", "where": "shockdesignerclasses [tennenbaummailbox] entry"}
+{"sid": 9039, "en": "Third valve, Father...you know what to do!", "where": "shockdesignerclasses [testworld_questlog] entry"}
+{"sid": 9040, "en": "Test_World", "where": "shockdesignerclasses [testworld_questlog] relevantlevel"}

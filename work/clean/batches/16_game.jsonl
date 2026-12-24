@@ -1,0 +1,715 @@
+{"sid": 3546, "en": "Press <Mapping=ShowHelp> to see your GOAL and the MAP.\\nYou can also get a HINT if you're stuck.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3547, "en": "Press <img src=Button_Dpad_Right> to use a FIRST AID KIT when WOUNDED.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3548, "en": "Press <Mapping=ConsumeMedHypo> to use a FIRST AID KIT when WOUNDED.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3549, "en": "PLASMIDS consume EVE with each use.\\nCollect EVE HYPOS to automatically restore EVE \\nwhen you run out.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3550, "en": "''The lab aides are starting to call them 'Big Daddies'... perhaps there's some genius to that. \\nBonded pairs... connected by a love that kills.'' \\n - Gil Alexander", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3551, "en": "''When you lose the innocence, it is gone forever. \\nA child is the test of us all.'' - Brigid Tenenbaum", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3552, "en": "The ARROW at the top of the screen\\nwill point the way to your current GOAL.\\nYou can turn it off from the OPTIONS MENU.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3553, "en": "Press <Mapping=ZoomCycle> to zoom with\\nranged weapons.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3554, "en": "Feeling cornered?\\nPress <img src=Button_B> to attack with a quick GUNBUTT attack.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3555, "en": "Feeling cornered?\\nPress <Mapping=GunButtAndDash> to attack with a quick GUNBUTT attack.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3556, "en": "Spend money to HEAL yourself at any HEALTH STATION.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3557, "en": "SEARCH fallen enemies for CASH and AMMO.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3558, "en": "SHOCKING a pool of water\\nFRIES anyone standing in it!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3560, "en": "Food items like SODA and CAKE are eaten automatically\\nand restore small amounts of Health and EVE.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3561, "en": "Consuming ALCOHOL restores a small amount of HEALTH\\nbut reduces a small amount of EVE.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3562, "en": "When you're low on AMMO, \\nremember to use your PLASMIDS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3563, "en": "''Rapture is changing. Link by link, the great \\nchain of industry is being reforged with a new form of \\ncapital: ADAM.'' - Andrew Ryan", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3564, "en": "''You would take your children here, to scare them \\naway from the surface. When they come out... \\nthey no longer care to see the sun.'' - Brigid Tenenbaum", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3565, "en": "Press <img src=Button_back> to check the HELP MENU\\nfor a variety of gameplay tips and world information.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3566, "en": "Press <Mapping=ShowHelp> to check the HELP MENU\\nfor a variety of gameplay tips and world information.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3567, "en": "Hack machines at a distance with the HACK TOOL.\\nPress <img src=Button_X> to hack when near a machine.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3568, "en": "Hack machines at a distance with the HACK TOOL.\\nPress <Mapping=HackHarvestAndExitScout> to hack when near a machine.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3569, "en": "Feel like a punch up?\\nThe DRILL SWING is your most powerful MELEE ATTACK\\nfor close quarters combat!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3570, "en": "Don't shoot TRAP RIVETS directly at enemies.\\nFire them at floors and walls to set deadly TRAPS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3571, "en": "HACKING does not pause the game.\\nKeep moving or seek cover while you hack!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3572, "en": "HACK a HEALTH STATION to reduce its COST\\nand HURT Splicers who try to heal from it!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3573, "en": "All ranged WEAPONS support three AMMO TYPES.\\nUse <img src=Button_DPad> to switch between them.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3574, "en": "All ranged WEAPONS support three AMMO TYPES.\\nUse <Mapping=AmmoSelectionUp> to switch between them.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3575, "en": "GENE TONICS make you stronger\\nby adding new abilities and traits.\\nThey take effect as soon as they are equipped.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3576, "en": "Spend your CASH at a VENDING machine to get AMMO, FIRST AID KITS, EVE HYPOS and other items.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3577, "en": "POWER TO THE PEOPLE stations let you upgrade\\n your weapons with larger clip sizes,\\nincreased damage and more!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3578, "en": "SEARCH containers throughout Rapture to find\\nAMMO, CASH and other useful SUPPLIES!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3579, "en": "ELECTRO BOLT temporarily disables \\nCAMERAS, TURRETS and BOTS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3580, "en": "Some doors can only be opened by\\nHACKING a nearby DOOR CONTROL panel.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3581, "en": "HACK a Security CAMERA to send BOTS against enemies instead of you!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3582, "en": "ANTI-PERSONNEL Ammo does\\nEXTRA DAMAGE against Splicers.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3583, "en": "You can end a SECURITY ALARM\\nby using a BOT SHUTDOWN STATION.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3584, "en": "When low on AMMO, you can always use TELEKINESIS to throw objects and EXPLOSIVES at your enemies.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3585, "en": "You can still use PLASMIDS while reloading your WEAPON.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3586, "en": "Security ALARMS will send enemy security bots\\nuntil the TIMER counts down to zero.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3587, "en": "FIRE can spread to nearby objects and enemies.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3588, "en": "''My folks lived in the St. Louis Hooverville in '32... \\nand the Drop is worse by a mile. But Doctor Lamb cares. \\nWe're still people to her.'' - Grace Holloway", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3589, "en": "''Survival of the Fittest. That's the rule in the Drop.\\nThe only rule.''  - Leo Hartwig", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3590, "en": "You need ADAM to purchase\\n new PLASMIDS, TONICS and UPGRADES,\\nbut it can only be obtained from LITTLE SISTERS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3591, "en": "Press and hold <img src=Button_X> to have your adopted LITTLE SISTER\\nguide you to the nearest ADAM corpse.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3592, "en": "Press and hold <Mapping=HandleReload> to have your adopted LITTLE SISTER\\nguide you to the nearest ADAM corpse.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3593, "en": "HACK the BOTS sent during a security alarm\\nto make them fight for you!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3594, "en": "BIG DADDIES are extremely challenging opponents.\\nTry coming up with a plan of attack before engaging one.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3595, "en": "Stop the needle in a BLUE ZONE while hacking \\nfor a different BONUS from each MACHINE.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3596, "en": "GENE TONICS are equipped separately from PLASMIDS,\\nbut you can equip any assortment you wish.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3597, "en": "ADOPT a LITTLE SISTER to gather ADAM\\nfrom corpses around Rapture.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3598, "en": "Spend ADAM at a GATHERER'S GARDEN to upgrade your health and EVE.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3599, "en": "SAFES always have valuable items inside.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3600, "en": "A BIG SISTER may come for you\\nany time you HARVEST or RESCUE a LITTLE SISTER.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3601, "en": "SHATTER frozen enemies by doing massive damage\\nto them before they THAW.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3602, "en": "You can RESCUE an adopted LITTLE SISTER\\nat any of the special VENTS scattered around Rapture.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3603, "en": "HACK a TURRET to make it shoot your enemies \\ninstead of you!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3604, "en": "Run to a HEALTH STATION when you're wounded.\\nSPLICERS will do the same!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3605, "en": "Brute Splicers are deadly at close range.\\nKeep your distance!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3606, "en": "Researching DEAD ENEMIES gets you minimal Research.\\nResearch the living for faster progress!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3607, "en": "Press and hold <img src=Button_Back> to get a HINT about your ACTIVE GOAL.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3608, "en": "Press and hold <Mapping=ShowHelp> to get a HINT about your ACTIVE GOAL.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3610, "en": "TRAP SPEARS can be moved using TELEKINESIS or destroyed by shooting them directly.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3611, "en": "ARMOR PIERCING Ammo does extra damage\\nagainst BIG DADDIES, TURRETS, CAMERAS \\nand SECURITY BOTS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3613, "en": "ELECTRO BOLT 2 can hit multiple enemies \\nwith CHAIN LIGHTNING. Upgrade today!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3614, "en": "Cycle these TIPS manually, by pressing <img src=Button_LB> or <img src=Button_RB>.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3615, "en": "You can only get ADAM from LITTLE SISTERS\\nby defeating their BIG DADDY first.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3616, "en": "HACK far away CAMERAS and TURRETS in safety\\nwith the HACK TOOL.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3618, "en": "''Siren Alley's the kinda place you go to scratch \\nan itch you're ashamed of... even in a town with no laws.''\\n- Augustus Sinclair", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3619, "en": "''Beneath the myth, 'God' is just a name for our \\nmoral duty to others. It is that impulse which \\nunites the Family.'' - Dr. Sofia Lamb", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3620, "en": "Choose the right genes for the job!\\nSwitch up your PLASMID and TONIC loadout\\nat a GENE BANK machine.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3621, "en": "While holding <Mapping=Fire>, press <img src=Button_B> to execute a DRILL DASH.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3622, "en": "While holding <Mapping=Fire>, press <Mapping=GunButtAndDash> to execute a DRILL DASH.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3623, "en": "Splicers will come running when you place\\na LITTLE SISTER down to GATHER. Prepare first\\nand use TRAPS and SECURITY to your advantage!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3624, "en": "Use the RESEARCH CAMERA on enemies before attacking\\n them to unlock DAMAGE BONUSES, GENE TONICS, and new ABILITIES.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3626, "en": "Many UPGRADED PLASMIDS can be CHARGED\\nfor different effects.\\nPress and hold <Mapping=UseActiveAbility> to CHARGE UP.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3627, "en": "Many UPGRADED PLASMIDS can be CHARGED\\nfor different effects.\\nPress and hold <Mapping=AltFire> to CHARGE UP.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3628, "en": "Use the HYPNOTIZE Plasmid on enemies to make them FIGHT each other.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3629, "en": "Press <img src=Button_back> to check your current\\nRESEARCH PROGRESS and see what REWARDS are in store.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3630, "en": "Press <Mapping=ShowHelp> to check your current\\nRESEARCH PROGRESS and see what REWARDS are in store.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3631, "en": "There is a limited number of \\nPOWER TO THE PEOPLE Stations.\\nChoose your weapon upgrades wisely!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3632, "en": "Underwater spaces may contain hidden ADAM SLUGS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3633, "en": "Once she comes for you, a BIG SISTER\\nwill hunt you relentlessly.\\nYou must defeat her to progress.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3634, "en": "Find RARE AMMO by going to AMMO BANDITO machines.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3635, "en": "AUTO-HACK DARTS can be fired from the HACK TOOL\\nto hack any machine instantly.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3636, "en": "A defeated BIG SISTER can always be searched for ADAM.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3637, "en": "Stop the needle in a BLUE ZONE\\nwhile hacking a VENDING MACHINE to get a FREE item.\\nLook in the slot below to pick it up.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3638, "en": "PLASMIDS can give you a variety of new powers\\n and abilities. Visit a Gatherer's Garden\\n to purchase or upgrade them.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3639, "en": "Each LITTLE SISTER can only gather ADAM twice\\nbefore she must be taken to a VENT.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3640, "en": "If an enemy is CHARGING, you can break the charge\\nwith a quick MELEE ATTACK before they hit.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3641, "en": "You can only equip a limited number of\\nTONICS and PLASMIDS.\\nBuy more SLOTS to increase this number.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3642, "en": "BIG DADDIES sometimes walk the halls of Rapture ALONE.\\nCheck to see if they have a LITTLE SISTER \\nbefore attacking them.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3643, "en": "Press <img src=Button_Back> to check your ACTIVE GOAL\\nin the Goals tab.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3644, "en": "Press <Mapping=ShowHelp> to check your ACTIVE GOAL\\nin the Goals tab.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3645, "en": "Brute Splicers are resistant to ELECTRICITY and FIRE.\\nUpgrade your Plasmids at a Gatherer's Garden to increase their power.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3646, "en": "Use TELEKINESIS to catch objects \\nthrown at you by enemies.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3647, "en": "PURCHASE additional PLASMID SLOTS at a\\nGATHERER'S GARDEN to equip more Plasmids.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3648, "en": "Upgrade your EVE at a GATHERER'S GARDEN \\nfor extended plasmid use.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3649, "en": "You can use TELEKINESIS to pick up\\n an enemy frozen in an ICE BLOCK.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3650, "en": "You can equip MULTIPLES of the same type of GENE TONIC\\nto increase the effects.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3651, "en": "Spend ADAM at a Gatherer's Garden\\n to upgrade your PLASMIDS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3652, "en": "Press <img src=Button_Back> and go to the MESSAGES tab\\nto replay RADIO MESSAGES and AUDIO DIARIES.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3653, "en": "Press <Mapping=ShowHelp> and go to the MESSAGES tab\\nto replay RADIO MESSAGES and AUDIO DIARIES.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3654, "en": "PURCHASE additional TONIC SLOTS\\nat a GATHERER'S GARDEN to equip\\nmore Gene Tonics at once.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3655, "en": "Brand new PLASMIDS, TONICS and UPGRADES\\ncan be found in each Gatherer's Garden.  Be sure to check back often!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3656, "en": "Only use Hypnotize 1 on a group of enemies.\\nA solo enemy will just attack you!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3658, "en": "Many PLASMIDS and UPGRADES are only available from a Gatherer's Garden.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3659, "en": "'''Power to the People'? Hell, I've met the people, friend... \\nan' they're a pack o' shaved monkeys run amok.''\\n- Augustus Sinclair", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3660, "en": "''Gonna splice up with Scout, then head down to the \\nladies' dressing rooms at the Adonis Resort!''\\n- Tommy Hanrahan", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3661, "en": "Stubborn machines getting you down?\\nInstall GENE TONICS to make HACKING easier.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3662, "en": "Some TONICS can only be obtained through RESEARCH.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3663, "en": "CYCLONE TRAP 2 can be CHARGED with another\\nPlasmid such as INCINERATE!, WINTER BLAST,\\n or ELECTRO BOLT.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3664, "en": "Make security CAMERAS work for you!\\nUse the SECURITY COMMAND Plasmid\\nor HACK cameras instead of just shooting them.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3665, "en": "The THIRD WEAPON UPGRADE for each weapon adds new,\\n special abilities, but only if you've already purchased the first two upgrades.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3666, "en": "Use the Hack Tool's MINI-TURRET Ammo\\n to defend an area from attackers.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3667, "en": "Maximize your RESEARCH progress by using a variety of PLASMIDS and WEAPONS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3668, "en": "Spend cash to BUYOUT a difficult hack\\nby pressing <img src=Button_x> during the hack.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3669, "en": "Spend cash to BUYOUT a difficult hack\\nby pressing <Mapping=HackHarvestAndExitScout> during the hack.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3670, "en": "You get ADAM whenever you GATHER with a Little Sister.\\nYou can GATHER twice with each one.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3671, "en": "Charge up HYPNOTIZE 2 until it turns GREEN \\nto BEFRIEND an enemy.\\nBefriended foes fight on your side for a limited time!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3673, "en": "Send enemy BOTS, CAMERAS and TURRETS at your\\nENEMIES with the SECURITY COMMAND Plasmid.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3674, "en": "WINTER BLAST 2 can freeze enemies in a solid ICE BLOCK.\\nIce Blocks always drop loot and freeze nearby enemies when shattered.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3675, "en": "SECURITY COMMAND 2 allows you to summon\\nFRIENDLY BOTS without setting off an alarm.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3676, "en": "The INSECT SWARM Plasmid will send out \\na deadly SWARM of bees to seek out \\nand attack distant or hidden enemies.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3677, "en": "Use DECOY to distract enemies,\\nleaving them vulnerable to attack!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3678, "en": "BIG SISTERS can HEAL by absorbing ADAM\\nfrom living and dead Splicers. If you see one run off, chase her down before she HEALS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3679, "en": "The SPEARGUN is highly effective at long ranges,\\nespecially when you aim for the head!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3681, "en": "Spider Splicers can be FROZEN or SHOCKED\\nwhile on walls or ceilings.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3682, "en": "Throw SECURITY COMMAND at far off places or targets\\nto send your friendly BOTS ahead of you.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3685, "en": "''Evolution is greed and fear, shaped by \\nbrutal selection pressure. We need no external devils - \\noriginal sin lies in the genes.'' - Dr. Sofia Lamb", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3686, "en": "''Stronger arm and sharper brain - \\nthat's why the future is Fontaine!''\\n- Fontaine Futuristics Jingle", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3687, "en": "Use PLASMIDS and WEAPONS\\nin creative combinations\\n for faster progress during RESEARCH.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3688, "en": "You can FREEZE some machines with WINTER BLAST to slow down the HACKING NEEDLE.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3689, "en": "The final DRILL UPGRADE allows you to REFLECT\\nbullets and projectiles back at attackers.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3690, "en": "The Alpha Series can be broken out of their charge attack\\nby a MELEE ATTACK just before they hit.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3691, "en": "Complete RESEARCH on tough enemies\\nfor COMBAT BONUSES against them.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3692, "en": "HACK the Rumbler's Mini-Turrets or use\\nSECURITY COMMAND to turn them against him.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3693, "en": "CYCLONE TRAP 3 allows you to place TRAPS on walls and ceilings.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3694, "en": "DECOY 2 reflects damage back \\nat enemies that attack the decoy.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3695, "en": "Prevent Houdini Splicers from TELEPORTING\\nby SHOCKING or FREEZING them.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3696, "en": "''In the house of upside down, cellar's top floor, \\nattic's ground. In the house of upside down, \\nfound is lost and lost is found.'' \\n- Little Sister Song", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3697, "en": "''Utopia is not a place, but a people. \\nIt will exist the moment we are fit to occupy it.''\\n- Dr. Sofia Lamb", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3698, "en": "''Love is just a chemical, no matter the origin. \\nWe give it meaning by choice.'' - Eleanor Lamb", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3699, "en": "''You do business as long as I have, and you learn to \\npick a brand name from the writin' on the wall.''\\n- Augustus Sinclair", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3700, "en": "Telekinesis 3 lets you pick up smaller LIVE ENEMIES.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3701, "en": "Scout 2 allows you to HACK machines safely while scouting.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3702, "en": "DECOY 3 damages attacking enemies\\nand gives it back to you as HEALTH.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3703, "en": "Enemies killed by INSECT SWARM 3 become \\nSWARM BOMBS that will release an additional\\nswarm when enemies walk near.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3704, "en": "Release <Mapping=UseActiveAbility> halfway\\nwhile holding an object with Telekinesis\\n to position it in front of your reticle as a shield.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3705, "en": "Hold <Mapping=AltFire> and <Mapping=TKShield>\\nwhile holding an object with Telekinesis\\n to position it in front of your reticle as a shield.", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3706, "en": "Spend your MONEY at a VENDING machine to get AMMO, FIRST AID KITS, and EVE HYPOS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3707, "en": "Brute Splicers are resistant to ELECTRICITY and FIRE.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3708, "en": "Before you set your Little Sister down to gather, \\nbe sure to get familiar with the area.\\n\\nFind any vending machines, cover, or other useful things \\nBEFORE the action starts.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3709, "en": "SPLICERS can use HEALTH STATIONS too!\\nHack them, destroy them, or just keep Splicers away.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3710, "en": "In the Protector Trials, your Little Sister\\n collects more ADAM the longer you keep Splicers AWAY from her.\\n Look for the ADAM MULTIPLIER as she gathers.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3711, "en": "Rescue your Little Sister quickly if she gets ATTACKED by a SPLICER.\\nYour ADAM MULTIPLIER will drop if she is menaced for too long.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3712, "en": "Don't worry about looting corpses.\\n In the Protector Trials, you automatically get MONEY\\n for each enemy you kill.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3713, "en": "Remember to set up TRAPS and DEFENSES\\n to protect against waves of attackers.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3714, "en": "Not all AMMO is available at the Circus of Values.\\n Find the Ammo Bandito for more specialized AMMO.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3715, "en": "Destroy a HEALTH station\\nand you will get a free First Aid Kit!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3716, "en": "With the HACK TOOL, hack VENDING MACHINES for cheaper prices,\\nor TURRETS to help fight enemies.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3717, "en": "Use SECURITY COMMAND 2 or 3\\nto summon friendly BOTS.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3718, "en": "Hack TURRETS at a distance\\nusing the HACK TOOL.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3719, "en": "Use the Hack Tool's MINI-TURRET Ammo\\n to help defend an area from attackers.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3720, "en": "If you start with the Hack Tool's MINI-TURRET Ammo,\\n you can purchase more at an Ammo Bandito VENDING machine.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3721, "en": "Some Trials have very limited WEAPONS and PLASMIDS available.\\nConsider using combinations you haven't previously tried!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3722, "en": "Use the HYPNOTIZE Plasmid to make Splicers FIGHT each other!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3723, "en": "DECOY 3 does damage to attacking enemies\\n and gives it back to you as HEALTH!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3724, "en": "''Mr. Ryan hired me to build a computer that could keep an entire city running on time- the Rapture Operational Data Interpreter Network. Folks call it 'The Thinker' for short.'' - C.M. Porter", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3725, "en": "''McClendon Robotics offers your customers the latest and greatest in automated convenience. Visit our Robotics Showroom in Minerva's Den for a demonstration today!'' - Advertisement", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3726, "en": "''Your possessions define you. Don't they deserve to be protected? \\nAir-Tite Archives offers the most secure choice that \\nyou can make.'' - Advertisement", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3727, "en": "''Rapture depends on The Thinker every day! Dispatching trains to commuters, making assembly lines more efficient,\\nand keeping the air fresh!'' - Advertisement", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3728, "en": "CHARGE UP your BURST CELL AMMO by holding <img src=Button_RT> before releasing it at an enemy!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3729, "en": "CHARGE UP your BURST CELL AMMO by holding <Mapping=Fire> before releasing it at an enemy!", "where": "shockgame [trainingmessagemanager] trainingtips.TextPC"}
+{"sid": 3730, "en": "''In my limited time as its master, The Thinker has shown me so much. My outlook was... limited, before.'' - Reed Wahl", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3731, "en": "''Sigma... must be removed from the equation.'' - Reed Wahl", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3732, "en": "Look away when the Lancer uses his ION FLASH ATTACK to avoid being temporarily blinded by it.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3733, "en": "There are three different kinds of SECURITY BOTS in Minerva's Den. Hack them all!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3734, "en": "Fiery Brute Splicers are immune to FIRE DAMAGE,\\njust as Wintry Houdini Splicers cannot be FROZEN.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3735, "en": "Keep an eye out for VACUUM BOTS - \\nthey may contain valuable items.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3736, "en": "GRAVITY WELL allows you to throw a superdense polyp which then bursts, sucking enemies and objects into a swirling vortex of destruction!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3737, "en": "When using GRAVITY WELL, aim carefully - \\nit can be dangerous to friendly bots!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3738, "en": "Charge up GRAVITY WELL 3 to splash searing ACID on nearby foes!", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3739, "en": "''The Thinker's perfect equation has predicted \\nyour every move, Sigma.'' - Reed Wahl ", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3740, "en": "Some SPLICERS are resistant to certain elemental attacks. Try different PLASMIDS and AMMO on difficult enemies.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3741, "en": "''Contact your supervisor immediately regarding any irregularities discovered in the mainframe's processes.''\\n- Evelyn Klein, Personnel Manager", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3742, "en": "There are no Power to the People stations in Minerva's Den. Upgraded versions of weapons can be found scattered throughout the levels.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3743, "en": "Press and hold <Mapping=OpenWeaponMenu> to bring up the WEAPON RADIAL.\\nThis pauses the game while open.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3744, "en": "FIRST AID KITS and EVE HYPOS can be used from the RADIAL MENU when things get hectic.", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 3745, "en": "Name ArmedFriendlyName in weapons.ini", "where": "shockgame [trapboltprojectile] armedfriendlyname"}
+{"sid": 3746, "en": "Name UnarmedFriendlyName in weapons.ini", "where": "shockgame [trapboltprojectile] unarmedfriendlyname"}
+{"sid": 3749, "en": "Magma Vent", "where": "shockgame [underwaterfireability] friendlyname"}
+{"sid": 3753, "en": "Hacked VENDING machines have more items and cheaper prices!\\n\\nGet a BLUE BONUS while hacking to drop a free item!", "where": "shockgame [vendingstation] hackingsuccessfeedbacktext"}
+{"sid": 5514, "en": "Equip Plasmid 7", "where": "bindings_perobjectconfig [equipability7] localizedcommandstring"}
+{"sid": 5515, "en": "Equip Plasmid 8", "where": "bindings_perobjectconfig [equipability8] localizedcommandstring"}
+{"sid": 5524, "en": "Exit Scout Mode", "where": "bindings_perobjectconfig [exitscout] localizedcommandstring"}
+{"sid": 5525, "en": "Fire Plasmid", "where": "bindings_perobjectconfig [fireplasmid] localizedcommandstring"}
+{"sid": 5526, "en": "Fire Weapon", "where": "bindings_perobjectconfig [fireweapon] localizedcommandstring"}
+{"sid": 5527, "en": "Gun Butt & Drill Dash", "where": "bindings_perobjectconfig [gunbuttanddash] localizedcommandstring"}
+{"sid": 5528, "en": "Reload Weapon & Daddy Sense", "where": "bindings_perobjectconfig [handlereload] localizedcommandstring"}
+{"sid": 5532, "en": "Next Plasmid", "where": "bindings_perobjectconfig [nextplasmid] localizedcommandstring"}
+{"sid": 5533, "en": "Next Weapon", "where": "bindings_perobjectconfig [nextweapon] localizedcommandstring"}
+{"sid": 5535, "en": "Previous Plasmid", "where": "bindings_perobjectconfig [previousplasmid] localizedcommandstring"}
+{"sid": 5536, "en": "Previous Weapon", "where": "bindings_perobjectconfig [previousweapon] localizedcommandstring"}
+{"sid": 5539, "en": "Show Map / What is This?", "where": "bindings_perobjectconfig [showhelp] localizedcommandstring"}
+{"sid": 5542, "en": "Telekinesis Shield", "where": "bindings_perobjectconfig [tkshield] localizedcommandstring"}
+{"sid": 5545, "en": "Big Daddy Doll", "where": "containers [bigdaddydoll_container] friendlyname"}
+{"sid": 5547, "en": "Filing Cabinet", "where": "containers [cabinetfilingmetal_container] friendlyname"}
+{"sid": 5548, "en": "Drawers", "where": "containers [cabinetstackeddrawersmetal_container] friendlyname"}
+{"sid": 5550, "en": "Cash Register", "where": "containers [cashregister_container] friendlyname"}
+{"sid": 5552, "en": "Rumbler", "where": "containers [deadslopro_container] friendlyname"}
+{"sid": 5554, "en": "Evidence Crate", "where": "containers [evidencecrate_container] friendlyname"}
+{"sid": 5555, "en": "Fish Crate", "where": "containers [fishcrate_container] friendlyname"}
+{"sid": 5558, "en": "Fridge", "where": "containers [gto_wallfridge_container] friendlyname"}
+{"sid": 5559, "en": "Shelf", "where": "containers [gul_shelf_container] friendlyname"}
+{"sid": 5562, "en": "Luggage", "where": "containers [luggage_container] friendlyname"}
+{"sid": 5563, "en": "Mail Tube", "where": "containers [mailtube_container] friendlyname"}
+{"sid": 5565, "en": "Present", "where": "containers [present4_container] friendlyname"}
+{"sid": 5566, "en": "Purse", "where": "containers [purse_container] friendlyname"}
+{"sid": 5567, "en": "Little Sister Reward", "where": "containers [savereward1np_container] friendlyname"}
+{"sid": 5574, "en": "Toolbox", "where": "containers [toolbox_container] friendlyname"}
+{"sid": 5576, "en": "Laser Security Bot", "where": "dlcai [securitybot_laser] friendlyname"}
+{"sid": 5577, "en": "Fiery Brute Splicer", "where": "dlcai [spawnedbrute_flame] friendlyname"}
+{"sid": 5578, "en": "Lancer", "where": "dlcai [spawnedlancer] friendlyname"}
+{"sid": 5579, "en": "TAKE", "where": "dlcai [spawnedlancerrangedweapon] useverbtext"}
+{"sid": 5580, "en": "Wintry Houdini Splicer", "where": "dlcai [spawnedmagicassassin] friendlyname"}
+{"sid": 5581, "en": "Electric Security Bot", "where": "dlcai [securitybot_lightning] friendlyname"}
+{"sid": 5582, "en": "Rocket Security Bot", "where": "dlcai [securitybot_rpg] friendlyname"}
+{"sid": 5583, "en": "Dead Lancer", "where": "dlccontainers [deadlancer_container] friendlyname"}
+{"sid": 5584, "en": "Operations Access Punchcard", "where": "dlcdesignerclasses [mda_opskey] friendlyname"}
+{"sid": 5585, "en": "Sincerely, Brent.", "where": "dlcdesignerclasses [mdb_officekey] description"}
+{"sid": 5586, "en": "Felix Birnbaum's Office Key", "where": "dlcdesignerclasses [mdb_officekey] friendlyname"}
+{"sid": 5587, "en": "Administrator Punchcard", "where": "dlcdesignerclasses [mdc_reedkey] friendlyname"}
+{"sid": 5588, "en": "Chewed Up Pencil", "where": "dlcdesignerclasses [mdc_reedpencil] friendlyname"}
+{"sid": 5589, "en": "Pocket Lint", "where": "dlcdesignerclasses [mdc_reedpocketlint] friendlyname"}
+{"sid": 5590, "en": "Upgraded Drill", "where": "dlcdesignerclasses [upgradeddrill] friendlyname"}
+{"sid": 5591, "en": "Upgraded Ion Laser", "where": "dlcdesignerclasses [upgradedlasergun] friendlyname"}
+{"sid": 5592, "en": "Upgraded Launcher", "where": "dlcdesignerclasses [upgradedlauncher] friendlyname"}
+{"sid": 5593, "en": "Upgraded Machine Gun", "where": "dlcdesignerclasses [upgradedmachinegun] friendlyname"}
+{"sid": 5594, "en": "Upgraded Rivet Gun", "where": "dlcdesignerclasses [upgradedrivetgun] friendlyname"}
+{"sid": 5595, "en": "Upgraded Shotgun", "where": "dlcdesignerclasses [upgradedshotgun] friendlyname"}
+{"sid": 5596, "en": "Vacuum Bot", "where": "dlcdesignerclasses [vaccumbot] friendlyname"}
+{"sid": 5598, "en": "Electromagnetic Lock", "where": "dlcdesignerclasses [vortexdoorlock] friendlyname"}
+{"sid": 5599, "en": "Electromagnetic Resistor", "where": "dlcdesignerclasses [vortexresistor] friendlyname"}
+{"sid": 5600, "en": "Canister", "where": "dlcdesignerclasses [dyn_aacanister] friendlyname"}
+{"sid": 5601, "en": "A deadly surprise lies in wait!", "where": "dlcplasmids [biogrenadeadvancedplasmid] flavordescription"}
+{"sid": 5602, "en": "Charge up your Gravity Well polyp to create a proximity trap! Watch as careless foes are swept off their feet.", "where": "dlcplasmids [biogrenadeadvancedplasmid] description"}
+{"sid": 5603, "en": "A flick of the wrist, a vortex of destruction!", "where": "dlcplasmids [biogrenadebasicplasmid] flavordescription"}
+{"sid": 5604, "en": "Toss a superdense ball of fluid that causes a powerful vacuum when it explodes! Nearby matter is drawn to the center, then flung away with enormous force!", "where": "dlcplasmids [biogrenadebasicplasmid] description"}
+{"sid": 5605, "en": "A swirling vortex not enough? Splash your foes with searing acid!", "where": "dlcplasmids [biogrenademasterplasmid] flavordescription"}
+{"sid": 5606, "en": "When enemies are flung away from the center of the Gravity Well, a burst of powerful acid follows, eating away at their flesh!", "where": "dlcplasmids [biogrenademasterplasmid] description"}
+{"sid": 5607, "en": "Bowl'em over! Daddy's home!", "where": "dlcplasmids [daddydash_tonic] flavordescription"}
+{"sid": 5608, "en": "Dash forward with your drill, barreling through your foes. Keep an eye on your drill fuel!", "where": "dlcplasmids [daddydash_tonic] description"}
+{"sid": 5609, "en": "Bring 'em on, bring them ALL on!", "where": "dlcplasmids [masterprotector_tonic] flavordescription"}
+{"sid": 5610, "en": "Having proved your mettle in the Protector Trials, your gathers take longer but give far greater rewards.", "where": "dlcplasmids [masterprotector_tonic] description"}
+{"sid": 5611, "en": "Master Protector", "where": "dlcplasmids [masterprotector_tonic] friendlyname"}
+{"sid": 5612, "en": "Special ammo for the airlock gating in Minerva B", "where": "dlcweapons [tracelousytechnicianelectricityammo] description"}
+{"sid": 5732, "en": "Fish", "where": "fxclass [fish_flopping] friendlyname"}
+{"sid": 5733, "en": "EAT", "where": "fxclass [fish_flopping] useverbtext"}
+{"sid": 5888, "en": "Tripod", "where": "gen_physics [gul_labcart] friendlyname"}
+{"sid": 5889, "en": "Crib", "where": "gen_physics [gul_crib] friendlyname"}
+{"sid": 5890, "en": "Broken Pistol", "where": "gen_physics [dyn_pistol] friendlyname"}
+{"sid": 6002, "en": "Fuel Station", "where": "interactiveobjects [fuelstation] friendlyname"}
+{"sid": 6003, "en": "REFILL", "where": "interactiveobjects [fuelstation] useverbtext"}
+{"sid": 6012, "en": "Volunteer", "where": "levelgeneral_sys [anylevel_radios] friendlyname"}
+{"sid": 6014, "en": "Back to the Train Station", "where": "levelgeneral_sys [sys_r_sinc_back2trn_01] friendlyname"}
+{"sid": 6015, "en": "Hack the Door Controls", "where": "levelgeneral_sys [sys_r_sinc_hackdrctrl_01] friendlyname"}
+{"sid": 6016, "en": "Use the Key in the Control Panel", "where": "levelgeneral_sys [sys_r_sinc_plugkey_01] friendlyname"}
+{"sid": 6017, "en": "Hack Darts in the Pneumo", "where": "levelgeneral_sys [sys_r_sinc_sndhackd_01] friendlyname"}
+{"sid": 8655, "en": "RESULT OF SUCCESSFUL HACK: Secured door is now unlocked.", "where": "machines [hackabledoorcontrol] hackingsuccessfeedbacktext"}
+{"sid": 8659, "en": "Barter Pneumo", "where": "machines [vending_common] friendlyname"}
+{"sid": 8689, "en": "Poster", "where": "minerva_a_nar [nonphysicalreactiveactor2] friendlyname"}
+{"sid": 8690, "en": "REMOVE", "where": "minerva_a_nar [nonphysicalreactiveactor2] useverbtext"}
+{"sid": 8698, "en": "Dispenser", "where": "nonphysicalreactiveobjects [dispenser] friendlyname"}
+{"sid": 8700, "en": "ADAM Slug", "where": "pickups [adamslug_pickup] friendlyname"}
+{"sid": 8701, "en": "GATHER", "where": "pickups [adamslug_pickup] useverbtext"}
+{"sid": 8702, "en": "A dose of aspirin will restore a moderate amount of EVE.", "where": "pickups [aspirinpickupitem] description"}
+{"sid": 8703, "en": "Aspirin", "where": "pickups [aspirinpickupitem] friendlyname"}
+{"sid": 8704, "en": "Auto Hack Ammo", "where": "pickups [autohackammo_pickup] friendlyname"}
+{"sid": 8709, "en": "This can of tasty beans will give you a small amount of Health.", "where": "pickups [cannedbeanspickupitem] description"}
+{"sid": 8710, "en": "Canned Beans", "where": "pickups [cannedbeanspickupitem] friendlyname"}
+{"sid": 8711, "en": "This can of delectable fruit will give you a small amount of Health.", "where": "pickups [cannedfruitpickupitem] description"}
+{"sid": 8712, "en": "Canned Fruit", "where": "pickups [cannedfruitpickupitem] friendlyname"}
+{"sid": 8714, "en": "A pack of cigarettes will give you a very small boost of EVE.\\n\\nWARNING:  May cause health complications.", "where": "pickups [cigarettespickupitem] description"}
+{"sid": 8715, "en": "SMOKE", "where": "pickups [cigarettes_pickups] useverbtext"}
+{"sid": 8717, "en": "DRINK", "where": "pickups [coffee_pickup] useverbtext"}
+{"sid": 8720, "en": "Take a swig of Dr. Hollcroft's wondrous Cure-All to refill some Health and EVE.", "where": "pickups [drhollcroftscureallpickupitem] description"}
+{"sid": 8721, "en": "Dr. Hollcroft's Cure All", "where": "pickups [drhollcroftscureallpickupitem] friendlyname"}
+{"sid": 8722, "en": "A jug of fresh water will restore a small amount of EVE.", "where": "pickups [freshwaterpickupitem] description"}
+{"sid": 8725, "en": "Distance Hack Ammo", "where": "pickups [hackammo_pickup] friendlyname"}
+{"sid": 8726, "en": "High Powered Rivets", "where": "pickups [highpowerrivet_pickup] friendlyname"}
+{"sid": 8728, "en": "A bottle of moonshine will restore a small amount of Health, but drain a small amount of EVE.", "where": "pickups [moonshinepickupitem] description"}
+{"sid": 8729, "en": "This can of processed meat will give you a small amount of Health.", "where": "pickups [pottedmeatpickupitem] description"}
+{"sid": 8730, "en": "Potted Meat", "where": "pickups [pottedmeatpickupitem] friendlyname"}
+{"sid": 8732, "en": "These canned sardines will give you a small amount of Health.", "where": "pickups [sardinespickupitem] description"}
+{"sid": 8734, "en": "The burst of caffeine from a bottle of soda will restore a small amount of EVE.", "where": "pickups [sodapickupitem] description"}
+{"sid": 8735, "en": "Hop Up Cola", "where": "pickups [sodapickupitem] friendlyname"}
+{"sid": 8736, "en": "Rivets", "where": "pickups [standardrivet_pickup] friendlyname"}
+{"sid": 8737, "en": "Trap Rivets", "where": "pickups [traprivet_pickup] friendlyname"}
+{"sid": 8738, "en": "Deployable Turrets", "where": "pickups [turretammo_pickup] friendlyname"}
+{"sid": 8740, "en": "The boost from vitamins will give you a small amount of Health.", "where": "pickups [vitaminspickupitem] description"}
+{"sid": 8744, "en": "Incinerate! EXPLOSION", "where": "plasmids [incinerationadvancedexplosionability] friendlyname"}
+{"sid": 8745, "en": "Incinerate Stream!", "where": "plasmids [incinerationstreamability] friendlyname"}
+{"sid": 8746, "en": "Winter Blast ", "where": "plasmids [winterblastbasicability] friendlyname"}
+{"sid": 8747, "en": "Get creative with your defenses!\\n\\nCharge up your Cyclone Traps with a variety of Plasmid powers!", "where": "plasmids [cyclonetrapadvancedplasmid] flavordescription"}
+{"sid": 8748, "en": "Charge up your TRAPS with Plasmids for a variety of effects!", "where": "plasmids [cyclonetrapadvancedplasmid] description"}
+{"sid": 8749, "en": "Need help defending what's yours? Teach intruders a lesson they'll never forget with Cyclone Trap from Ryan Industries.", "where": "plasmids [cyclonetrapbasicplasmid] flavordescription"}
+{"sid": 8750, "en": "Create TRAPS that launch Splicers into the air - and hurt them badly on the way down!", "where": "plasmids [cyclonetrapbasicplasmid] description"}
+{"sid": 8751, "en": "Turn any room into a deadly snare with Cyclone Trap 3! Charge your TRAPS with Plasmids for even more variety.\\n\\nIntruders will never know what hit them!", "where": "plasmids [cyclonetrapmasterplasmid] flavordescription"}
+{"sid": 8752, "en": "Place TRAPS on walls and ceilings!", "where": "plasmids [cyclonetrapmasterplasmid] description"}
+{"sid": 8753, "en": "Feeling overwhelmed? Even the odds with a more helpful Decoy!\\n\\nNow your Decoy will reflect damage back at his attackers, whittling away their health while they attack the wrong guy! ", "where": "plasmids [decoyadvancedplasmid] flavordescription"}
+{"sid": 8754, "en": "Creates a DECOY that draws attacks away from you and reflects damage back at foes.", "where": "plasmids [decoyadvancedplasmid] description"}
+{"sid": 8755, "en": "Enemies on your back? Distract their attention with a helpful decoy.\\n\\nThey take the heat...so you don't have to!", "where": "plasmids [decoybasicplasmid] flavordescription"}
+{"sid": 8757, "en": "Need a health boost?\\n\\nNow your Decoy not only reflects damage back at attackers, he'll also give you some back as health!", "where": "plasmids [decoymasterplasmid] flavordescription"}
+{"sid": 8758, "en": "Creates a DECOY that draws attacks away from you, reflects damage back and gives it to you as health.", "where": "plasmids [decoymasterplasmid] description"}
+{"sid": 8759, "en": "SHOCK multiple foes at once!\\n\\nPress and hold <Mapping=AltFire> to CHARGE up CHAIN LIGHTNING!", "where": "plasmids [electroboltadvancedplasmid] flavordescription"}
+{"sid": 8760, "en": "Stun multiple opponents with the power of CHAIN LIGHTNING!", "where": "plasmids [electroboltadvancedplasmid] description"}
+{"sid": 8761, "en": "Don't be a dolt -- use Electro Bolt!\\nRemember, stunned enemies are HIGHLY VULNERABLE to melee attacks.", "where": "plasmids [electroboltbasicplasmid] flavordescription"}
+{"sid": 8763, "en": "Now every attack causes CHAIN LIGHTNING!\\nPress and hold <Mapping=AltFire> to CHARGE to release a continous ELECTRICAL STORM.", "where": "plasmids [electroboltmasterplasmid] flavordescription"}
+{"sid": 8764, "en": "Become a master of electricity with the power of ELECTRICAL STORM.", "where": "plasmids [electroboltmasterplasmid] description"}
+{"sid": 8765, "en": "Press and hold <Mapping=AltFire> to CHARGE UP a BEFRIEND attack and gain a new ally!\\n\\n(Big Daddies and Brutes can not be BEFRIENDED.)", "where": "plasmids [hypnotizeadvancedplasmid] flavordescription"}
+{"sid": 8766, "en": "\\nCharge up to BEFRIEND splicers to join your cause!", "where": "plasmids [hypnotizeadvancedplasmid] description"}
+{"sid": 8767, "en": "Confuse your foes into attacking each other!", "where": "plasmids [hypnotizebasicplasmid] flavordescription"}
+{"sid": 8768, "en": "\\nCauses enemies to become HYPNOTIZED and attack anyone nearby!", "where": "plasmids [hypnotizebasicplasmid] description"}
+{"sid": 8769, "en": "Press and hold <Mapping=AltFire> to CHARGE UP a BEFRIEND attack that works on Big Daddies and Brutes!\\nAdd another Big Daddy to your side! ", "where": "plasmids [hypnotizemasterplasmid] flavordescription"}
+{"sid": 8770, "en": "\\n\\nNow you can BEFRIEND the big boys!", "where": "plasmids [hypnotizemasterplasmid] description"}
+{"sid": 8771, "en": "Set multiple foes on fire at once!\\nPress and hold <Mapping=AltFire> to CHARGE UP an explosive FIRE BOMB.", "where": "plasmids [incinerationadvancedplasmid] flavordescription"}
+{"sid": 8772, "en": "Light up the room with the new FIRE BOMB ability!", "where": "plasmids [incinerationadvancedplasmid] description"}
+{"sid": 8773, "en": "Incineration: when it absolutely positively has to erupt in flames, don't wait -- Incinerate! ", "where": "plasmids [incinerationbasicplasmid] flavordescription"}
+{"sid": 8774, "en": "Set objects and creatures ON FIRE.\\nAges 12 and up.", "where": "plasmids [incinerationbasicplasmid] description"}
+{"sid": 8775, "en": "Now every use of Incinerate sets off a FIRE BOMB.\\nPress and hold <Mapping=AltFire> to CHARGE UP a continous ERUPTION of flame!", "where": "plasmids [incinerationmasterplasmid] flavordescription"}
+{"sid": 8776, "en": "Set the world on fire with the new ERUPTION ability!", "where": "plasmids [incinerationmasterplasmid] description"}
+{"sid": 8777, "en": "Get the drop on machines before they even see you!\\n\\nThis upgrade to Scout can use Plasmids and hack machines for a small EVE cost.", "where": "plasmids [scoutadvancedplasmid] flavordescription"}
+{"sid": 8778, "en": "Your invisible SCOUT can HACK security!", "where": "plasmids [scoutadvancedplasmid] description"}
+{"sid": 8779, "en": "Danger lurking around every corner?\\n\\nScout ahead and get the drop on your attackers with your Plasmids!\\nWhen in doubt - Scout it out!", "where": "plasmids [scoutbasicplasmid] flavordescription"}
+{"sid": 8780, "en": "Move through the world as an invisible, Plasmid-wielding SCOUT!", "where": "plasmids [scoutbasicplasmid] description"}
+{"sid": 8781, "en": "Get the drop on machines before they even see you!\\n\\nThis final version of Scout can use Plasmids and hack machines for a small EVE cost.", "where": "plasmids [scoutmasterplasmid] flavordescription"}
+{"sid": 8782, "en": "Scout 3 ", "where": "plasmids [scoutmasterplasmid] friendlyname"}
+{"sid": 8783, "en": "Never be caught without some backup!\\n\\nPress and hold <Mapping=AltFire> to SUMMON A BOT whenever you wish -- no need to set off an alarm!", "where": "plasmids [securitycommandadvancedplasmid] flavordescription"}
+{"sid": 8784, "en": "Call in a friend with the added ability to SUMMON BOTS.", "where": "plasmids [securitycommandadvancedplasmid] description"}
+{"sid": 8785, "en": "Take control of Rapture Security with Security Command!\\n\\nEnemy Security and your own friendly bots and turrets will follow the blue ball and attack with deadly force!", "where": "plasmids [securitycommandbasicplasmid] flavordescription"}
+{"sid": 8786, "en": "Retarget CAMERAS, BOTS and TURRETS at your whim!", "where": "plasmids [securitycommandbasicplasmid] description"}
+{"sid": 8787, "en": "Now your SUMMONED BOT buddies are the most powerful bots in Rapture!\\n\\nPress and hold <Mapping=AltFire> to Summon an ELITE BOT!", "where": "plasmids [securitycommandmasterplasmid] flavordescription"}
+{"sid": 8788, "en": "Summon UPGRADED BOTS with Security Command 3!", "where": "plasmids [securitycommandmasterplasmid] description"}
+{"sid": 8789, "en": "It's Bring Your Daughter to Work Day!\\n\\nSummon Eleanor in her Big Sister form to help even the odds in overwhelming battles.", "where": "plasmids [summonbigsisterplasmid] flavordescription"}
+{"sid": 8790, "en": "Summon Eleanor for a little help.", "where": "plasmids [summonbigsisterplasmid] description"}
+{"sid": 8791, "en": "Now your swarms will split in two and jump from target to target!", "where": "plasmids [swarmadvancedplasmid] flavordescription"}
+{"sid": 8792, "en": "Keep the room jumping with a more effective Insect Swarm!", "where": "plasmids [swarmadvancedplasmid] description"}
+{"sid": 8793, "en": "Nothing clears a room like swarms of stinging bees. Perfect for flushing out unwanted guests!\\n\\n(Warning: not recommended for users with allergies.)", "where": "plasmids [swarmbasicplasmid] flavordescription"}
+{"sid": 8794, "en": "Release a swarm of stinging INSECTS that seek out enemies.", "where": "plasmids [swarmbasicplasmid] description"}
+{"sid": 8796, "en": "Turn fallen foes into deadly traps!\\n\\nNow your swarms will make nests in the bodies of your enemies, resulting in proximity triggered SWARM BOMBS when enemies walk near.", "where": "plasmids [swarmmasterplasmid] flavordescription"}
+{"sid": 8797, "en": "Keep your insects working for you with the new SWARM BOMB ability.", "where": "plasmids [swarmmasterplasmid] description"}
+{"sid": 8798, "en": "Throw objects with more force! Turn the world into your weapon!", "where": "plasmids [telekinesisadvancedplasmid] flavordescription"}
+{"sid": 8799, "en": "Stronger Telekinesis allows you to throw harder for more damage!", "where": "plasmids [telekinesisadvancedplasmid] description"}
+{"sid": 8800, "en": "Pick up big stuff with your mind. Throw it at your enemies. What else do you need to know?", "where": "plasmids [telekinesisbasicplasmid] flavordescription"}
+{"sid": 8802, "en": "Now you can pick up smaller foes while they're still alive!\\n\\nHold<Mapping=AltFire> to move them in front of your reticle.", "where": "plasmids [telekinesismasterplasmid] flavordescription"}
+{"sid": 8803, "en": "Pick up live enemies and throw them around!", "where": "plasmids [telekinesismasterplasmid] description"}
+{"sid": 8804, "en": "Keep your foes on ice for even longer!\\n\\nPress and hold <Mapping=AltFire> to CHARGE UP a freezing ICE BLOCK.", "where": "plasmids [winterblastadvancedplasmid] flavordescription"}
+{"sid": 8805, "en": "Freeze your foes in a solid ICE BLOCK!", "where": "plasmids [winterblastadvancedplasmid] description"}
+{"sid": 8807, "en": "Freeze your foes in place. Shatter them into a thousand pieces! ", "where": "plasmids [winterblastbasicplasmid] description"}
+{"sid": 8808, "en": "Now every Winter Blast puts foes in an ICE BLOCK.\\n\\nPress and hold <Mapping=AltFire> to charge up a continuous ICICLE ASSAULT!", "where": "plasmids [winterblastmasterplasmid] flavordescription"}
+{"sid": 8809, "en": "Freeze and shatter multiple foes with continuous ICICLE ASSAULT ability!", "where": "plasmids [winterblastmasterplasmid] description"}
+{"sid": 8810, "en": "You have no CASH.", "where": "prefab_jukebox [actionprintclientmessage3] messagetext"}
+{"sid": 8829, "en": "Gil's Genetic Key", "where": "questitems [aby_genetickey_item] friendlyname"}
+{"sid": 8830, "en": "Gil's Genetic key", "where": "questitems [aby_gilgenkey] friendlyname"}
+{"sid": 8831, "en": "ADAM Infused Plant", "where": "questitems [aby_lureingredient_item] friendlyname"}
+{"sid": 8832, "en": "Key to Rapture", "where": "questitems [ede_adammachinekey_item] friendlyname"}
+{"sid": 8833, "en": "Your Equipment", "where": "questitems [ede_yourequipment_item] friendlyname"}
+{"sid": 8834, "en": "Little Sister Antidote", "where": "questitems [edu_littlesisterantidote_item] friendlyname"}
+{"sid": 8835, "en": "Security Override Key", "where": "questitems [edu_lockdownkey_item] friendlyname"}
+{"sid": 8836, "en": "Stanley's Override Key", "where": "questitems [gal_exitkey_item] friendlyname"}
+{"sid": 8837, "en": "Syringe", "where": "questitems [gal_questhypo_item] friendlyname"}
+{"sid": 8839, "en": "Grace's Override Key", "where": "questitems [gto_genetickey_item] friendlyname"}
+{"sid": 8840, "en": "Pinwheel", "where": "questitems [gto_memento_item] friendlyname"}
+{"sid": 8841, "en": "Tenement Key", "where": "questitems [gto_tenementkey_item] friendlyname"}
+{"sid": 8842, "en": "Sinclair's Key", "where": "questitems [gul_gulaglockdownkey_item] friendlyname"}
+{"sid": 8843, "en": "Ticket", "where": "questitems [questpickupitems] friendlyname"}
+{"sid": 8845, "en": "Daniel's Office Key", "where": "questitems [red_officekey_item] friendlyname"}
+{"sid": 8846, "en": "Pump Control Key", "where": "questitems [red_pumpcontrolkey_item] friendlyname"}
+{"sid": 8886, "en": "Default AIWeapon Name", "where": "shockai [aiweapon] friendlyname"}
+{"sid": 8887, "en": "Melee Thug Club", "where": "shockai [assassinmeleeweapon] friendlyname"}
+{"sid": 8888, "en": "GATHER ADAM", "where": "shockai [booty] deploygathererverbtext"}
+{"sid": 8889, "en": "Mini Turret", "where": "shockai [deployableturret] friendlyname"}
+{"sid": 8890, "en": "Grenade", "where": "shockai [edendaddygrenadeweapon] friendlyname"}
+{"sid": 8892, "en": "Vent", "where": "shockai [gatherervent] friendlyname"}
+{"sid": 8893, "en": "SUMMON A LITTLE SISTER", "where": "shockai [gatherervent] useverbtext"}
+{"sid": 8895, "en": "STRIP", "where": "shockai [meleethugclub] useverbtext"}
+{"sid": 8896, "en": "Tommy Gun", "where": "shockai [rangedaggressormachinegun] friendlyname"}
+{"sid": 8898, "en": "Set in AI.ini Security Bot (Dormant)", "where": "shockai [securitybot] dormantstring"}
+{"sid": 8899, "en": "Set in AI.ini Security Bot (Deactivated)", "where": "shockai [securitybot] deactivatedstring"}
+{"sid": 8900, "en": "REACTIVATE", "where": "shockai [securitybot] activateuseverbstring"}
+{"sid": 8902, "en": "Alyssa", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8903, "en": "Casey", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8904, "en": "Waldo", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8905, "en": "Geoffrey", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8906, "en": "Raymond", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8907, "en": "David", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8908, "en": "Zachary", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8909, "en": "Melissa", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8910, "en": "Annie", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8911, "en": "Erin", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8912, "en": "Emily", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8913, "en": "Stuart", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8914, "en": "Jacques", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8915, "en": "Jeeves", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8916, "en": "Jordan", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8917, "en": "Marcus", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8918, "en": "Willard", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8919, "en": "Jimmy", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8920, "en": "Jenny", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8921, "en": "Jean-Paul", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8922, "en": "Mitzi", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8923, "en": "Tommy", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8924, "en": "Rebecca", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8925, "en": "Spot", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8926, "en": "Ogburn", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8927, "en": "Harvey", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8928, "en": "Patches", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8929, "en": "Bubba", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8930, "en": "Frederique", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8931, "en": "Armando", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8932, "en": "Melanie", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8933, "en": "Albert", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8934, "en": "Diego", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8935, "en": "Edward", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8936, "en": "Ruth", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8937, "en": "Dusty", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8938, "en": "Rachel", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8939, "en": "Steven", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8940, "en": "Scoops", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8941, "en": "Tynan", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8942, "en": "Karla", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8943, "en": "Eva", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8944, "en": "Buddy", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8945, "en": "Slim", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8946, "en": "Benjamin", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8947, "en": "Phineas", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8948, "en": "Michael", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8949, "en": "Stretch", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8950, "en": "Buzz", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8951, "en": "Clyde", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8952, "en": "Blinky", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8953, "en": "Pinky", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8954, "en": "Mario", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8955, "en": "PJ", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8956, "en": "Kyle", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8957, "en": "Dione", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8958, "en": "Kim", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8959, "en": "Leonard", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8960, "en": "Roseanna", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8961, "en": "Gloria", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8962, "en": "Gigi", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8963, "en": "Tobey", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8964, "en": "Garrett", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8965, "en": "Emmy", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8966, "en": "Martin", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8967, "en": "Ada", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8968, "en": "Wayde", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8969, "en": "Kenneth", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8970, "en": "Whitney", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8971, "en": "Thoroughgood", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8972, "en": "Conor", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8973, "en": "Charles", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8974, "en": "Julian", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8975, "en": "Garth", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8976, "en": "Scotty", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8977, "en": "Monte", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8978, "en": "Candace", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8979, "en": "Richard", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8980, "en": "Randy", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8981, "en": "Howie", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8982, "en": "Josh", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8983, "en": "Dean", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8984, "en": "Mack", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8985, "en": "Hogarth", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8986, "en": "Madeline", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8987, "en": "Dallas", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8988, "en": "Clarke", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8989, "en": "Mathieu", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8990, "en": "Sean", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8991, "en": "Aaron", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8992, "en": "Alfonso", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8993, "en": "Jasper", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8994, "en": "Leigh", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8995, "en": "Alexander", "where": "shockai [securitybot] adoptedbotnames"}
+{"sid": 8996, "en": "Hacked SECURITY BOTS are friendly and will attack your enemies.\\n\\nGet a BLUE BONUS while hacking to upgrade their damage.", "where": "shockai [securitybot] hackingsuccessfeedbacktext"}
+{"sid": 8997, "en": "Destroyed Bot", "where": "shockai [securitybot] corpsestring"}
+{"sid": 8998, "en": "Destroyed Security Camera", "where": "shockai [securitycameradeadbody] friendlyname"}
+{"sid": 8999, "en": "FriendlyName not configured in AI.ini for this AI", "where": "shockai [shockai] friendlyname"}
+{"sid": 9000, "en": "GATHER SPEARS", "where": "shockai [shockai] collectcrossbowsverbtext"}
+{"sid": 9001, "en": "Repair", "where": "shockai [turret] repairuseverbstring"}
+{"sid": 9002, "en": "Hacked TURRETS are friendly and will attack your enemies.\\n\\nGet a BLUE BONUS while hacking to upgrade their damage.", "where": "shockai [turret] hackingsuccessfeedbacktext"}
+{"sid": 9003, "en": "Destroyed Turret", "where": "shockai [turret] corpsestring"}
+{"sid": 9004, "en": "Rubble", "where": "shockaiclasses [brutethrowobjectweapon] friendlyname"}
+{"sid": 9005, "en": "Penetrator Machine Gun Rounds", "where": "shockaiclasses [maddaddymachinegun_armorpiercingbulletammo] friendlyname"}
+{"sid": 9007, "en": "Pew Pew", "where": "shockaiclasses [spfturretspawnerweapon] friendlyname"}
+{"sid": 9008, "en": "Elite Security Bot", "where": "shockaiclasses [securitybot_summonedmaster] friendlyname"}
+{"sid": 9009, "en": "Prisoner", "where": "shockaiclasses [spawnedassassin_gulag_helpless] friendlyname"}
+{"sid": 9011, "en": "Elite Bouncer", "where": "shockaiclasses [spawnedbouncer_gallery] friendlyname"}
+{"sid": 9012, "en": "Elite Brute Splicer", "where": "shockaiclasses [spawnedbrute_gulag_prisonguard] friendlyname"}
+{"sid": 9013, "en": "Rapture Citizen", "where": "shockaiclasses [spawnedhumanaggressorsmg_eden_lambite] friendlyname"}
+{"sid": 9014, "en": "Rocket Turret", "where": "shockaiclasses [rpgturret] friendlyname"}
+{"sid": 9015, "en": "SMG Turret", "where": "shockaiclasses [smgturret] friendlyname"}
+{"sid": 9016, "en": "Hacked CAMERAS work for you, spotting enemies and sending Security Bots after them.\\n\\nGet a BLUE BONUS while hacking for a longer friendly alarm!", "where": "shockaiclasses [securitycamera_base] hackingsuccessfeedbacktext"}
+{"sid": 9017, "en": "Destroyed Camera", "where": "shockaiclasses [securitycamera_base] corpsestring"}
+{"sid": 9019, "en": "An EVE Hypo restores your EVE to your current maximum capacity.", "where": "shockdesignerclasses [bioammohypo] description"}
+{"sid": 9021, "en": "A First Aid Kit contains a variety of healing agents designed to regenerate tissue at the genetic level.\\n\\nUsing one restores your HEALTH to its current maximum capacity.", "where": "shockdesignerclasses [medhypo] description"}
+{"sid": 9024, "en": "Genetic Key", "where": "shockdesignerclasses [containermessage] friendlyname"}
+{"sid": 9025, "en": "LOOT TABLES NOT SET UP", "where": "shockdesignerclasses [containermessage1] friendlyname"}
+{"sid": 9026, "en": "REPORT AS A BUG", "where": "shockdesignerclasses [containermessage2] friendlyname"}
+{"sid": 9030, "en": "Fortune Teller", "where": "shockdesignerclasses [fortuneteller] friendlyname"}
+{"sid": 9033, "en": "Newspaper", "where": "shockdesignerclasses [narrativecollectibleitem_abyss_gilalexander&thefailedutopianproject] friendlyname"}
+{"sid": 9035, "en": "Narrative Collectible", "where": "shockdesignerclasses [narrativecollectibles] friendlyname"}
+{"sid": 9041, "en": "Destroy the Third Valve", "where": "shockdesignerclasses [testworld_questlog] friendlyname"}
+{"sid": 9042, "en": "Coin Slot", "where": "shockdesignerclasses [turnstilecoinslot] friendlyname"}
+{"sid": 9043, "en": "INSERT 5 DOLLARS", "where": "shockdesignerclasses [turnstilecoinslot] useverbtext"}
+{"sid": 9045, "en": "HUG", "where": "shockleveldesignerclasses [holdablebigsister] useverbtext"}
+{"sid": 9046, "en": "Cindy Meltzer", "where": "spawning [gatherersloprocindy] friendlyname"}
+{"sid": 9047, "en": "Airlock Control", "where": "switches [airlockcontrolswitch] friendlyname"}
+{"sid": 9048, "en": "CYCLE", "where": "switches [airlockcontrolswitch] useverbtext"}
+{"sid": 9049, "en": "START TRAIN", "where": "switches [trainswitch] useverbtext"}
+{"sid": 9050, "en": "Tired of constantly scrounging for ammo? Arms Race helps you find those extra rounds you'd otherwise miss.", "where": "tonics [ammosalvageincrease_tonic] flavordescription"}
+{"sid": 9051, "en": "You are able to salvage more ammunition from bodies and containers.", "where": "tonics [ammosalvageincrease_tonic] description"}
+{"sid": 9052, "en": "Arms Race", "where": "tonics [ammosalvageincrease_tonic] friendlyname"}
+{"sid": 9053, "en": "Useful in any hazardous situation, Armored Shell 2 offers additional automatic protection against life's bumps and bruises. Don't be a softie -- use Armored Shell 2 now!", "where": "tonics [armoredshell2_tonic] flavordescription"}
+{"sid": 9054, "en": "Further reduces all physical damage.", "where": "tonics [armoredshell2_tonic] description"}
+{"sid": 9056, "en": "Drill Vampire heals your body and your mind as you drill! Drain health right out of your foes - with Drill Vampire!", "where": "tonics [bloodlust_tonic] flavordescription"}
+{"sid": 9057, "en": "You gain small amounts of HEALTH and EVE when inflicting damage with the DRILL.", "where": "tonics [bloodlust_tonic] description"}
+{"sid": 9058, "en": "Drill Vampire", "where": "tonics [bloodlust_tonic] friendlyname"}
+{"sid": 9059, "en": "Why stick with a boring routine when discouraging pesky foes? Use this tonic for a scorching, shocking, or chilling surprise!", "where": "tonics [chargedburstcombo_tonic] flavordescription"}
+{"sid": 9060, "en": "You emit a random burst of FIRE, ICE, or ELECTRICITY when struck by melee attacks, damaging all around you.", "where": "tonics [chargedburstcombo_tonic] description"}
+{"sid": 9061, "en": "Elemental Storm", "where": "tonics [chargedburstcombo_tonic] friendlyname"}
+{"sid": 9062, "en": "Sometimes the advertised price is just a suggestion. Make your hacked vending machines even more valuable with Thrifty Hacker!", "where": "tonics [hackedvendingdiscount_tonic] flavordescription"}
+{"sid": 9063, "en": "HACKED vending prices are EVEN CHEAPER.", "where": "tonics [hackedvendingdiscount_tonic] description"}
+{"sid": 9064, "en": "Thrifty Hacker", "where": "tonics [hackedvendingdiscount_tonic] friendlyname"}
+{"sid": 9065, "en": "Ryan Industries adds even more value to your personal defenses with the Deadly Machines tonic! Any bots or turrets you control will do even more damage to any parasites after what's yours.", "where": "tonics [machinedamageincrease_tonic] flavordescription"}
+{"sid": 9066, "en": "Your hacked bots and turrets do more damage.", "where": "tonics [machinedamageincrease_tonic] description"}
+{"sid": 9067, "en": "Deadly Machines", "where": "tonics [machinedamageincrease_tonic] friendlyname"}
+{"sid": 9074, "en": "In today's Rapture, water is everywhere. Take advantage of maintenance issues with the Fountain of Youth tonic, and let that water wash your cares away.", "where": "tonics [waterhealthrestoration_tonic] flavordescription"}
+{"sid": 9075, "en": "Standing in water slowly restores HEALTH and EVE.", "where": "tonics [waterhealthrestoration_tonic] description"}
+{"sid": 9076, "en": "Fountain of Youth", "where": "tonics [waterhealthrestoration_tonic] friendlyname"}
+{"sid": 9077, "en": "Get even more out of your time spent with your Little Sister, with Proud Parent.  Any Little Sisters working for you will gather slightly more ADAM from every corpse.", "where": "tonics [adamgathererbonus_tonic] flavordescription"}
+{"sid": 9078, "en": "Your adopted Little Sisters gather slightly more ADAM.", "where": "tonics [adamgathererbonus_tonic] description"}
+{"sid": 9079, "en": "Proud Parent", "where": "tonics [adamgathererbonus_tonic] friendlyname"}
+{"sid": 9080, "en": "If your little helpers keep getting interrupted while gathering, tell 'em to get a move on with our Demanding Father tonic!", "where": "tonics [adoptedgathererspeed_tonic] flavordescription"}
+{"sid": 9081, "en": "Little Sisters gather ADAM more quickly.", "where": "tonics [adoptedgathererspeed_tonic] description"}
+{"sid": 9082, "en": "Demanding Father", "where": "tonics [adoptedgathererspeed_tonic] friendlyname"}
+{"sid": 9086, "en": "When you just need a little space, Staggering Blow can help. Hit enemies with your gun butt to knock them back a few steps.", "where": "tonics [altmeleeknockback_tonic] flavordescription"}
+{"sid": 9087, "en": "Causes all your weapons' quick melee attack to knock back enemies into a stagger", "where": "tonics [altmeleeknockback_tonic] description"}
+{"sid": 9088, "en": "CUT TONIC", "where": "tonics [altmeleeknockback_tonic] friendlyname"}
+{"sid": 9089, "en": "Useful in any hazardous situation, Armored Shell offers automatic protection against life's bumps and bruises. Don't be a softie -- use Armored Shell now!", "where": "tonics [armoredshell_tonic] flavordescription"}
+{"sid": 9091, "en": "Armored Shell", "where": "tonics [armoredshell_tonic] friendlyname"}
+{"sid": 9092, "en": "Are you a master hacker? Show off your skill and hack instantly!", "where": "tonics [bonusautohack_tonic] flavordescription"}
+{"sid": 9093, "en": "Landing in a BLUE BONUS zone ends a hack instantly.", "where": "tonics [bonusautohack_tonic] description"}
+{"sid": 9094, "en": "Hurried Hacker", "where": "tonics [bonusautohack_tonic] friendlyname"}
+{"sid": 9095, "en": "Ryan Industries presents a warm welcome for your enemies, with Fire Storm! Set your foes on fire when they strike.", "where": "tonics [chargedfirebursts_tonic] flavordescription"}
+{"sid": 9096, "en": "You emit a burst of FIRE when struck by melee attacks, damaging all around you.", "where": "tonics [chargedfirebursts_tonic] description"}
+{"sid": 9097, "en": "Fire Storm", "where": "tonics [chargedfirebursts_tonic] friendlyname"}
+{"sid": 9098, "en": "Give your enemies the cold shoulder. This tonic will freeze your foes in their tracks - literally!", "where": "tonics [chargedicebursts_tonic] flavordescription"}
+{"sid": 9099, "en": "You emit a burst of ICE when struck by melee attacks, with a chance to FREEZE foes.", "where": "tonics [chargedicebursts_tonic] description"}
+{"sid": 9100, "en": "Ice Storm ", "where": "tonics [chargedicebursts_tonic] friendlyname"}
+{"sid": 9104, "en": "Who needs guns when you've got a drill and nearly unlimited Plasmid power?", "where": "tonics [drillpowerx123_tonic] flavordescription"}
+{"sid": 9105, "en": "Significantly decreases cost of plasmids but limits weapon selection to the Drill, Hack Tool and Camera.", "where": "tonics [drillpowerx123_tonic] description"}
+{"sid": 9106, "en": "Plasmid Driller", "where": "tonics [drillpowerx123_tonic] friendlyname"}
+{"sid": 9107, "en": "Significantly decreases cost of Plasmids but limits weapon selection to the Drill, Hack Tool and Camera.", "where": "tonics [drillpowerx_tonic] description"}
+{"sid": 9108, "en": "Drill Specialist", "where": "tonics [drillpowerx_tonic] friendlyname"}
+{"sid": 9110, "en": "You take NO DAMAGE from ELECTRICITY. You deal more DAMAGE when you use ELECTRICAL attacks.", "where": "tonics [electricflesh_tonic] description"}
+{"sid": 9112, "en": "Don't let being set on fire ruin your day! With the Elemental Sponge tonic, you'll get a little bonus when your foes use the elements.", "where": "tonics [elementalevegain_tonic] flavordescription"}
+{"sid": 9113, "en": "When you are damaged by elemental attacks, you gain a small amount of EVE.", "where": "tonics [elementalevegain_tonic] description"}
+{"sid": 9114, "en": "Elemental Sponge ", "where": "tonics [elementalevegain_tonic] friendlyname"}
+{"sid": 9115, "en": "Sometimes you want more than to just watch your enemies burn alive. Sometimes you want to steal their precious life force, too. Elemental Vampire makes that possible.  Give... and you shall receive.", "where": "tonics [elementallifedrain_tonic] flavordescription"}
+{"sid": 9116, "en": "Your Level 3 elemental streams siphon off HEALTH from your enemies.", "where": "tonics [elementallifedrain_tonic] description"}
+{"sid": 9117, "en": "Elemental Vampire", "where": "tonics [elementallifedrain_tonic] friendlyname"}
+{"sid": 9118, "en": "In these frantic times, who has the time to spend hacking? Just spend a little EVE, and you never have to hack again!", "where": "tonics [eveautohack_tonic] flavordescription"}
+{"sid": 9119, "en": "Your hacks automatically succeed, but cost some EVE.", "where": "tonics [eveautohack_tonic] description"}
+{"sid": 9120, "en": "CUT TONIC ", "where": "tonics [eveautohack_tonic] friendlyname"}
+{"sid": 9121, "en": "Sometimes you need a little extra in your pocket to get you through these troubled times. Stock up on EVE Hypos for extended Plasmid use with EVE Expert!", "where": "tonics [evecarriedbonus_tonic] flavordescription"}
+{"sid": 9122, "en": "You can carry one more EVE HYPO.", "where": "tonics [evecarriedbonus_tonic] description"}
+{"sid": 9123, "en": "EVE Expert ", "where": "tonics [evecarriedbonus_tonic] friendlyname"}
+{"sid": 9127, "en": "In today's genetic wonderland, you probably feel like there's never enough EVE at hand. With EVE Saver 2, your EVE will go even farther than ever before!", "where": "tonics [evesaver2_tonic] flavordescription"}
+{"sid": 9128, "en": "Plasmids use even less EVE.", "where": "tonics [evesaver2_tonic] description"}
+{"sid": 9129, "en": "EVE Saver 2", "where": "tonics [evesaver2_tonic] friendlyname"}
+{"sid": 9133, "en": "Leave your foes out in the cold with Freezing Drill!", "where": "tonics [frozenfield2_tonic] flavordescription"}
+{"sid": 9134, "en": "You FREEZE enemies for even LONGER and all DRILL attacks have a larger chance to FREEZE the target.", "where": "tonics [frozenfield2_tonic] description"}
+{"sid": 9135, "en": "You FREEZE enemies for LONGER and all DRILL attacks have a chance to FREEZE the target.", "where": "tonics [frozenfield_tonic] description"}
+{"sid": 9136, "en": "Freezing Drill", "where": "tonics [frozenfield_tonic] friendlyname"}
+{"sid": 9137, "en": "Convert ADAM Slugs into additional HEALTH and EVE when harvesting.", "where": "tonics [gathererharvestbonus_tonic] flavordescription"}
+{"sid": 9138, "en": "Harvesting a Little Sister grants HEALTH and EVE.", "where": "tonics [gathererharvestbonus_tonic] description"}
+{"sid": 9139, "en": "With Hacker's Delight 2, your body converts the altered current from a hacked machine into a powerful healing agent. Hack and heal!", "where": "tonics [hackersdelight2_tonic] flavordescription"}
+{"sid": 9140, "en": "Every time you HACK something, you gain a little more HEALTH and EVE.", "where": "tonics [hackersdelight2_tonic] description"}
+{"sid": 9145, "en": "Machines these days. It seems like every time you turn around, everything's smaller and more fiddly.  Put an end to this new-fangled nonsense with EZ-Hack! It makes all the success bars grow!", "where": "tonics [hackinglargesuccess_tonic] flavordescription"}
+{"sid": 9146, "en": "Hacking success zones become a little larger.", "where": "tonics [hackinglargesuccess_tonic] description"}
+{"sid": 9147, "en": "EZ-Hack", "where": "tonics [hackinglargesuccess_tonic] friendlyname"}
+{"sid": 9148, "en": "Take your time! With Careful Hacker 2, machines will all move more slowly - giving you plenty of time to subvert their inner workings.", "where": "tonics [hackingneedlespeed2_tonic] flavordescription"}
+{"sid": 9149, "en": "The hacking needle moves slower.", "where": "tonics [hackingneedlespeed2_tonic] description"}
+{"sid": 9150, "en": "Careful Hacker 2", "where": "tonics [hackingneedlespeed2_tonic] friendlyname"}
+{"sid": 9151, "en": "Take your time! With Careful Hacker, machines will all move a little slower - giving you plenty of time to subvert their inner workings.", "where": "tonics [hackingneedlespeed_tonic] flavordescription"}
+{"sid": 9152, "en": "The hacking needle moves slightly slower.", "where": "tonics [hackingneedlespeed_tonic] description"}
+{"sid": 9153, "en": "Careful Hacker", "where": "tonics [hackingneedlespeed_tonic] friendlyname"}
+{"sid": 9154, "en": "Rewiring complex machines can sometimes take more time than you have. With Quik-Hack, your hacks will get a little shorter!", "where": "tonics [hackingstageremoval_tonic] flavordescription"}
+{"sid": 9155, "en": "Hacking has fewer stages.", "where": "tonics [hackingstageremoval_tonic] description"}
+{"sid": 9156, "en": "Quik-Hack", "where": "tonics [hackingstageremoval_tonic] friendlyname"}
+{"sid": 9157, "en": "When your security bots take a bullet for you, put them back in to tip-top shape with even less EVE!", "where": "tonics [handyman2_tonic] flavordescription"}
+{"sid": 9158, "en": "Repair Friendly Bots even more by interacting with them.", "where": "tonics [handyman2_tonic] description"}
+{"sid": 9159, "en": "When your security friends take a bullet for you, put them back in to tip-top shape with a bit of EVE!", "where": "tonics [handyman_tonic] flavordescription"}
+{"sid": 9160, "en": "Repair (and name) friendly bots and turrets by interacting with them.", "where": "tonics [handyman_tonic] description"}
+{"sid": 9161, "en": "Handyman", "where": "tonics [handyman_tonic] friendlyname"}
+{"sid": 9162, "en": "Do you have great aim? Get the most out of your marksmanship with the Headhunter tonic - any shots that hit the enemy in the head will be even more deadly!", "where": "tonics [headshotdamagebonus_tonic] flavordescription"}
+{"sid": 9163, "en": "Your headshots do more damage.", "where": "tonics [headshotdamagebonus_tonic] description"}
+{"sid": 9164, "en": "Headhunter", "where": "tonics [headshotdamagebonus_tonic] friendlyname"}
+{"sid": 9165, "en": "Use Rapture's plentiful medical services to full advantage. With Cure All, you'll be in tip top shape whenever you visit a Health Station.", "where": "tonics [healstationsgiveeve_tonic] flavordescription"}
+{"sid": 9166, "en": "HEALTH STATIONS also refill your EVE.", "where": "tonics [healstationsgiveeve_tonic] description"}
+{"sid": 9167, "en": "Cure All", "where": "tonics [healstationsgiveeve_tonic] friendlyname"}
+{"sid": 9168, "en": "Get even more more bang for your Research buck with Keen Observer 2. Carry your analysis further than you ever thought possible!", "where": "tonics [keenobserver2_tonic] flavordescription"}
+{"sid": 9169, "en": "Increases research bonuses even more, allowing you to progress faster at research.", "where": "tonics [keenobserver2_tonic] description"}
+{"sid": 9170, "en": "Keen Observer 2", "where": "tonics [keenobserver2_tonic] friendlyname"}
+{"sid": 9171, "en": "Get more bang for your Research buck with Keen Observer. Carry your analysis further than you ever thought possible!", "where": "tonics [keenobserver_tonic] flavordescription"}
+{"sid": 9172, "en": "Increases research bonuses, allowing you to progress faster at research.", "where": "tonics [keenobserver_tonic] description"}
+{"sid": 9173, "en": "Keen Observer", "where": "tonics [keenobserver_tonic] friendlyname"}
+{"sid": 9174, "en": "Why take enemies straight on? Lurker allows you to make the most of your opportunities when your antagonist is caught off-guard.", "where": "tonics [lurker_tonic] flavordescription"}
+{"sid": 9175, "en": "Quiets your footsteps, and increases DAMAGE from melee attacks on UNAWARE opponents, especially with the DRILL swing.", "where": "tonics [lurker_tonic] description"}
+{"sid": 9176, "en": "Drill Lurker", "where": "tonics [lurker_tonic] friendlyname"}
+{"sid": 9181, "en": "FIRST AID Kits give you even more HEALTH.", "where": "tonics [medicalexpert2_tonic] description"}
+{"sid": 9182, "en": "Life's bumps and bruises may sometimes seem overwhelming. Get back in the swing with a little more healing power in your pocket!", "where": "tonics [medicalexpert_tonic] flavordescription"}
+{"sid": 9183, "en": "You can carry one more FIRST AID KIT.", "where": "tonics [medicalexpert_tonic] description"}
+{"sid": 9185, "en": "Leave 'Em Bleeding with our new tonic.  When you whack your enemies, they'll keep losing health over time!", "where": "tonics [piercingdamageovertime_tonic] flavordescription"}
+{"sid": 9186, "en": "Your physical attacks cause organic enemies to bleed, losing health over time.", "where": "tonics [piercingdamageovertime_tonic] description"}
+{"sid": 9187, "en": "In today's dangerous times, it never hurts to be a little faster. Remember, you don't have to outrun the crazed Splicer -- just your neighbor!", "where": "tonics [quickfeet_tonic] flavordescription"}
+{"sid": 9188, "en": "You move slightly faster.", "where": "tonics [quickfeet_tonic] description"}
+{"sid": 9189, "en": "Sports Boost", "where": "tonics [quickfeet_tonic] friendlyname"}
+{"sid": 9190, "en": "Get to know your enemies a little better! With Extended Reel, you'll get more quality time with each research target.", "where": "tonics [research3_tonic] flavordescription"}
+{"sid": 9191, "en": "Research sessions last a bit longer.", "where": "tonics [research3_tonic] description"}
+{"sid": 9192, "en": "Extended Reel", "where": "tonics [research3_tonic] friendlyname"}
+{"sid": 9193, "en": "Are you a master of research? Get the most out of your unlocked damage bonuses with Damage Research!", "where": "tonics [researchbonusincrease_tonic] flavordescription"}
+{"sid": 9194, "en": "Increases the value of the damage bonuses from research.", "where": "tonics [researchbonusincrease_tonic] description"}
+{"sid": 9196, "en": "Keep machines down for the count when you shock them. Equip Short Circuit 2, and your electric shocks will put machines offline permanently!", "where": "tonics [securitydisabling2_tonic] flavordescription"}
+{"sid": 9197, "en": "Your electrical attacks disable security devices permanently.", "where": "tonics [securitydisabling2_tonic] description"}
+{"sid": 9198, "en": "Short Circuit 2", "where": "tonics [securitydisabling2_tonic] friendlyname"}
+{"sid": 9199, "en": "Tired of shocking turrets and bots again and again? Equip Short Circuit, and your electric shocks will keep machines down much longer!", "where": "tonics [securitydisabling_tonic] flavordescription"}
+{"sid": 9200, "en": "Your electrical attacks disable security devices much longer.", "where": "tonics [securitydisabling_tonic] description"}
+{"sid": 9201, "en": "Short Circuit ", "where": "tonics [securitydisabling_tonic] friendlyname"}
+{"sid": 9202, "en": "Tired of getting bushwhacked by bots and turrets? Equip Security Evasion for a little extra time to get out of their sight.", "where": "tonics [securityresponseslow_tonic] flavordescription"}
+{"sid": 9203, "en": "Cameras and turrets take longer to see you.", "where": "tonics [securityresponseslow_tonic] description"}
+{"sid": 9204, "en": "Security Evasion", "where": "tonics [securityresponseslow_tonic] friendlyname"}
+{"sid": 9205, "en": "Prefer punch ups to shoot outs? With Drill Power 2, you'll be a master of melee!", "where": "tonics [sharpeneddrill2_tonic] flavordescription"}
+{"sid": 9206, "en": "Your drill does even more damage when you spin or swing it.", "where": "tonics [sharpeneddrill2_tonic] description"}
+{"sid": 9207, "en": "Drill Power 2", "where": "tonics [sharpeneddrill2_tonic] friendlyname"}
+{"sid": 9208, "en": "Prefer your combat up close and personal? With Drill Power, your drill attacks do more damage!", "where": "tonics [sharpeneddrill_tonic] flavordescription"}
+{"sid": 9209, "en": "Your drill does more damage when you spin or swing it.", "where": "tonics [sharpeneddrill_tonic] description"}
+{"sid": 9210, "en": "Drill Power ", "where": "tonics [sharpeneddrill_tonic] friendlyname"}
+{"sid": 9211, "en": "What sound is more ominous than a yammering security alarm? With Shorten Alarms 2 spliced, alarms will quiet down even more quickly.", "where": "tonics [shortenalarms2_tonic] flavordescription"}
+{"sid": 9212, "en": "Further reduces DURATION of camera ALARMS.", "where": "tonics [shortenalarms2_tonic] description"}
+{"sid": 9214, "en": "What sound is more ominous than a yammering security alarm? With Shorten Alarms spliced, you'll be in the clear in no time flat.", "where": "tonics [shortenalarms_tonic] flavordescription"}
+{"sid": 9217, "en": "Ryan Industries introduces the latest in wartime deterrent genetics. Electrical Storm makes you a walking Tesla Coil, zapping anything and everything foolish enough to strike you. ", "where": "tonics [staticdischarge_tonic] flavordescription"}
+{"sid": 9218, "en": "You emit a burst of ELECTRICITY when struck, shocking all around you.", "where": "tonics [staticdischarge_tonic] description"}
+{"sid": 9219, "en": "Electrical Storm ", "where": "tonics [staticdischarge_tonic] friendlyname"}
+{"sid": 9220, "en": "A hacked turret or bot can be your greatest friend. Make that friendship last longer with the new Hardy Machines Tonic from Ryan Industries!", "where": "tonics [turrethackhealth_tonic] flavordescription"}
+{"sid": 9221, "en": "Hacking a turret or bot raises its max health.", "where": "tonics [turrethackhealth_tonic] description"}
+{"sid": 9222, "en": "Hardy Machines ", "where": "tonics [turrethackhealth_tonic] friendlyname"}
+{"sid": 9223, "en": "Watch your dollars go even further with Vending Expert 2.  Enjoy rock bottom prices from all of Rapture's vending machines.", "where": "tonics [vendingexpert2_tonic] flavordescription"}
+{"sid": 9224, "en": "Further reduces PRICES in VENDING Machines.", "where": "tonics [vendingexpert2_tonic] description"}
+{"sid": 9226, "en": "Enjoy a special discount at all of Rapture's vending machines.", "where": "tonics [vendingexpert_tonic] flavordescription"}
+{"sid": 9229, "en": "Walking Inferno -- the hottest Plasmid in Rapture!", "where": "tonics [walkinginferno_tonic] flavordescription"}
+{"sid": 9231, "en": "Walking Inferno", "where": "tonics [walkinginferno_tonic] friendlyname"}
+{"sid": 9232, "en": "This is fired from a Trap Rivet when it it triggered.  You should never see this text.", "where": "weapons [traprivetsprung_ammo] description"}
+{"sid": 9233, "en": "Drill Damage Increase", "where": "weaponupgrades [drillupgrade_damage] friendlyname"}
+{"sid": 9234, "en": "Augers on the sides of the Drill increase the damage.\\n\\nDamage increase applies to both Drill spin and melee attacks with the Drill.", "where": "weaponupgrades [drillupgrade_damage] description"}
+{"sid": 9235, "en": "Damage has already been upgraded.", "where": "weaponupgrades [drillupgrade_damage] description"}
+{"sid": 9236, "en": "Drill Reflector Upgrade", "where": "weaponupgrades [drillupgrade_length] friendlyname"}
+{"sid": 9237, "en": "A large electromagnetic dynamo is powered by the Drill's rotation.\\n\\nIncoming projectiles will be reflected back at attackers while the Drill is spinning.", "where": "weaponupgrades [drillupgrade_length] description"}
+{"sid": 9238, "en": "Drill Reflector has already been upgraded.", "where": "weaponupgrades [drillupgrade_length] description"}
+{"sid": 9239, "en": "Drill Fuel Efficiency", "where": "weaponupgrades [drillupgrade_magazinesize] friendlyname"}
+{"sid": 9240, "en": "Cooling nozzles lubricate the Drill, reducing the speed of fuel consumption.", "where": "weaponupgrades [drillupgrade_magazinesize] description"}
+{"sid": 9241, "en": "Drill Fuel Efficiency has already been upgraded.", "where": "weaponupgrades [drillupgrade_magazinesize] description"}
+{"sid": 9242, "en": "Launcher Cluster Bomb Upgrade", "where": "weaponupgrades [grenadelauncherupgrade_cluster] friendlyname"}
+{"sid": 9243, "en": "Additional munitions are screwed into each shot, triggering secondary explosions in a wide radius.\\n\\nPerfect for clearing a room!", "where": "weaponupgrades [grenadelauncherupgrade_cluster] description"}
+{"sid": 9244, "en": "Launcher Cluster Bomb Upgrade already applied.", "where": "weaponupgrades [grenadelauncherupgrade_cluster] description"}
+{"sid": 9245, "en": "Launcher Damage Immunity", "where": "weaponupgrades [grenadelauncherupgrade_immunity] friendlyname"}
+{"sid": 9246, "en": "A shaped deflector prevents splash damage from your own explosives.", "where": "weaponupgrades [grenadelauncherupgrade_immunity] description"}
+{"sid": 9247, "en": "Launcher Damage Immunity has already been applied.", "where": "weaponupgrades [grenadelauncherupgrade_immunity] description"}
+{"sid": 9248, "en": "Launcher Clip Size", "where": "weaponupgrades [grenadelauncherupgrade_magazinesize] friendlyname"}
+{"sid": 9249, "en": "A larger ammo box means more bang for the buck.\\n\\nAlso increases the amount of each ammo type you can carry.", "where": "weaponupgrades [grenadelauncherupgrade_magazinesize] description"}
+{"sid": 9250, "en": "Launcher clip size already upgraded.", "where": "weaponupgrades [grenadelauncherupgrade_magazinesize] description"}
+{"sid": 9252, "en": "Reinforced barrels allow for increased muzzle pressure and a higher damage output.", "where": "weaponupgrades [machinegunupgrade_damage] description"}
+{"sid": 9254, "en": "Machine Gun Recoil Reduction", "where": "weaponupgrades [machinegunupgrade_kickback] friendlyname"}
+{"sid": 9255, "en": "A stabilization cylinder reduces the kickback of the Machine Gun, resulting in more accurate fire.", "where": "weaponupgrades [machinegunupgrade_kickback] description"}
+{"sid": 9256, "en": "Machine gun recoil has already been upgraded.", "where": "weaponupgrades [machinegunupgrade_kickback] description"}
+{"sid": 9257, "en": "Machine Gun Ricochet Upgrade", "where": "weaponupgrades [machinegunupgrade_ricochet] friendlyname"}
+{"sid": 9258, "en": "A high density electrical field prevents shots from breaking up on first impact, causing them to ricochet.", "where": "weaponupgrades [machinegunupgrade_ricochet] description"}
+{"sid": 9259, "en": "Machine gun Ricochet has already been upgraded.", "where": "weaponupgrades [machinegunupgrade_ricochet] description"}
+{"sid": 9260, "en": "Rivet Gun Damage Increase", "where": "weaponupgrades [rivetgunupgrade_damage] friendlyname"}
+{"sid": 9261, "en": "A higher-pressure firing mechanism provides greater penetration and damage.", "where": "weaponupgrades [rivetgunupgrade_damage] description"}
+{"sid": 9262, "en": "Rivet Gun Heat Upgrade", "where": "weaponupgrades [rivetgunupgrade_ignitiondamage] friendlyname"}
+{"sid": 9263, "en": "An internal heating mechanism heats rivets to a white-hot temperature before they are fired.\\n\\nCAUTION: May ignite living creatures on repeated shots.", "where": "weaponupgrades [rivetgunupgrade_ignitiondamage] description"}
+{"sid": 9264, "en": "Rivet Gun Heat Upgrade has already been applied.", "where": "weaponupgrades [rivetgunupgrade_ignitiondamage] description"}
+{"sid": 9265, "en": "Rivet Gun Clip Size", "where": "weaponupgrades [rivetgunupgrade_magazinesize] friendlyname"}
+{"sid": 9266, "en": "A larger magazine increases the clip size, resulting in 50% more shots before reloading.", "where": "weaponupgrades [rivetgunupgrade_magazinesize] description"}
+{"sid": 9267, "en": "Magazine Size has already been upgraded.", "where": "weaponupgrades [rivetgunupgrade_magazinesize] description"}
+{"sid": 9269, "en": "A sawed off barrel increases damage of all ammo types.", "where": "weaponupgrades [shotgunupgrade_damage] description"}
+{"sid": 9270, "en": "Shotgun damage already upgraded.", "where": "weaponupgrades [shotgunupgrade_damage] description"}
+{"sid": 9271, "en": "Shotgun Clip Size", "where": "weaponupgrades [shotgunupgrade_magazinesize] friendlyname"}
+{"sid": 9272, "en": "A double revolver mechanism allows 6 shots before reloading.", "where": "weaponupgrades [shotgunupgrade_magazinesize] description"}
+{"sid": 9273, "en": "Shotgun clip size already upgraded.", "where": "weaponupgrades [shotgunupgrade_magazinesize] description"}
+{"sid": 9274, "en": "Shotgun Tesla Upgrade", "where": "weaponupgrades [shotgunupgrade_tesla] friendlyname"}
+{"sid": 9275, "en": "Kinetic energy from firing is used to charge several dynamos, randomly generating an electric shock.", "where": "weaponupgrades [shotgunupgrade_tesla] description"}
+{"sid": 9276, "en": "Shotgun already has the Tesla Upgrade.", "where": "weaponupgrades [shotgunupgrade_tesla] description"}
+{"sid": 9277, "en": "Speargun Damage Increase", "where": "weaponupgrades [speargunupgrade_damage] friendlyname"}
+{"sid": 9278, "en": "A rotary mechanism adds spin to the spears, resulting in greater penetration and damage.", "where": "weaponupgrades [speargunupgrade_damage] description"}
+{"sid": 9279, "en": "Speargun Damage has already been upgraded.", "where": "weaponupgrades [speargunupgrade_damage] description"}
+{"sid": 9280, "en": "Speargun Acceleration Upgrade", "where": "weaponupgrades [speargunupgrade_firerate] friendlyname"}
+{"sid": 9281, "en": "A reinforced firing spring and retooled barrel allow for much faster spear travel and decreased refire time.\\n\\nSpears will reach their targets much faster and pin enemies at longer distances.", "where": "weaponupgrades [speargunupgrade_firerate] description"}
+{"sid": 9282, "en": "Speargun Acceleration Upgrade has already been applied.", "where": "weaponupgrades [speargunupgrade_firerate] description"}
+{"sid": 9283, "en": "Speargun Zoom Increase", "where": "weaponupgrades [speargunupgrade_zoom] friendlyname"}
+{"sid": 9284, "en": "Additional scope provides increased zoom, allowing you to aim with pinpoint accuracy.", "where": "weaponupgrades [speargunupgrade_zoom] description"}
+{"sid": 9285, "en": "Speargun Zoom has already been upgraded.", "where": "weaponupgrades [speargunupgrade_zoom] description"}

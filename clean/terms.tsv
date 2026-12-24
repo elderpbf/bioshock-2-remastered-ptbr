@@ -1,0 +1,310 @@
+en	pt	category	note	from
+Rapture	Rapture	place	FIXED kept	game 1
+Hephaestus	Hefesto	place	FIXED	game 1
+Neptune's Bounty	Fartura de Netuno	place	Alt: Bonança de Netuno. See open_questions	game 1
+Arcadia	Arcádia	place	Accent per Portuguese spelling of the Greek name	game 1
+Apollo Square	Praça Apolo	place	"Spelling typo ""Apollo Sqaure"" exists in source"	game 1
+Point Prometheus	Ponta Prometeu	place	Alt: Cabo Prometeu	game 1
+Olympus Heights	Alturas do Olimpo	place		game 1
+Market	Mercado	place	Short label for Farmer's Market bulkhead	game 1
+Kashmir Restaurant	Restaurante Kashmir	place	Kashmir kept (name of the dish and style)	game 1
+Pharaoh's Fortune Casino	Cassino Fortuna do Faraó	place		game 1
+Eve's Garden	Jardim de Eva	place	EVE=EVA rule applied; Garden of Eden pun	game 1
+Dandy Dental	Dentista Dândi	brand	Alt: Dental Dândi	game 1
+Pep Bar	Pep Bar	item	Kept as English snack brand; alt: Barra Pep	game 1
+Fontaine Futuristics	Futurísticos Fontaine	brand	FIXED	game 1
+Ryan Industries	Indústrias Ryan	brand		game 1
+Jet Postal	Jet Postal	brand	Kept, reads natural in Portuguese	game 1
+Robertson's Tobaccoria	Tabacaria Robertson	brand		game 1
+Surgery	Cirurgia	place		game 1
+Central Atrium	Átrio Central	place		game 1
+Atrium	Átrio	place		game 1
+Cocktail Lounge	Lounge de Coquetéis	place		game 1
+Gift Shop	Loja de Presentes	place		game 1
+Museum	Museu	place		game 1
+Rapture Metro	Metrô de Rapture	place		game 1
+Metro Station	Estação de Metrô	place		game 1
+Control Room	Sala de Controle	place		game 1
+Projection Booth	Cabine de Projeção	place		game 1
+Autopsy	Autópsia	place		game 1
+The Great Chain	A Grande Corrente	story		game 1
+Circus of Values	Circo das Pechinchas	brand	FIXED	game 1
+Gatherer's Garden	Jardim das Coletoras	brand	FIXED	game 1
+Power to the People	Poder para o Povo	brand	FIXED	game 1
+Vita-Chamber	Câmara Vital	item	FIXED	game 1
+Gene Bank	Banco Genético	item		game 1
+Health Station	Estação de Saúde	item		game 1
+Vending Machine	Máquina de venda	item		game 1
+Ammo Vending Machine	Máquina de munição	item		game 1
+Weapon Upgrade Station	Estação de aprimoramento de armas	item		game 1
+Research Station	Estação de Pesquisa	item		game 1
+Crafting Station	Estação de criação	item	Used with U-Invent	game 1
+Bot Shutdown Panel	Painel de desligamento de bots	item		game 1
+Security Shutdown Panel	Painel de desligamento de segurança	item		game 1
+Pneumo	Pneumo	item	Short form kept	game 1
+Splicer	Enxertado	enemy	FIXED (Enxertada, Enxertados)	game 1
+Female Splicer	Enxertada	enemy	Speaker label, feminine	game 1
+Thuggish Splicer	Enxertado Brutamontes	enemy		game 1
+Leadhead Splicer	Enxertado Cabeça de Chumbo	enemy		game 1
+Spider Splicer	Enxertado Aranha	enemy		game 1
+Houdini Splicer	Enxertado Houdini	enemy	Houdini kept (FIXED)	game 1
+Big Daddy	Paizão	enemy	FIXED	game 1
+Big Daddies	Paizões	enemy	Plural of FIXED	game 1
+Bouncer	Gorila	enemy	FIXED	game 1
+Rosie	Rosinha	enemy	FIXED	game 1
+Rumbler	Rumbler	enemy	FIXED kept	game 1
+Little Sister	Irmãzinha	enemy	FIXED	game 1
+Little Sisters	Irmãzinhas	enemy		game 1
+Little One	Pequenina	enemy	Big Daddy and Tenenbaum's term. See open_questions	game 1
+Little Ones	Pequeninas	enemy		game 1
+Gatherer	Coletora	enemy	Derived from Jardim das Coletoras	game 1
+Security Bot	Bot de Segurança	enemy	FIXED	game 1
+Security Camera	Câmera de Segurança	enemy	FIXED	game 1
+Turret	Torreta	enemy	FIXED	game 1
+Fortune Teller	Cartomante	enemy		game 1
+Parasite	Parasita	story	Ryan's term for Fontaine's followers	game 1
+Dr.	Dr.	title	FIXED Dra. for women	game 1
+Mr.	Sr.	title	Mr. Bubbles = Sr. Bolhas	game 1
+Mrs.	Sra.	title		game 1
+Miss	Srta.	title		game 1
+Mr. Bubbles	Sr. Bolhas	enemy	FIXED	game 1
+ADAM	ADÃO	item	FIXED	game 1
+EVE	EVA	item	FIXED, feminine: a EVA	game 1
+Plasmid	Plasmídeo	item	FIXED	game 1
+Gene Tonic	Tônico	item	FIXED, Tônico genético when full form needed	game 1
+Combat Tonics	Tônicos de combate	item		game 1
+Engineering Tonics	Tônicos de engenharia	item		game 1
+Physical Tonics	Tônicos físicos	item		game 1
+slot	espaço	ui	FIXED	game 1
+Plasmid Slot	Espaço de plasmídeo	ui		game 1
+Tonic Slot	Espaço de tônico	ui		game 1
+Bathysphere	Batisfera	item	FIXED	game 1
+Hack	Hackear	ui	FIXED (hackeamento)	game 1
+Research Camera	Câmera de Pesquisa	item	FIXED	game 1
+Research Bonus	Bônus de pesquisa	ui		game 1
+EVE Hypo	Hipo de EVA	item		game 1
+Hypo	Hipo	item		game 1
+First Aid Kit	Kit de primeiros socorros	item		game 1
+Bandages	Bandagens	item		game 1
+Genetic Key	Chave genética	item		game 1
+Electro Bolt	Raio Elétrico	plasmid	Alt: Descarga Elétrica	game 1
+Incinerate!	Incinerar!	plasmid		game 1
+Telekinesis	Telecinesia	plasmid		game 1
+Cyclone Trap	Armadilha Ciclone	plasmid		game 1
+Insect Swarm	Enxame de Insetos	plasmid		game 1
+Sonic Boom	Estrondo Sônico	plasmid		game 1
+Winter Blast	Rajada Invernal	plasmid		game 1
+Enrage	Enfurecer	plasmid		game 1
+Target Dummy	Boneco-Alvo	plasmid		game 1
+Hypnotize Big Daddy	Hipnotizar Paizão	plasmid		game 1
+Electric Flesh	Carne Elétrica	tonic		game 1
+Armored Shell	Carapaça Blindada	tonic		game 1
+Security Evasion	Evasão de Segurança	tonic		game 1
+Natural Camouflage	Camuflagem Natural	tonic		game 1
+Organic Camouflage	Camuflagem Orgânica	tonic		game 1
+Extra Nutrition	Nutrição Extra	tonic		game 1
+Booze Hound	Beberrão	tonic	Alt: Faro para Bebida	game 1
+Photographer's Eye	Olho de Fotógrafo	tonic		game 1
+Damage Research	Pesquisa de Dano	tonic		game 1
+Hacker's Delight	Delícia do Hacker	tonic		game 1
+Medical Expert	Especialista Médico	tonic		game 1
+Vending Expert	Especialista em Máquinas de Venda	tonic		game 1
+Machine Buster	Destruidor de Máquinas	tonic		game 1
+Scrounger	Catador	tonic		game 1
+Efficient Crafter	Criador Eficiente	tonic		game 1
+EVE Link	Elo de EVA	tonic		game 1
+EVE Saver	Economizador de EVA	tonic		game 1
+Shorten Alarms	Alarmes Curtos	tonic		game 1
+Wrench	Chave inglesa	weapon		game 1
+Pistol	Pistola	weapon		game 1
+Machine Gun	Metralhadora	weapon		game 1
+Shotgun	Espingarda	weapon		game 1
+Grenade Launcher	Lança-granadas	weapon		game 1
+Frag Grenade	Granada de fragmentação	weapon		game 1
+Proximity Mine	Mina de proximidade	weapon		game 1
+Machine Gun Rounds	Munição de metralhadora	ammo		game 1
+Antipersonnel Auto Rounds	Munição antipessoal automática	ammo		game 1
+Buckshot	Cartucho de chumbo	ammo		game 1
+Trap Bolt	Virote-armadilha	ammo		game 1
+Shell Casing	Estojo de cartucho	component		game 1
+Resistor	Resistor	component		game 1
+Circuit Breaker	Disjuntor	component		game 1
+Creme-filled Cake	Bolo recheado de creme	item		game 1
+Potato Chips	Batatinhas	item		game 1
+Coffee	Café	item		game 1
+Cigarettes	Cigarros	item		game 1
+Old Tom Whiskey	Uísque Old Tom	item		game 1
+Moonbeam Absinthe	Absinto Moonbeam	item		game 1
+Chechnya Vodka	Vodca Chechnya	item		game 1
+Red Ribbon Brandy	Conhaque Red Ribbon	item		game 1
+Old Harbinger Beer	Cerveja Old Harbinger	item		game 1
+Fine Gin	Gim Fine	item		game 1
+Goal	Objetivo	ui		game 1
+Audio Diary	Diário em áudio	ui	Source label: Diary	game 1
+Lore Item	Item de história	ui		game 1
+Survivor	Sobrevivente	ui	Difficulty	game 1
+Alarm	Alarme	system		game 1
+Overload	Sobrecarga	system	HACK tile	game 1
+Autohack	Autohack	system		game 1
+Flow speed	Velocidade do fluxo	system	HACK	game 1
+Security Alert	Alerta de segurança	system		game 1
+Security Station	Estação de segurança	system		game 1
+Rapture Reminder	Lembrete de Rapture	story		game 1
+Big Sister	Irmãzona	character	FIXED, approved 2026-12-24: pairs with Paizão and Irmãzinha	new
+Big Sisters	Irmãzonas	character	FIXED, approved 2026-12-24	new
+Subject Delta	Sujeito Delta	character	FIXED, approved 2026-12-24; alt: Cobaia Delta	new
+Subject Sigma	Sujeito Sigma	character	same form as Subject Delta	new
+Alpha Series	Série Alfa	character	FIXED, approved 2026-12-24	new
+Alpha Series Big Daddy	Paizão Série Alfa	character		new
+Brute Splicer	Enxertado Colosso	character	FIXED, approved 2026-12-24; Brutamontes is already the Thuggish Splicer of game 1	new
+Lancer	Lanceiro	character	Big Daddy type	new
+Tin Daddy	Paizão de Lata	character		new
+The Thinker	O Pensador	character	FIXED, approved 2026-12-24; the computer of Minerva's Den	new
+Thinker	Pensador	character		new
+Alex the Great	Alex, o Grande	character		new
+Johnny Topside	Johnny da Superfície	character	FIXED, approved 2026-12-24	new
+Aunt Gracie	Tia Gracie	character		new
+Father Wales	Padre Wales	character		new
+Doc Lamb	Dra. Lamb	character	Sinclair's familiar form	new
+Doctor Lamb	Dra. Lamb	character	Doutora Lamb when spoken formally	new
+Herr Delta	Herr Delta	character	kept: Tenenbaum's German	new
+People's Daughter	Filha do Povo	character		new
+First Utopian	Primeira Utopista	character		new
+Utopian	Utopista	concept		new
+The Family	A Família	faction	Lamb's cult, capital F	new
+Rapture Family	Família de Rapture	faction		new
+Protector	Protetor	concept		new
+Pair Bond	Vínculo de par	concept		new
+Pauper's Drop	Beco dos Miseráveis	place	FIXED, approved 2026-12-24; alt: keep Pauper's Drop	new
+Siren Alley	Beco das Sereias	place	FIXED, approved 2026-12-24	new
+Ryan Amusements	Diversões Ryan	place		new
+Journey to the Surface	Jornada à Superfície	place	the ride in Diversões Ryan	new
+Dionysus Park	Parque Dionísio	place		new
+Persephone	Perséfone	place	FIXED, approved 2026-12-24; Greek names are translated as in game 1 (Hefesto, Arcádia)	new
+Inner Persephone	Perséfone Interna	place		new
+Persephone Outer	Perséfone Externa	place		new
+Persephone Penal Colony	Colônia Penal Perséfone	place		new
+Adonis Luxury Resort	Resort de Luxo Adônis	place		new
+Minerva's Den	Covil de Minerva	place	FIXED, approved 2026-12-24; alt: keep Minerva's Den (the add-on's title)	new
+Rapture Central Computing	Computação Central de Rapture	place		new
+Air-Tite Archives	Arquivos Air-Tite	place		new
+Computer Core	Núcleo do Computador	place		new
+Atlantic Express	Expresso Atlântico	place		new
+Train Station	Estação de trem	place		new
+Sinclair Deluxe Hotel	Hotel Sinclair Deluxe	place		new
+Sinclair Solutions	Soluções Sinclair	brand		new
+Fishbowl Diner	Lanchonete Aquário	place		new
+Limbo Room	Sala Limbo	place		new
+Skid Row	Skid Row	place		new
+Pink Pearl	Pérola Rosa	place		new
+Plaza Hedone	Praça Hedonê	place		new
+El Dorado Lounge	Salão El Dorado	place		new
+Triton Theater	Teatro Tritão	place		new
+Demeter's Banquet Hall	Salão de Banquetes Deméter	place		new
+Fischer Gallery	Galeria Fischer	place		new
+Fontaine Clinics	Clínicas Fontaine	place		new
+Fontaine Headquarters	Sede da Fontaine	place		new
+Pawn Shop	Casa de penhores	place		new
+Holding Wing	Ala de Detenção	place		new
+Infirmary Wing	Ala da Enfermaria	place		new
+Therapy Wing	Ala de Terapia	place		new
+Pediatric Ward	Ala Pediátrica	place		new
+Quarantine Chamber	Câmara de Quarentena	place		new
+Isolation Chamber	Câmara de Isolamento	place		new
+Docking Platform	Plataforma de Atracação	place		new
+Pumping Station	Estação de Bombeamento	place		new
+Security Office	Sala de Segurança	place		new
+Security Booth	Cabine de Segurança	place		new
+Security Tower	Torre de Segurança	place		new
+Security Checkpoint	Posto de Segurança	place		new
+Climate Control	Controle Climático	place		new
+Little Sister Orphanage	Orfanato das Irmãzinhas	place		new
+McClendon Robotics	Robótica McClendon	brand		new
+Security Curfew	Toque de recolher de segurança	concept		new
+Rapture Departure Protocol	Protocolo de Saída de Rapture	concept		new
+Escape Vessel	Cápsula de fuga	item		new
+Override Key	Chave de liberação	item		new
+Administrator Punchcard	Cartão perfurado de administrador	item		new
+Signal Relay	Retransmissor de sinal	item		new
+ADAM Slug	Lesma de ADÃO	item		new
+Protector Trials	Provações do Protetor	concept		new
+Harvest	Colher	action	as in game 1: the Little Sister choice	new
+Rescue	Resgatar	action		new
+Adopt	Adotar	action		new
+Gather	Coletar	action		new
+Gathering	Coleta	action		new
+Gather ADAM	Coletar ADÃO	action		new
+Glowing Corpse	Cadáver brilhante	item		new
+Drill	Broca	weapon		new
+Drill Dash	Investida com broca	weapon		new
+Drill Fuel	Combustível da broca	weapon		new
+Rivet Gun	Pistola de rebites	weapon		new
+Rivet	Rebite	weapon		new
+Rivets	Rebites	weapon		new
+Trap Rivets	Rebites-armadilha	weapon		new
+High Powered Rivets	Rebites de alta potência	weapon		new
+Heavy Rivets	Rebites pesados	weapon		new
+Spear	Arpão	weapon		new
+Rocket Spear	Arpão-foguete	weapon		new
+Ion Laser	Laser iônico	weapon		new
+Hack Tool	Ferramenta de hackear	weapon		new
+Hack Dart	Dardo hacker	weapon		new
+Hack Darts	Dardos hackers	weapon		new
+Mini-Turret	Minitorreta	weapon		new
+Anti-Personnel Rounds	Munição antipessoal	weapon		new
+Armor-Piercing Rounds	Munição perfurante	weapon		new
+Proximity Polyp	Pólipo de proximidade	weapon		new
+Genetic Research Camera	Câmera de Pesquisa Genética	item		new
+Electrical Storm	Tempestade Elétrica	plasmid		new
+Chain Lightning	Relâmpago em Cadeia	plasmid		new
+Gravity Well	Poço Gravitacional	plasmid		new
+Security Command	Comando de Segurança	plasmid		new
+Hypnotize	Hipnotizar	plasmid		new
+Scout	Batedor	plasmid		new
+Decoy	Chamariz	plasmid		new
+Summon Eleanor	Invocar Eleanor	plasmid		new
+Unstable Teleport	Teleporte Instável	plasmid		new
+Icicle Assault	Assalto de Gelo	plasmid		new
+Fire Bomb	Bomba de Fogo	plasmid		new
+Ice Block	Bloco de gelo	plasmid		new
+Arms Race	Corrida Armamentista	tonic		new
+Drill Vampire	Broca Vampira	tonic		new
+Drill Lurker	Broca Sorrateira	tonic		new
+Drill Power	Potência da Broca	tonic		new
+Drill Specialist	Especialista em Broca	tonic		new
+Freezing Drill	Broca Congelante	tonic		new
+Plasmid Driller	Perfurador de Plasmídeos	tonic		new
+Elemental Storm	Tempestade Elemental	tonic		new
+Elemental Sponge	Esponja Elemental	tonic		new
+Elemental Vampire	Vampiro Elemental	tonic		new
+Fire Storm	Tempestade de Fogo	tonic		new
+Ice Storm	Tempestade de Gelo	tonic		new
+Walking Inferno	Inferno Ambulante	tonic		new
+Fountain of Youth	Fonte da Juventude	tonic		new
+Proud Parent	Pai Orgulhoso	tonic		new
+Demanding Father	Pai Exigente	tonic		new
+Thrifty Hacker	Hacker Econômico	tonic		new
+Hurried Hacker	Hacker Apressado	tonic		new
+Careful Hacker	Hacker Cuidadoso	tonic		new
+EZ-Hack	Hack Fácil	tonic		new
+Quik-Hack	Hack Rápido	tonic		new
+Deadly Machines	Máquinas Mortais	tonic		new
+Hardy Machines	Máquinas Resistentes	tonic		new
+Handyman	Faz-Tudo	tonic		new
+Headhunter	Caçador de Cabeças	tonic		new
+Cure All	Cura-Tudo	tonic		new
+Keen Observer	Observador Atento	tonic		new
+Sports Boost	Impulso Esportivo	tonic		new
+Extended Reel	Rolo Estendido	tonic		new
+Short Circuit	Curto-Circuito	tonic		new
+EVE Expert	Especialista em EVA	tonic		new
+Acquired Tonic	Tônico adquirido	ui		new
+Quest Arrow	Seta de objetivo	ui		new
+Active Goal	Objetivo ativo	ui		new
+Research Progress	Progresso da pesquisa	ui		new
+Radial Menu	Menu radial	ui		new
+Hack Bonus	Bônus de hack	ui		new
+Blue Bonus	Bônus azul	ui		new
+Legacy Edition	Legacy Edition	ui	kept: product name	new
+Speargun	Lança-arpões	weapon		new
+Trap Spear	Arpão-armadilha	weapon		new

@@ -1,0 +1,6 @@
+backup/
+work/clean/out/
+work/clean/dist/
+work/clean/report/
+__pycache__/
+desktop.ini

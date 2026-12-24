@@ -1,0 +1,1126 @@
+{"sid": 8, "pt": "PEGAR"}
+{"sid": 9, "pt": "Erro ao abrir o arquivo"}
+{"sid": 10, "pt": "Erro ao gravar no arquivo"}
+{"sid": 11, "pt": "O servidor se recusou a enviar '%s'"}
+{"sid": 12, "pt": "Erro ao fechar o arquivo"}
+{"sid": 13, "pt": "Tamanho de arquivo incompatível"}
+{"sid": 14, "pt": "Erro ao mover o arquivo"}
+{"sid": 15, "pt": "Solicitação de arquivo inválida recebida"}
+{"sid": 16, "pt": "O pacote '%s' não pode ser baixado"}
+{"sid": 17, "pt": "Falha ao baixar o pacote '%s': %s"}
+{"sid": 18, "pt": "O servidor solicitou arquivo de uma fase pendente: negado"}
+{"sid": 19, "pt": "Falha na conexão"}
+{"sid": 20, "pt": "Não foi possível alocar o canal"}
+{"sid": 21, "pt": "Já está em rede"}
+{"sid": 22, "pt": "Falha ao escutar: nenhum contexto de linker disponível"}
+{"sid": 23, "pt": "Não é possível carregar Entry: %s"}
+{"sid": 24, "pt": "URL inválida: %s"}
+{"sid": 25, "pt": "Link inválido: %s"}
+{"sid": 26, "pt": "Falha ao entrar em %s: %s"}
+{"sid": 27, "pt": "Falha ao escutar: %s"}
+{"sid": 28, "pt": "Falha; voltando para Entry"}
+{"sid": 29, "pt": "Servidores não podem abrir URLs de rede"}
+{"sid": 30, "pt": "O servidor dedicado não consegue escutar: %s"}
+{"sid": 31, "pt": "A conexão pendente com '%s' falhou; %s"}
+{"sid": 32, "pt": "Falha ao carregar a classe do jogador"}
+{"sid": 33, "pt": "A versão do servidor está desatualizada"}
+{"sid": 35, "pt": "Não há espaço disponível suficiente no HD. São necessários pelo menos %i MB livres para criar os dados de salvamento. Saia do jogo e libere espaço para continuar."}
+{"sid": 36, "pt": "CARREGANDO"}
+{"sid": 37, "pt": "SALVANDO"}
+{"sid": 38, "pt": "Você não pode salvar o jogo porque não é o dono destes dados de salvamento."}
+{"sid": 39, "pt": "O controle foi desconectado. Reconecte o controle."}
+{"sid": 40, "pt": "CONECTANDO"}
+{"sid": 41, "pt": "O controle sem fio foi desconectado. Reconecte o controle."}
+{"sid": 42, "pt": "Tentativa de conexão cancelada"}
+{"sid": 43, "pt": "%s: %s (%i jogadores)"}
+{"sid": 44, "pt": "Recebendo '%s': %i/%i"}
+{"sid": 45, "pt": "'%s' recebido com sucesso"}
+{"sid": 46, "pt": "Enviando '%s'"}
+{"sid": 47, "pt": "Enviando '%s': %i/%i"}
+{"sid": 48, "pt": "Conectando..."}
+{"sid": 49, "pt": "Aguardando clientes..."}
+{"sid": 50, "pt": "Carregando"}
+{"sid": 51, "pt": "Salvando"}
+{"sid": 52, "pt": "Pausado por %s"}
+{"sid": 53, "pt": "Recebendo '%s' (F10 cancela)"}
+{"sid": 54, "pt": "Recebendo arquivo opcional '%s' (F10 para pular)"}
+{"sid": 55, "pt": "Tamanho %iK, concluído %3.1f%%"}
+{"sid": 56, "pt": "Conectando (F10 cancela):"}
+{"sid": 57, "pt": "unreal://%s/%s"}
+{"sid": 58, "pt": "Console padrão do Unreal"}
+{"sid": 59, "pt": "PAUSADO"}
+{"sid": 60, "pt": "PRÉ-CARREGANDO"}
+{"sid": 61, "pt": "mastermd5"}
+{"sid": 62, "pt": "Manipula o banco de dados Master MD5"}
+{"sid": 63, "pt": "mastermd5 [-option..] <params>"}
+{"sid": 64, "pt": "http://unreal.epicgames.com/servertips.htm"}
+{"sid": 65, "pt": "-c"}
+{"sid": 66, "pt": "Cria um novo banco de dados MD5"}
+{"sid": 67, "pt": "-a"}
+{"sid": 68, "pt": "Adiciona novos pacotes ao banco de dados"}
+{"sid": 69, "pt": "-s"}
+{"sid": 70, "pt": "Mostra o banco de dados atual."}
+{"sid": 71, "pt": "-r"}
+{"sid": 72, "pt": "Força a revisão de todas as entradas para <param>"}
+{"sid": 73, "pt": "Para entrar neste servidor, você precisa da última atualização gratuita do Unreal, disponível no site da Epic:"}
+{"sid": 74, "pt": "http://www.unreal.com/upgrade"}
+{"sid": 75, "pt": "Deseja abrir o navegador e ir à página de atualização agora?"}
+{"sid": 76, "pt": "Versão %i"}
+{"sid": 77, "pt": "Esquerda"}
+{"sid": 78, "pt": "Direita"}
+{"sid": 79, "pt": "Centro"}
+{"sid": 80, "pt": "Ativado"}
+{"sid": 81, "pt": "Desativado"}
+{"sid": 82, "pt": "Este menu ainda não foi implementado."}
+{"sid": 83, "pt": "sim"}
+{"sid": 84, "pt": "não"}
+{"sid": 85, "pt": "Pegou um item"}
+{"sid": 89, "pt": "um"}
+{"sid": 90, "pt": "Trocando de nível"}
+{"sid": 91, "pt": "Jogador"}
+{"sid": 93, "pt": "Falha ao criar o ator do jogador"}
+{"sid": 94, "pt": "Ponto de partida não encontrado (a fase pode precisar de um ator 'PlayerStart')"}
+{"sid": 95, "pt": "Nome alterado para"}
+{"sid": 97, "pt": "Jogo"}
+{"sid": 98, "pt": "O servidor já está lotado."}
+{"sid": 99, "pt": "A senha digitada está incorreta."}
+{"sid": 100, "pt": "Você precisa digitar uma senha para entrar neste jogo."}
+{"sid": 101, "pt": "Equipe do jogador não encontrada"}
+{"sid": 102, "pt": "Falso"}
+{"sid": 103, "pt": "Sem título"}
+{"sid": 105, "pt": "Você pegou uma arma"}
+{"sid": 106, "pt": "%o foi morto por %k com %w."}
+{"sid": 107, "pt": "Arma"}
+{"sid": 108, "pt": "Faltam só %i..."}
+{"sid": 109, "pt": "Concluído!"}
+{"sid": 110, "pt": "Você pegou munição."}
+{"sid": 111, "pt": "morto"}
+{"sid": 112, "pt": "%o foi morto por %k."}
+{"sid": 113, "pt": "%o se matou."}
+{"sid": 114, "pt": "%o se matou."}
+{"sid": 115, "pt": "Salvamento rápido"}
+{"sid": 116, "pt": "O jogo não pode ser pausado"}
+{"sid": 117, "pt": "Agora vendo de"}
+{"sid": 118, "pt": "própria câmera"}
+{"sid": 119, "pt": "Falha ao mudar a visão."}
+{"sid": 120, "pt": "Você não pode mudar de nome durante um jogo com registro global."}
+{"sid": 121, "pt": "Espectador"}
+{"sid": 122, "pt": "server"}
+{"sid": 123, "pt": "Servidor de jogo em rede"}
+{"sid": 124, "pt": "server map.unr[?game=gametype] [-option...] [parm=value]..."}
+{"sid": 125, "pt": "Log"}
+{"sid": 126, "pt": "Especifica o arquivo de registro a gerar"}
+{"sid": 127, "pt": "AllAdmin"}
+{"sid": 128, "pt": "Dá privilégios de administrador a todos os jogadores"}
+{"sid": 129, "pt": "LeftMouse"}
+{"sid": 130, "pt": "RightMouse"}
+{"sid": 131, "pt": "MiddleMouse"}
+{"sid": 132, "pt": "Tab"}
+{"sid": 133, "pt": "Enter"}
+{"sid": 134, "pt": "Shift"}
+{"sid": 135, "pt": "Ctrl"}
+{"sid": 136, "pt": "Alt"}
+{"sid": 137, "pt": "Pause"}
+{"sid": 138, "pt": "CapsLock"}
+{"sid": 139, "pt": "Escape"}
+{"sid": 140, "pt": "Space"}
+{"sid": 141, "pt": "PageDown"}
+{"sid": 142, "pt": "End"}
+{"sid": 143, "pt": "Up"}
+{"sid": 144, "pt": "Down"}
+{"sid": 145, "pt": "Insert"}
+{"sid": 146, "pt": "Delete"}
+{"sid": 147, "pt": "Equals"}
+{"sid": 148, "pt": "Comma"}
+{"sid": 149, "pt": "Backspace"}
+{"sid": 150, "pt": "PageUp"}
+{"sid": 151, "pt": "Home"}
+{"sid": 152, "pt": "Select"}
+{"sid": 153, "pt": "Print"}
+{"sid": 154, "pt": "Execute"}
+{"sid": 155, "pt": "PrintScrn"}
+{"sid": 156, "pt": "Help"}
+{"sid": 157, "pt": "GreyStar"}
+{"sid": 158, "pt": "Seperator"}
+{"sid": 159, "pt": "NumPadPeriod"}
+{"sid": 160, "pt": "GreySlash"}
+{"sid": 161, "pt": "NumLock"}
+{"sid": 162, "pt": "ScrollLock"}
+{"sid": 163, "pt": "LShift"}
+{"sid": 164, "pt": "Right Shift"}
+{"sid": 165, "pt": "Left Control"}
+{"sid": 166, "pt": "Right Control"}
+{"sid": 167, "pt": "Attn"}
+{"sid": 170, "pt": "NumPad0"}
+{"sid": 171, "pt": "NumPad1"}
+{"sid": 172, "pt": "NumPad2"}
+{"sid": 173, "pt": "NumPad3"}
+{"sid": 174, "pt": "NumPad4"}
+{"sid": 175, "pt": "NumPad5"}
+{"sid": 176, "pt": "NumPad6"}
+{"sid": 177, "pt": "NumPad7"}
+{"sid": 178, "pt": "NumPad8"}
+{"sid": 179, "pt": "NumPad9"}
+{"sid": 180, "pt": "Mouse Wheel Down"}
+{"sid": 181, "pt": "Mouse Wheel Up"}
+{"sid": 182, "pt": "Joy 1"}
+{"sid": 183, "pt": "Joy 2"}
+{"sid": 184, "pt": "Joy 3"}
+{"sid": 185, "pt": "Joy 4"}
+{"sid": 186, "pt": "Joy 5"}
+{"sid": 187, "pt": "Joy 6"}
+{"sid": 188, "pt": "Joy 7"}
+{"sid": 189, "pt": "Joy 8"}
+{"sid": 190, "pt": "Joy 9"}
+{"sid": 191, "pt": "Joy 10"}
+{"sid": 192, "pt": "Joy 11"}
+{"sid": 193, "pt": "Joy 12"}
+{"sid": 194, "pt": "Joy 13"}
+{"sid": 195, "pt": "Joy 14"}
+{"sid": 196, "pt": "Joy 15"}
+{"sid": 197, "pt": "Joy 16"}
+{"sid": 198, "pt": "Joy X"}
+{"sid": 199, "pt": "Joy Y"}
+{"sid": 200, "pt": "Joy Z"}
+{"sid": 201, "pt": "Joy R"}
+{"sid": 202, "pt": "Joy U"}
+{"sid": 203, "pt": "Joy V"}
+{"sid": 204, "pt": "Joy Slider 1"}
+{"sid": 205, "pt": "Joy Slider 2"}
+{"sid": 206, "pt": "Seu endereço IP foi banido deste servidor."}
+{"sid": 207, "pt": "As opções especificadas são inválidas"}
+{"sid": 208, "pt": "%o foi esmagado por %k."}
+{"sid": 209, "pt": "%o foi esmagado."}
+{"sid": 210, "pt": "%o foi telefragado por %k"}
+{"sid": 211, "pt": "FALHA AO ENTRAR NO JOGO.  É PRECISO SENHA."}
+{"sid": 212, "pt": "FALHA AO ENTRAR NO JOGO.  SENHA INCORRETA."}
+{"sid": 213, "pt": "FALHA AO ENTRAR NO JOGO.  O JOGO JÁ COMEÇOU."}
+{"sid": 214, "pt": "FALHA AO ENTRAR NO JOGO."}
+{"sid": 215, "pt": "%o se espatifou e queimou"}
+{"sid": 216, "pt": "Não foi possível associar a tecla reservada '%s'. Escolha outra."}
+{"sid": 218, "pt": "Versão"}
+{"sid": 219, "pt": " saiu do jogo."}
+{"sid": 220, "pt": "Ponto de partida não encontrado"}
+{"sid": 221, "pt": "Não foi possível criar o jogador"}
+{"sid": 222, "pt": " entrou no jogo."}
+{"sid": 223, "pt": "Empate no fim do tempo regulamentar. Morte súbita!!!"}
+{"sid": 224, "pt": "mudou o nome para"}
+{"sid": 225, "pt": "agora está em"}
+{"sid": 226, "pt": "O nome já está em uso."}
+{"sid": 227, "pt": "iniciou uma votação."}
+{"sid": 228, "pt": "Votação aprovada."}
+{"sid": 229, "pt": "É preciso ter as estatísticas ativadas para entrar neste servidor."}
+{"sid": 230, "pt": "Um novo jogador entrou no jogo."}
+{"sid": 231, "pt": "%o explodiu numa chuva de pedaços de corpo"}
+{"sid": 232, "pt": "Modificador"}
+{"sid": 233, "pt": "Descrição"}
+{"sid": 234, "pt": "Qualidade gráfica"}
+{"sid": 235, "pt": "Resolução"}
+{"sid": 236, "pt": " (tela larga)"}
+{"sid": 237, "pt": "Detalhe das texturas"}
+{"sid": 238, "pt": "Detalhe dos atores"}
+{"sid": 239, "pt": "Modo janela"}
+{"sid": 240, "pt": "Mapas de sombra"}
+{"sid": 241, "pt": "Pós-processamento de alto detalhe"}
+{"sid": 242, "pt": "Shaders de alto detalhe"}
+{"sid": 243, "pt": "Reflexo em tempo real"}
+{"sid": 244, "pt": "Distorção"}
+{"sid": 245, "pt": "Sincronização vertical"}
+{"sid": 246, "pt": "Forçar iluminação global"}
+{"sid": 247, "pt": "Superfícies detalhadas do DirectX 10"}
+{"sid": 250, "pt": "Inverter olhar"}
+{"sid": 251, "pt": "Aceleração do mouse"}
+{"sid": 253, "pt": "Usar controle"}
+{"sid": 254, "pt": "Padrão"}
+{"sid": 255, "pt": "Mono"}
+{"sid": 256, "pt": "Estéreo"}
+{"sid": 257, "pt": "Quadrifônico"}
+{"sid": 258, "pt": "Surround"}
+{"sid": 262, "pt": "Modo de áudio"}
+{"sid": 263, "pt": "Volume dos efeitos sonoros"}
+{"sid": 264, "pt": "Volume da música"}
+{"sid": 265, "pt": "Volume das vozes"}
+{"sid": 266, "pt": "Volume geral"}
+{"sid": 267, "pt": "Usar reverberação"}
+{"sid": 268, "pt": "Difícil"}
+{"sid": 269, "pt": "Médio"}
+{"sid": 270, "pt": "Fácil"}
+{"sid": 271, "pt": "Dificuldade"}
+{"sid": 272, "pt": "Mira automática"}
+{"sid": 273, "pt": "Treinamento adaptativo"}
+{"sid": 274, "pt": "Legendas de diálogo"}
+{"sid": 275, "pt": "Legendas de arte"}
+{"sid": 276, "pt": "Desativar Câmaras Vitais"}
+{"sid": 277, "pt": "Seta de objetivo"}
+{"sid": 278, "pt": "Brilho de itens"}
+{"sid": 279, "pt": "Destaque de objetos utilizáveis"}
+{"sid": 281, "pt": "Alto"}
+{"sid": 282, "pt": "Baixo"}
+{"sid": 283, "pt": "Personalizado"}
+{"sid": 284, "pt": "Ligado"}
+{"sid": 285, "pt": "Desligado"}
+{"sid": 287, "pt": "Vibração"}
+{"sid": 288, "pt": "Filtro anisotrópico"}
+{"sid": 289, "pt": "Antisserrilhamento"}
+{"sid": 290, "pt": "Campo de visão"}
+{"sid": 291, "pt": "Escala do cursor do mouse"}
+{"sid": 292, "pt": "Ondulação da água"}
+{"sid": 293, "pt": "Manter proporção da interface"}
+{"sid": 295, "pt": "Ouro Maciço"}
+{"sid": 300, "pt": "Espingarda"}
+{"sid": 301, "pt": "Agora vendo da própria câmera"}
+{"sid": 302, "pt": "Morto"}
+{"sid": 303, "pt": "Observando"}
+{"sid": 304, "pt": "Desconhecido"}
+{"sid": 305, "pt": "%o teve um aneurisma."}
+{"sid": 306, "pt": "Equipe"}
+{"sid": 307, "pt": "Vermelha"}
+{"sid": 308, "pt": "Azul"}
+{"sid": 309, "pt": "Verde"}
+{"sid": 310, "pt": "Dourada"}
+{"sid": 311, "pt": "não especificado"}
+{"sid": 312, "pt": "%o deixou uma pequena cratera"}
+{"sid": 320, "pt": "ACEITAR"}
+{"sid": 321, "pt": "CANCELAR"}
+{"sid": 322, "pt": "Selecione um destino"}
+{"sid": 332, "pt": "VOLTAR"}
+{"sid": 337, "pt": "HACKEAR"}
+{"sid": 338, "pt": "DISPARAR ARMA"}
+{"sid": 340, "pt": "DISPARAR PLASMÍDEO"}
+{"sid": 342, "pt": "PULAR"}
+{"sid": 343, "pt": "USAR PRIMEIROS SOCORROS"}
+{"sid": 344, "pt": "TROCAR MUNIÇÃO"}
+{"sid": 345, "pt": "INTERAGIR"}
+{"sid": 346, "pt": "RECARREGAR"}
+{"sid": 347, "pt": "MAPA / OBJETIVOS / MENSAGENS / AJUDA"}
+{"sid": 349, "pt": "PAUSAR"}
+{"sid": 357, "pt": "Voltar"}
+{"sid": 363, "pt": "SELECIONAR"}
+{"sid": 364, "pt": "Tônicos ativos"}
+{"sid": 367, "pt": "VOCÊ TEM:"}
+{"sid": 369, "pt": "Prévia"}
+{"sid": 371, "pt": "Selecione um aprimoramento\\r(Esta máquina será desativada depois que o aprimoramento for aplicado)"}
+{"sid": 376, "pt": "Escolha a dificuldade"}
+{"sid": 377, "pt": "Difícil - Você já jogou MUITOS jogos de tiro"}
+{"sid": 378, "pt": "Médio - Você já jogou outros jogos de tiro"}
+{"sid": 379, "pt": "Fácil - Você é novato em jogos de tiro"}
+{"sid": 380, "pt": "APLICAR"}
+{"sid": 381, "pt": "DESCARTAR"}
+{"sid": 382, "pt": "X"}
+{"sid": 383, "pt": "AJUSTAR BRILHO"}
+{"sid": 413, "pt": "CONTINUAR"}
+{"sid": 503, "pt": "Ofereceram tudo a você, não é?"}
+{"sid": 504, "pt": "E no fim você deu a eles o que sempre deu... brutalidade."}
+{"sid": 505, "pt": "Você tomou o que queria. Todo o ADÃO, todo o poder."}
+{"sid": 506, "pt": "E Rapture tremeu, mas no fim nem Rapture bastou para você."}
+{"sid": 508, "pt": "Mas você não."}
+{"sid": 509, "pt": "Pois agora você roubou..."}
+{"sid": 510, "pt": "os terríveis segredos do mundo."}
+{"sid": 511, "pt": "Ofereceram a cidade a você..."}
+{"sid": 512, "pt": "e você recusou."}
+{"sid": 513, "pt": "E o que fez em vez disso?"}
+{"sid": 514, "pt": "O que eu já esperava de você."}
+{"sid": 515, "pt": "Você as salvou."}
+{"sid": 516, "pt": "Você deu a elas a única coisa que lhes foi roubada."}
+{"sid": 517, "pt": "Uma chance."}
+{"sid": 518, "pt": "Uma chance de aprender."}
+{"sid": 519, "pt": "De encontrar o amor."}
+{"sid": 520, "pt": "De viver."}
+{"sid": 521, "pt": "E no fim, qual foi a sua recompensa?"}
+{"sid": 522, "pt": "Você nunca disse."}
+{"sid": 523, "pt": "Mas acho que sei..."}
+{"sid": 524, "pt": "Uma família."}
+{"sid": 525, "pt": "Troque as peças para desviar o fluxo até o Objetivo verde, completando o hackeamento.\\r\\rEvite Alarmes e Sobrecargas. Se o fluxo terminar em qualquer ponto que não seja o Objetivo ou o Fim, a máquina sofrerá um curto-circuito."}
+{"sid": 526, "pt": "Alcance o objetivo"}
+{"sid": 527, "pt": "Objetivo:"}
+{"sid": 528, "pt": "Peças de alarme encerram o hackeamento e acionam o Sistema de Segurança. \\rEvite a todo custo!"}
+{"sid": 529, "pt": "Alarme"}
+{"sid": 530, "pt": "PEÇA SELECIONADA"}
+{"sid": 531, "pt": "Sobrecargas causam um curto-circuito que dá um choque violento e danoso. Evite a todo custo!"}
+{"sid": 532, "pt": "Sobrecarga"}
+{"sid": 533, "pt": "Peça básica. Faz o fluxo seguir em frente em velocidade normal."}
+{"sid": 534, "pt": "Reta"}
+{"sid": 535, "pt": "Peças em cotovelo fazem o fluxo virar para uma nova direção, em velocidade normal."}
+{"sid": 536, "pt": "Cotovelo"}
+{"sid": 537, "pt": "Resistores deixam o fluxo mais lento, dando segundos preciosos para completar o hackeamento."}
+{"sid": 538, "pt": "Resistor"}
+{"sid": 539, "pt": "Peças aceleradoras aumentam a velocidade do fluxo. Evite usar, se possível!"}
+{"sid": 540, "pt": "Acelerador"}
+{"sid": 542, "pt": "Oculta"}
+{"sid": 543, "pt": "Falha no hackeamento!"}
+{"sid": 544, "pt": "Restantes"}
+{"sid": 545, "pt": "Fechar"}
+{"sid": 546, "pt": "INICIAR HACKEAMENTO"}
+{"sid": 547, "pt": "NÃO HACKEAR"}
+{"sid": 548, "pt": "AUTOHACK (1 RESTANTE)"}
+{"sid": 549, "pt": "AUTOHACK (2 RESTANTES)"}
+{"sid": 550, "pt": "AUTOHACK (3 RESTANTES)"}
+{"sid": 551, "pt": "AUTOHACK (4 RESTANTES)"}
+{"sid": 552, "pt": "AUTOHACK (5 RESTANTES)"}
+{"sid": 553, "pt": "AUTOHACK (6 RESTANTES)"}
+{"sid": 554, "pt": "AUTOHACK (7 RESTANTES)"}
+{"sid": 555, "pt": "AUTOHACK (8 RESTANTES)"}
+{"sid": 556, "pt": "AUTOHACK (9+ RESTANTES)"}
+{"sid": 557, "pt": "DÓLARES"}
+{"sid": 558, "pt": "PAGAR"}
+{"sid": 559, "pt": "Encontre segmentos de cano revelando as peças ocultas."}
+{"sid": 560, "pt": "Revele as peças"}
+{"sid": 561, "pt": "Troque os canos"}
+{"sid": 562, "pt": "Pegue canos e troque com outros para criar uma linha conectada."}
+{"sid": 563, "pt": "Faça uma cadeia até o cano de saída"}
+{"sid": 564, "pt": "Guie o fluxo de líquido metálico até o cano de saída. \\rEste novo circuito vai reconfigurar a máquina para os efeitos desejados."}
+{"sid": 565, "pt": "Peças de alarme encerram o hackeamento e acionam o Sistema de Segurança. Evite a todo custo!"}
+{"sid": 567, "pt": "Trocar"}
+{"sid": 569, "pt": "minha caixa de texto"}
+{"sid": 570, "pt": "TEXTO DE TESTE"}
+{"sid": 571, "pt": "Recipiente"}
+{"sid": 572, "pt": "Recipiente\\r\\r"}
+{"sid": 573, "pt": "O QUE É ISSO?"}
+{"sid": 575, "pt": "REVISTAR DE NOVO"}
+{"sid": 576, "pt": "B"}
+{"sid": 579, "pt": "F"}
+{"sid": 580, "pt": "Hackear"}
+{"sid": 585, "pt": "Alerta de segurança\\r"}
+{"sid": 586, "pt": "Acionado por inimigo \\r"}
+{"sid": 587, "pt": "Segurança desligada\\r"}
+{"sid": 589, "pt": "TENENBAUM"}
+{"sid": 592, "pt": "ADÃO"}
+{"sid": 593, "pt": "Vazio"}
+{"sid": 597, "pt": "SELECIONAR PLASMÍDEO"}
+{"sid": 598, "pt": "SELECIONAR ARMA"}
+{"sid": 599, "pt": "Atlas"}
+{"sid": 602, "pt": "VOCÊ MORREU"}
+{"sid": 603, "pt": "Carregar último jogo salvo"}
+{"sid": 604, "pt": "Voltar ao menu principal"}
+{"sid": 607, "pt": "PEGAR/FECHAR"}
+{"sid": 608, "pt": "COLHER"}
+{"sid": 609, "pt": "Novo diário"}
+{"sid": 610, "pt": "Segurar"}
+{"sid": 611, "pt": "TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO"}
+{"sid": 613, "pt": "TEXTO"}
+{"sid": 614, "pt": "OBJETIVOS"}
+{"sid": 615, "pt": "MENSAGENS"}
+{"sid": 616, "pt": "AJUDA"}
+{"sid": 618, "pt": "MAPA"}
+{"sid": 623, "pt": "Definir como objetivo ativo"}
+{"sid": 624, "pt": "Ocultar seta direcional"}
+{"sid": 625, "pt": "Rolar texto"}
+{"sid": 626, "pt": "TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO"}
+{"sid": 627, "pt": "ABA SELECIONADA:"}
+{"sid": 629, "pt": "OBJETIVO"}
+{"sid": 630, "pt": "ESTAÇÃO DE SAÚDE"}
+{"sid": 631, "pt": "MÁQUINA DE VENDA"}
+{"sid": 632, "pt": "BANCO GENÉTICO"}
+{"sid": 633, "pt": "DESLIGAMENTO DE BOTS"}
+{"sid": 634, "pt": "JARDIM DAS COLETORAS"}
+{"sid": 635, "pt": "Nenhum objetivo ativo"}
+{"sid": 640, "pt": "SAGUÃO"}
+{"sid": 646, "pt": "DESLIGAMENTO \\rDE BOTS"}
+{"sid": 677, "pt": "LOJA DE PRESENTES"}
+{"sid": 687, "pt": "MERCADO"}
+{"sid": 706, "pt": "OBJETIVO ATIVO"}
+{"sid": 721, "pt": "OFFLINE"}
+{"sid": 722, "pt": "VINCULADA"}
+{"sid": 723, "pt": "<img src=Button_Y>NÃO VINCULADA"}
+{"sid": 724, "pt": "CONTA 2K"}
+{"sid": 725, "pt": "ERRO DE CONEXÃO"}
+{"sid": 726, "pt": "Não foi possível conectar à 2K. Conecte-se à internet e tente de novo. Se você está conectado e os problemas continuam, entre em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 727, "pt": "ERRO INESPERADO"}
+{"sid": 728, "pt": "Ocorreu um erro inesperado. Tente de novo mais tarde. Se os problemas continuarem, entre em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 729, "pt": "TENTAR DE NOVO"}
+{"sid": 730, "pt": "OK"}
+{"sid": 731, "pt": "ENTRAR"}
+{"sid": 732, "pt": "ENVIAR"}
+{"sid": 733, "pt": "PÁGINA ACIMA/ABAIXO"}
+{"sid": 734, "pt": "ESQUERDA/DIREITA"}
+{"sid": 735, "pt": "ENDEREÇO DE E-MAIL"}
+{"sid": 736, "pt": "SENHA"}
+{"sid": 737, "pt": "POLÍTICAS, ACORDOS E TERMOS ONLINE DA 2K GAMES"}
+{"sid": 738, "pt": "O uso deste software está sujeito às políticas, acordos e termos a seguir, incluindo a transferência dos seus dados para países que podem ter níveis de proteção de privacidade diferentes do seu."}
+{"sid": 739, "pt": "SELECIONE UM ITEM PARA LER"}
+{"sid": 740, "pt": "CONCORDO COM TUDO"}
+{"sid": 741, "pt": "SAIR PARA A ÁREA DE TRABALHO"}
+{"sid": 742, "pt": "CRIAR OU VINCULAR UMA CONTA 2K"}
+{"sid": 743, "pt": "Libere recompensas exclusivas e ofertas especiais vinculando sua Conta 2K abaixo. Não tem uma Conta 2K? Escolha 'CRIAR UMA CONTA' e crie uma hoje mesmo!"}
+{"sid": 744, "pt": "ENTRE NA SUA CONTA 2K EXISTENTE"}
+{"sid": 745, "pt": "CRIAR UMA CONTA"}
+{"sid": 746, "pt": "ERRO DE LOGIN"}
+{"sid": 747, "pt": "As informações digitadas estão incorretas. Tente de novo. Se continuar com dificuldade para entrar, você pode redefinir sua senha em accounts.2k.com ou entrar em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 748, "pt": "ERRO DE VÍNCULO"}
+{"sid": 752, "pt": "A Conta 2K que você está tentando vincular não foi verificada. Se perdeu o e-mail de cadastro, redefinir sua senha enviará outro. Acesse accounts.2k.com/forgot-password."}
+{"sid": 753, "pt": "CRIAR UMA CONTA 2K"}
+{"sid": 754, "pt": "INFORME UM E-MAIL VÁLIDO"}
+{"sid": 755, "pt": "ERRO AO CRIAR A CONTA"}
+{"sid": 756, "pt": "O e-mail informado já está associado a uma Conta 2K. Volte à tela anterior e entre com esse e-mail. Se não conseguir entrar, você pode redefinir sua senha em accounts.2k.com ou entrar em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 757, "pt": "Informe um e-mail válido."}
+{"sid": 758, "pt": "Esta conta foi bloqueada por excesso de tentativas de autenticação malsucedidas. Tente de novo em cerca de 5 minutos."}
+{"sid": 759, "pt": "Detectamos que você não tem idade para realizar esta ação. Se acredita que recebeu esta mensagem por engano, entre em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 760, "pt": "NOVO"}
+{"sid": 761, "pt": "OBRIGADO!"}
+{"sid": 762, "pt": "Obrigado por vincular sua Conta 2K. Acesse accounts.2k.com para gerenciar sua conta e revisar os acordos legais."}
+{"sid": 763, "pt": "MAIS UM PASSO!"}
+{"sid": 764, "pt": "Obrigado por criar uma Conta 2K. Um e-mail de verificação será enviado ao endereço informado. Siga as instruções nele para concluir o cadastro. O cadastro completo pode ser exigido para certas recompensas e ofertas especiais."}
+{"sid": 765, "pt": "ACEITE DO ACORDO LEGAL OBRIGATÓRIO"}
+{"sid": 766, "pt": "Para prosseguir, você deve aceitar todas as políticas, acordos e termos online da 2K Games."}
+{"sid": 767, "pt": "DESVINCULAR CONTA"}
+{"sid": 768, "pt": "DESVINCULAR CONTA 2K"}
+{"sid": 769, "pt": "Tem certeza de que quer desvincular sua Conta 2K? Isso pode afetar funções do jogo e a elegibilidade para recompensas e ofertas especiais da 2K. Você pode gerenciar sua conta ou revisar as políticas legais e de privacidade online em www.2k.com."}
+{"sid": 770, "pt": "CONFIRMAR DESVÍNCULO"}
+{"sid": 771, "pt": "CONTA 2K DESVINCULADA"}
+{"sid": 772, "pt": "Sua Conta 2K foi desvinculada com sucesso."}
+{"sid": 773, "pt": "DATA DE NASCIMENTO OBRIGATÓRIA"}
+{"sid": 774, "pt": "Para prosseguir, você deve informar sua data de nascimento."}
+{"sid": 775, "pt": "EXTRAS"}
+{"sid": 777, "pt": "VAZIO"}
+{"sid": 778, "pt": "SALVAR"}
+{"sid": 779, "pt": "CARREGAR"}
+{"sid": 780, "pt": "OPÇÕES"}
+{"sid": 781, "pt": "SAIR"}
+{"sid": 788, "pt": "Irmãzinhas neste nível"}
+{"sid": 797, "pt": "AVISO - ALTERAR A DIFICULDADE AFETA AS CONQUISTAS"}
+{"sid": 798, "pt": "AVISO - ALTERAR A DIFICULDADE AFETA OS TROFÉUS"}
+{"sid": 799, "pt": "ESTA ALTERAÇÃO SÓ TERÁ EFEITO QUANDO O JOGO FOR REINICIADO"}
+{"sid": 801, "pt": "NOVO JOGO"}
+{"sid": 802, "pt": "CARREGAR JOGO"}
+{"sid": 804, "pt": "Sair para o Windows?\\r\\r"}
+{"sid": 806, "pt": "Ajuste o brilho e o contraste da TV para que o texto na caixa acima fique visível."}
+{"sid": 809, "pt": "Carregando..."}
+{"sid": 810, "pt": "Opções de gráficos"}
+{"sid": 812, "pt": "Opções de áudio"}
+{"sid": 813, "pt": "Opções de jogabilidade"}
+{"sid": 814, "pt": "Opções"}
+{"sid": 815, "pt": "VER CONTROLES"}
+{"sid": 816, "pt": "LIGADO"}
+{"sid": 817, "pt": "DESLIGADO"}
+{"sid": 818, "pt": "PERSONALIZAR CONTROLES"}
+{"sid": 823, "pt": "Conteúdo em instalação"}
+{"sid": 824, "pt": "Este conteúdo estará disponível após a conclusão da instalação.\\r\\rExplore outros conteúdos disponíveis no menu principal."}
+{"sid": 825, "pt": "SIM"}
+{"sid": 826, "pt": "NÃO"}
+{"sid": 827, "pt": "EXCLUIR"}
+{"sid": 828, "pt": "Sem login"}
+{"sid": 829, "pt": "Pular"}
+{"sid": 830, "pt": "Esta conta foi bloqueada por tentativas repetidas de autenticação malsucedidas. Aguarde pelo menos 5 minutos e tente de novo. Se os problemas continuarem, entre em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 831, "pt": "Carregar o jogo salvo?\\rO progresso não salvo será perdido.\\r"}
+{"sid": 832, "pt": "Voltar ao menu principal?"}
+{"sid": 833, "pt": "Salvar o jogo atual antes de sair?"}
+{"sid": 834, "pt": "Sair para o Windows?"}
+{"sid": 835, "pt": "Manter estas alterações?  Revertendo em:"}
+{"sid": 836, "pt": "Sair desta tela fará você perder as alterações.\\rContinuar?"}
+{"sid": 839, "pt": "Salvar"}
+{"sid": 843, "pt": "Voltar ao menu principal?\\rO progresso não salvo será perdido.\\r\\r"}
+{"sid": 844, "pt": "Sair para o Windows?\\rO progresso não salvo será perdido.\\r"}
+{"sid": 847, "pt": "Carregar o jogo salvo?\\rO progresso não salvo será perdido.\\r"}
+{"sid": 848, "pt": "Aceitar alterações"}
+{"sid": 850, "pt": "PERSONALIZAR TECLAS"}
+{"sid": 851, "pt": "SALVAR TECLAS"}
+{"sid": 852, "pt": "TECLAS PADRÃO"}
+{"sid": 853, "pt": "Comando"}
+{"sid": 854, "pt": "Tecla 1"}
+{"sid": 855, "pt": "Tecla 2"}
+{"sid": 856, "pt": "Movimento"}
+{"sid": 857, "pt": "Equipamento 1"}
+{"sid": 858, "pt": "Equipamento 2"}
+{"sid": 859, "pt": "Diversos"}
+{"sid": 860, "pt": "Caixa de mensagem"}
+{"sid": 863, "pt": "OPÇÕES STUB 7"}
+{"sid": 864, "pt": "OPÇÕES STUB 8"}
+{"sid": 865, "pt": "OPÇÕES STUB 9"}
+{"sid": 878, "pt": "<img src=Button_Y>TENTAR DE NOVO"}
+{"sid": 881, "pt": "Abra o jogo pela Epic Store."}
+{"sid": 883, "pt": "RETOMAR"}
+{"sid": 884, "pt": "VOLTAR AO MENU PRINCIPAL"}
+{"sid": 885, "pt": "SAIR PARA O Windows"}
+{"sid": 887, "pt": "Excluir o jogo salvo?\\r"}
+{"sid": 888, "pt": "Sobrescrever o jogo salvo?\\r"}
+{"sid": 897, "pt": "Do Not Translate"}
+{"sid": 898, "pt": "Espaço vazio"}
+{"sid": 900, "pt": "Plasmídeos"}
+{"sid": 905, "pt": "Espaço bloqueado"}
+{"sid": 908, "pt": "Camuflagem Orgânica"}
+{"sid": 916, "pt": "Irritante Agressor"}
+{"sid": 917, "pt": "Este espaço está vazio."}
+{"sid": 918, "pt": "GUARDAR NO BANCO GENÉTICO"}
+{"sid": 920, "pt": "Você não tem GUPS suficientes para comprar"}
+{"sid": 921, "pt": "Nenhum plasmídeo para usar no novo espaço"}
+{"sid": 923, "pt": "DESCRIÇÃO"}
+{"sid": 924, "pt": "OCULTAR"}
+{"sid": 943, "pt": "TROCAR DE ARMA\\r(SEGURE PARA ABRIR O MENU RADIAL)"}
+{"sid": 944, "pt": "TROCAR DE PLASMÍDEO\\r(SEGURE PARA ABRIR O MENU RADIAL)"}
+{"sid": 950, "pt": "Pressione"}
+{"sid": 951, "pt": "Desbloquear"}
+{"sid": 952, "pt": "TROCAR"}
+{"sid": 953, "pt": "CONCLUÍDO"}
+{"sid": 954, "pt": "Ativar"}
+{"sid": 955, "pt": "Criar"}
+{"sid": 956, "pt": "AUTOHACK"}
+{"sid": 957, "pt": "ANULAÇÃO COM ADÃO"}
+{"sid": 964, "pt": "ENTER"}
+{"sid": 973, "pt": "NUM"}
+{"sid": 974, "pt": "LOCK"}
+{"sid": 975, "pt": "Z"}
+{"sid": 976, "pt": "Y"}
+{"sid": 977, "pt": "W"}
+{"sid": 978, "pt": "V"}
+{"sid": 979, "pt": "U"}
+{"sid": 981, "pt": "TAB"}
+{"sid": 982, "pt": "T"}
+{"sid": 983, "pt": "SPACE"}
+{"sid": 985, "pt": "SHIFT"}
+{"sid": 987, "pt": "S"}
+{"sid": 989, "pt": "R"}
+{"sid": 990, "pt": "Q"}
+{"sid": 991, "pt": "P"}
+{"sid": 992, "pt": "PAGE"}
+{"sid": 993, "pt": "UP"}
+{"sid": 994, "pt": "DOWN"}
+{"sid": 995, "pt": "O"}
+{"sid": 996, "pt": "N"}
+{"sid": 997, "pt": "M"}
+{"sid": 999, "pt": "L"}
+{"sid": 1000, "pt": "K"}
+{"sid": 1001, "pt": "J"}
+{"sid": 1002, "pt": "INS"}
+{"sid": 1003, "pt": "I"}
+{"sid": 1004, "pt": "HOME"}
+{"sid": 1005, "pt": "H"}
+{"sid": 1006, "pt": "G"}
+{"sid": 1007, "pt": "F12"}
+{"sid": 1008, "pt": "F11"}
+{"sid": 1009, "pt": "F10"}
+{"sid": 1010, "pt": "F9"}
+{"sid": 1011, "pt": "F8"}
+{"sid": 1012, "pt": "F7"}
+{"sid": 1013, "pt": "F6"}
+{"sid": 1014, "pt": "F5"}
+{"sid": 1015, "pt": "F4"}
+{"sid": 1016, "pt": "F3"}
+{"sid": 1017, "pt": "F2"}
+{"sid": 1018, "pt": "F1"}
+{"sid": 1019, "pt": "ESC"}
+{"sid": 1021, "pt": "END"}
+{"sid": 1022, "pt": "E"}
+{"sid": 1023, "pt": "D"}
+{"sid": 1024, "pt": "CTRL"}
+{"sid": 1026, "pt": "CAPS"}
+{"sid": 1027, "pt": "C"}
+{"sid": 1028, "pt": "BACKSPACE"}
+{"sid": 1030, "pt": "ALT"}
+{"sid": 1031, "pt": "A"}
+{"sid": 1034, "pt": "Afastar"}
+{"sid": 1036, "pt": "Aproximar"}
+{"sid": 1041, "pt": "NOVO E MELHORADO!"}
+{"sid": 1042, "pt": "NOVO PLASMÍDEO -"}
+{"sid": 1044, "pt": "NOVO TÔNICO DE \\rENGENHARIA -"}
+{"sid": 1045, "pt": "NOVO TÔNICO DE COMBATE -"}
+{"sid": 1046, "pt": "Use seu espaço recém-comprado para equipar algo que antes você precisava deixar guardado!"}
+{"sid": 1047, "pt": "NOVO ESPAÇO DE PLASMÍDEO DESBLOQUEADO!"}
+{"sid": 1049, "pt": "NOVO ESPAÇO DE TÔNICO DE ENGENHARIA DESBLOQUEADO!"}
+{"sid": 1050, "pt": "NOVO ESPAÇO DE TÔNICO DE COMBATE DESBLOQUEADO!"}
+{"sid": 1052, "pt": "SAÚDE APRIMORADA!"}
+{"sid": 1054, "pt": "EVA APRIMORADA!"}
+{"sid": 1055, "pt": "HACKEAMENTO BEM-SUCEDIDO!"}
+{"sid": 1056, "pt": "PLASMÍDEOS COLETADOS"}
+{"sid": 1058, "pt": "AVISO: você atingiu o número máximo de jogos salvos de BioShock e BioShock 2.\\nExclua alguns jogos salvos antigos para não perder progresso."}
+{"sid": 1059, "pt": "NOVO NÍVEL DE PESQUISA \\rALCANÇADO!"}
+{"sid": 1060, "pt": "Sua saúde máxima aumentou, permitindo aguentar mais golpes sem ir parar numa Câmara Vital."}
+{"sid": 1061, "pt": "Agora você pode carregar mais EVA no corpo e usar mais plasmídeos antes de recarregar com um Hipo de EVA."}
+{"sid": 1062, "pt": "TÔNICOS FÍSICOS COLETADOS"}
+{"sid": 1063, "pt": "TÔNICOS DE ENGENHARIA COLETADOS"}
+{"sid": 1064, "pt": "TÔNICOS DE COMBATE COLETADOS"}
+{"sid": 1065, "pt": "NOTÍCIAS"}
+{"sid": 1066, "pt": "ABRIR"}
+{"sid": 1067, "pt": "Vínculo da conta 2K"}
+{"sid": 1068, "pt": "Precisamos de mais algumas informações para concluir sua conta.\\nEste código QR e este link só serão válidos pelos próximos 15 minutos."}
+{"sid": 1069, "pt": "ESCANEIE ESTE CÓDIGO QR:"}
+{"sid": 1070, "pt": "OU"}
+{"sid": 1071, "pt": "INSIRA O CÓDIGO DE ATIVAÇÃO:"}
+{"sid": 1072, "pt": "CONFIGURAÇÃO MANUAL"}
+{"sid": 1073, "pt": "ABRIR LINK"}
+{"sid": 1074, "pt": "É você?"}
+{"sid": 1075, "pt": "Obrigado por vincular sua conta! Você recebeu a seguinte recompensa:"}
+{"sid": 1076, "pt": "A seguinte arma já está disponível no jogo:"}
+{"sid": 1077, "pt": "RECOMPENSAS DA CONTA 2K"}
+{"sid": 1078, "pt": "RECOMPENSA RESGATADA"}
+{"sid": 1079, "pt": "RECOMPENSA"}
+{"sid": 1080, "pt": "Itens de história"}
+{"sid": 1081, "pt": "Item de história"}
+{"sid": 1082, "pt": "ITENS DE HISTÓRIA"}
+{"sid": 1083, "pt": "Você coletou um novo item de história!"}
+{"sid": 1084, "pt": "Diários e artigos de jornal podem ser lidos na seção Itens de história do seu menu."}
+{"sid": 1085, "pt": "Jornais"}
+{"sid": 1086, "pt": "Diários"}
+{"sid": 1087, "pt": "Investigar"}
+{"sid": 1088, "pt": "Munições Atemporais"}
+{"sid": 1089, "pt": "Sem bordas"}
+{"sid": 1090, "pt": "Tela cheia"}
+{"sid": 1091, "pt": "Em janela"}
+{"sid": 1092, "pt": "Recompensa por vincular a conta"}
+{"sid": 1094, "pt": "Recompensa por assinar a newsletter"}
+{"sid": 1096, "pt": "Você pode ativar ou desativar esta skin de arma durante o jogo, pelo menu de pausa."}
+{"sid": 1097, "pt": "TALVEZ DEPOIS"}
+{"sid": 1098, "pt": "IR PARA"}
+{"sid": 1099, "pt": "DISPENSAR"}
+{"sid": 1102, "pt": "Cartucho de chumbo 00"}
+{"sid": 1110, "pt": "Lanches e medicamentos"}
+{"sid": 1111, "pt": "Absinto Moonbeam"}
+{"sid": 1134, "pt": "O mundo de Rapture"}
+{"sid": 1140, "pt": "Andrew Ryan"}
+{"sid": 1145, "pt": "Inimigos"}
+{"sid": 1146, "pt": "Enxertado Houdini"}
+{"sid": 1155, "pt": "Cerveja"}
+{"sid": 1197, "pt": "Enxertado Aranha"}
+{"sid": 1210, "pt": "\\nSão consumidos na hora ao serem pegos."}
+{"sid": 1211, "pt": "Café"}
+{"sid": 1227, "pt": "Armadilha Ciclone 2"}
+{"sid": 1234, "pt": "Armadilha Ciclone"}
+{"sid": 1242, "pt": "Tipos de dano"}
+{"sid": 1243, "pt": "Cada tipo de munição é eficaz contra oponentes diferentes.  Usar a munição certa contra um inimigo o mata mais rápido e deixa você com mais munição no fim da luta."}
+{"sid": 1244, "pt": "\\nPor exemplo, a munição perfurante causa mais dano a inimigos de metal, como Câmeras de Segurança e Torretas.  "}
+{"sid": 1280, "pt": "Armas"}
+{"sid": 1295, "pt": "Raio Elétrico 2"}
+{"sid": 1300, "pt": "Raio Elétrico"}
+{"sid": 1307, "pt": "Raio Elétrico 3"}
+{"sid": 1325, "pt": "Granada de fragmentação"}
+{"sid": 1327, "pt": "\\nEssas granadas simples causam dano enorme e têm um raio de explosão considerável."}
+{"sid": 1329, "pt": "As Irmãzinhas percorrem Rapture coletando ADÃO de cadáveres.  Depois da coleta, voltam para seus dutos.  "}
+{"sid": 1372, "pt": "Pressione <Mapping=Fire> para atirar."}
+{"sid": 1373, "pt": "\\nLança vários tipos de granadas."}
+{"sid": 1374, "pt": "\\nMunição básica: Granada de fragmentação -- grande dano perfurante em área."}
+{"sid": 1392, "pt": "Sistema de segurança"}
+{"sid": 1393, "pt": "Hackeando a segurança"}
+{"sid": 1394, "pt": "Estações de saúde"}
+{"sid": 1434, "pt": "Incinerar! 2"}
+{"sid": 1445, "pt": "Incinerar! 3"}
+{"sid": 1459, "pt": "Diários"}
+{"sid": 1460, "pt": "Diários são mensagens gravadas pelo povo de Rapture, como notas para si mesmos ou recados para outros moradores."}
+{"sid": 1462, "pt": "Metralhadora"}
+{"sid": 1464, "pt": "\\nDispara uma rajada rápida de balas. Muito eficaz contra grupos ou de perto."}
+{"sid": 1470, "pt": "\\nEssas balas são feitas para neutralizar alvos sem blindagem, como os Enxertados."}
+{"sid": 1473, "pt": "\\nEssas balas são especialmente eficazes contra alvos de metal ou blindados, como torretas, bots de segurança e Paizões."}
+{"sid": 1477, "pt": "\\nEssas balas fazem o serviço que você quer, se o serviço é espalhar morte entre os inimigos."}
+{"sid": 1478, "pt": "Máquinas"}
+{"sid": 1479, "pt": "As máquinas de BioShock fazem várias coisas."}
+{"sid": 1488, "pt": "Kit de primeiros socorros"}
+{"sid": 1491, "pt": "Enxertado Brutamontes"}
+{"sid": 1497, "pt": "Dinheiro"}
+{"sid": 1524, "pt": "Pep Bar"}
+{"sid": 1538, "pt": "Mina de proximidade"}
+{"sid": 1540, "pt": "\\nFuncionam como minas terrestres, armadas e prontas até uma vítima desavisada chegar perto demais."}
+{"sid": 1547, "pt": "\\nEsses mísseis teleguiados são a solução perfeita para alvos em movimento e causam estrago devastador até virando esquinas!"}
+{"sid": 1550, "pt": "Enxertado Cabeça de Chumbo"}
+{"sid": 1563, "pt": "Câmera de Pesquisa"}
+{"sid": 1569, "pt": "Progresso da pesquisa"}
+{"sid": 1579, "pt": "Se você for morto pelos hostis habitantes de Rapture, voltará à vida inteiro na última Câmara Vital por que passou.  Parte da sua saúde será restaurada, e você sempre terá ao menos um pouco de EVA."}
+{"sid": 1591, "pt": "Irmãzinhas"}
+{"sid": 1621, "pt": "\\nSe você cancelar um alarme antes da hora em um Painel de desligamento de segurança, o bot é desligado na hora e fica inativo."}
+{"sid": 1625, "pt": "Câmera de Segurança"}
+{"sid": 1626, "pt": "As Câmeras de Segurança são os olhos do sistema de segurança.  Se uma Câmera de Segurança vir você e você ficar no campo de visão dela por alguns segundos, ela soará um alarme e chamará Bots de Segurança para atacar."}
+{"sid": 1627, "pt": "\\nSe você hackear uma Câmera de Segurança com sucesso, ela vai ignorá-lo e procurar inimigos.  Se um inimigo ficar tempo suficiente no campo de visão, o alarme soará e os Bots de Segurança virão atacá-lo!"}
+{"sid": 1647, "pt": "Visão geral do sistema de segurança"}
+{"sid": 1648, "pt": "Quando uma Câmera de Segurança emite um cone de luz branca forte, ela viu você de relance e tenta focar em você.  Se ficar no campo de visão por alguns segundos, ela o verá claramente e soará um alarme.  Se você sair de vista antes de a luz ficar vermelha, a câmera logo volta ao estado de calma."}
+{"sid": 1649, "pt": "\\nCom o alarme ligado, os Bots de Segurança vão procurá-lo e tentar matá-lo.  Alarmes costumam durar um tempo, mas podem ser desligados manualmente em um Painel de desligamento de segurança.  Se desligar o sistema em um Painel de desligamento, os bots ficam inativos e podem ser hackeados.  Quando o alarme acaba, os Bots de Segurança ativos vão embora voando."}
+{"sid": 1654, "pt": "\\nMunição básica: Chumbo 00 -- dano perfurante moderado."}
+{"sid": 1695, "pt": "Enxame de Insetos 2"}
+{"sid": 1700, "pt": "Enxame de Insetos"}
+{"sid": 1704, "pt": "Enxame de Insetos 3"}
+{"sid": 1707, "pt": "Telecinesia 2"}
+{"sid": 1714, "pt": "Telecinesia"}
+{"sid": 1752, "pt": "Torretas"}
+{"sid": 1757, "pt": "Bolo recheado de creme"}
+{"sid": 1774, "pt": "Vodca Chechnya"}
+{"sid": 1784, "pt": "Uísque Old Tom"}
+{"sid": 1790, "pt": "Rajada Invernal 2"}
+{"sid": 1796, "pt": "Rajada Invernal"}
+{"sid": 1802, "pt": "Rajada Invernal 3"}
+{"sid": 1811, "pt": "Bandagens"}
+{"sid": 1813, "pt": "Conhaque Red Ribbon"}
+{"sid": 1818, "pt": "Cofres"}
+{"sid": 1820, "pt": "\\nOs cofres costumam ter os hackeamentos mais difíceis do mundo de Rapture."}
+{"sid": 1836, "pt": "REVISTAR"}
+{"sid": 1837, "pt": "Cadáver"}
+{"sid": 1838, "pt": "USAR"}
+{"sid": 1841, "pt": "Controle da porta"}
+{"sid": 1859, "pt": "Botão do elevador"}
+{"sid": 1860, "pt": "CHAMAR ELEVADOR"}
+{"sid": 1873, "pt": "Cinzeiro"}
+{"sid": 1878, "pt": "Interruptor"}
+{"sid": 1880, "pt": "Item desconhecido"}
+{"sid": 1891, "pt": "Indicador de tranca"}
+{"sid": 1899, "pt": "Piano"}
+{"sid": 1900, "pt": "Console de controle"}
+{"sid": 1937, "pt": "Concluído"}
+{"sid": 1939, "pt": "Objetivo concluído"}
+{"sid": 1940, "pt": "Objetivo concluído"}
+{"sid": 2281, "pt": "LevelFriendlyName ausente"}
+{"sid": 2304, "pt": "Quebrados"}
+{"sid": 2455, "pt": "O campo 'FriendlyName' precisa ser configurado em Abilities.ini para esta habilidade"}
+{"sid": 2456, "pt": "Objetivo não cumprido"}
+{"sid": 2457, "pt": "Novo objetivo"}
+{"sid": 2458, "pt": "Objetivo atualizado"}
+{"sid": 2459, "pt": "Objetivo desfeito"}
+{"sid": 2461, "pt": "Espaço de plasmídeo"}
+{"sid": 2462, "pt": "Estrondo Sônico"}
+{"sid": 2463, "pt": "Descrição do item ainda não configurada em Weapons.ini para esta munição"}
+{"sid": 2464, "pt": "O campo 'FriendlyName' precisa ser configurado em Weapons.ini para esta munição"}
+{"sid": 2466, "pt": "Ferramenta de hack automático"}
+{"sid": 2467, "pt": "Câmara Vital (desativada)"}
+{"sid": 2468, "pt": "Câmara Vital"}
+{"sid": 2469, "pt": "Câmara Vital (quebrada)"}
+{"sid": 2470, "pt": "ativar"}
+{"sid": 2472, "pt": "%credits% dólares gastos na ressurreição."}
+{"sid": 2473, "pt": "EVA já está cheia"}
+{"sid": 2475, "pt": "Aprimoramento de EVA"}
+{"sid": 2476, "pt": "Este órgão tem função misteriosa.  Talvez pesquisando o Enxertado Aranha você descubra mais sobre ele."}
+{"sid": 2477, "pt": "Órgão de Enxertado Aranha"}
+{"sid": 2478, "pt": "Saúde já está cheia"}
+{"sid": 2479, "pt": "EVA já está cheia"}
+{"sid": 2480, "pt": "Saúde totalmente restaurada"}
+{"sid": 2481, "pt": "EVA totalmente restaurada"}
+{"sid": 2482, "pt": "Revistado"}
+{"sid": 2483, "pt": "Criador Eficiente: 50% menos componentes necessários"}
+{"sid": 2484, "pt": "Criador Prolífico: itens criados dobrados"}
+{"sid": 2485, "pt": "RESULTADO DO HACK BEM-SUCEDIDO:  invenções exigem menos componentes."}
+{"sid": 2486, "pt": "Estação de criação"}
+{"sid": 2487, "pt": "Carteira já está cheia"}
+{"sid": 2488, "pt": "Carteira totalmente reabastecida"}
+{"sid": 2489, "pt": "Dólares"}
+{"sid": 2492, "pt": "Botão"}
+{"sid": 2493, "pt": "APERTAR"}
+{"sid": 2494, "pt": "Hackear esta porta com sucesso a destrancará."}
+{"sid": 2495, "pt": "Teclado numérico"}
+{"sid": 2496, "pt": "INSERIR CÓDIGO"}
+{"sid": 2497, "pt": "Código incorreto."}
+{"sid": 2500, "pt": "Desbloqueie um ESPAÇO DE TÔNICO DE ENGENHARIA.\\n\\nTônicos de engenharia melhoram sua capacidade de HACKEAR ou usar máquinas, e mais espaços permitem usar mais deles."}
+{"sid": 2501, "pt": "Espaço de tônico de engenharia"}
+{"sid": 2502, "pt": "Mira automática"}
+{"sid": 2503, "pt": "Inverter eixo Y"}
+{"sid": 2504, "pt": "Volume dos efeitos sonoros"}
+{"sid": 2505, "pt": "Volume das falas"}
+{"sid": 2506, "pt": "Contraste"}
+{"sid": 2507, "pt": "Brilho"}
+{"sid": 2508, "pt": "Gama"}
+{"sid": 2509, "pt": "Liberar taxa de quadros"}
+{"sid": 2510, "pt": "Desativar Câmara Vital"}
+{"sid": 2511, "pt": "Tamanho"}
+{"sid": 2512, "pt": "BÔNUS"}
+{"sid": 2513, "pt": "Categoria"}
+{"sid": 2514, "pt": "VÁRIOS ALVOS"}
+{"sid": 2515, "pt": "Olho de Fotógrafo"}
+{"sid": 2516, "pt": "Nota"}
+{"sid": 2517, "pt": "Pontos"}
+{"sid": 2518, "pt": "PENALIDADE"}
+{"sid": 2519, "pt": "ALVO MORTO"}
+{"sid": 2520, "pt": " ALVO JÁ FOTOGRAFADO"}
+{"sid": 2521, "pt": " FOTO DE AÇÃO!"}
+{"sid": 2522, "pt": "Coletado"}
+{"sid": 2523, "pt": "Pegou um diário"}
+{"sid": 2524, "pt": "ATIVO: "}
+{"sid": 2525, "pt": "Mensagens de rádio"}
+{"sid": 2526, "pt": "Nova anotação no diário"}
+{"sid": 2527, "pt": " dólares"}
+{"sid": 2528, "pt": "(A máquina precisa ser hackeada para acessar este item)"}
+{"sid": 2529, "pt": "(Você não pode carregar mais deste item)"}
+{"sid": 2530, "pt": "(Dinheiro insuficiente para comprar este item)"}
+{"sid": 2533, "pt": "Você tem "}
+{"sid": 2534, "pt": " de no máximo "}
+{"sid": 2536, "pt": "Coletoras exorcizadas %1/%2"}
+{"sid": 2538, "pt": "Caixa de fusíveis"}
+{"sid": 2539, "pt": "TROCAR FUSÍVEL"}
+{"sid": 2543, "pt": "Estação de crescimento"}
+{"sid": 2549, "pt": "Saúde já está cheia."}
+{"sid": 2551, "pt": "Estação de Saúde"}
+{"sid": 2553, "pt": "Aprimoramento de Saúde"}
+{"sid": 2555, "pt": "Incinerar!"}
+{"sid": 2558, "pt": "Descrição do item ainda não configurada em Inventory.ini para este item"}
+{"sid": 2559, "pt": "O campo 'FriendlyName' precisa ser configurado em Inventory.ini para este item"}
+{"sid": 2570, "pt": "Munição antipessoal automática "}
+{"sid": 2574, "pt": "Banco Genético"}
+{"sid": 2575, "pt": "CreatorFriendlyName ausente"}
+{"sid": 2663, "pt": "Estação de Pesquisa"}
+{"sid": 2665, "pt": "Filme"}
+{"sid": 2670, "pt": "Caixa de segurança"}
+{"sid": 2671, "pt": "O alarme já está desligado."}
+{"sid": 2672, "pt": "RESULTADO DO HACK BEM-SUCEDIDO: sistemas de segurança desativados temporariamente."}
+{"sid": 2673, "pt": "Estação de segurança"}
+{"sid": 2674, "pt": "Hack bem-sucedido"}
+{"sid": 2675, "pt": "máquina"}
+{"sid": 2676, "pt": "ATIVAR"}
+{"sid": 2677, "pt": "Você já usou esta máquina. Ela não pode ser usada de novo."}
+{"sid": 2678, "pt": "Dinheiro insuficiente"}
+{"sid": 2679, "pt": "Chegou ao destino do objetivo."}
+{"sid": 2680, "pt": "Não há informação de local para este objetivo."}
+{"sid": 2681, "pt": "O local deste objetivo está em outro nível."}
+{"sid": 2685, "pt": "Selecione um plasmídeo para pôr no novo espaço desbloqueado."}
+{"sid": 2688, "pt": "SUBSTITUIR"}
+{"sid": 2689, "pt": "SELECIONE O PLASMÍDEO A SUBSTITUIR"}
+{"sid": 2690, "pt": "SELECIONE O PLASMÍDEO DO BANCO GENÉTICO"}
+{"sid": 2691, "pt": "SELECIONE O TÔNICO A SUBSTITUIR"}
+{"sid": 2692, "pt": "SELECIONE O TÔNICO DO BANCO GENÉTICO"}
+{"sid": 2695, "pt": "A máquina SOBRECARREGOU."}
+{"sid": 2696, "pt": "A máquina entrou em curto-circuito."}
+{"sid": 2698, "pt": "Nenhuma tentativa de hack."}
+{"sid": 2699, "pt": "Contundente"}
+{"sid": 2700, "pt": "Calor"}
+{"sid": 2701, "pt": "Frio"}
+{"sid": 2702, "pt": "Elétrico"}
+{"sid": 2703, "pt": "Resistência a: "}
+{"sid": 2704, "pt": "Informação de fraqueza do inimigo obtida.\\nVulnerável a: "}
+{"sid": 2706, "pt": "RESGATAR"}
+{"sid": 2709, "pt": "Cartuchos de chumbo comuns para a espingarda.\\n\\nEste chumbo básico para a espingarda dá uma explosão devastadora a curta distância."}
+{"sid": 2723, "pt": "Tenenbaum"}
+{"sid": 2952, "pt": "Hipnotizar Paizão"}
+{"sid": 2960, "pt": "Pressione <Mapping=Duck> para se LEVANTAR."}
+{"sid": 2961, "pt": "Pressione <img src=Button_Y> para PULAR."}
+{"sid": 2962, "pt": "Pressione <Mapping=Jump> para PULAR."}
+{"sid": 2969, "pt": "Você está FERIDO! Ache uma ESTAÇÃO DE SAÚDE."}
+{"sid": 2974, "pt": "A EVA alimenta os PLASMÍDEOS. Ache um HIPO DE EVA."}
+{"sid": 2979, "pt": "REVISTE recipientes em busca de SAQUE."}
+{"sid": 2980, "pt": "REVISTE cadáveres em busca de SAQUE."}
+{"sid": 2984, "pt": "SAÚDE PERDIDA, mas EVA GANHA ao fumar."}
+{"sid": 2985, "pt": "SAÚDE GANHA com o bolo."}
+{"sid": 2986, "pt": "SAÚDE GANHA com as batatinhas."}
+{"sid": 2987, "pt": "SAÚDE GANHA, mas EVA PERDIDA ao beber."}
+{"sid": 2988, "pt": "EVA GANHA com o café."}
+{"sid": 2989, "pt": "SAÚDE e EVA GANHAS com Pep Bar."}
+{"sid": 2990, "pt": "SAÚDE GANHA com as bandagens."}
+{"sid": 3016, "pt": "Pressione <Mapping=ZoomCycle> para SAIR DO ZOOM."}
+{"sid": 3157, "pt": "HACKEIE esta TORRETA para torná-la sua ALIADA."}
+{"sid": 3158, "pt": "HACKEIE uma máquina ELETRIZADA enquanto ela está desativada."}
+{"sid": 3165, "pt": "Inimigos CONGELADOS morrem fácil, mas SE ESTILHAÇAM e não deixam saque."}
+{"sid": 3183, "pt": "Alvo já EM CHAMAS."}
+{"sid": 3299, "pt": "O URSINHO DE PELÚCIA ainda não está VAZIO! Verifique de novo."}
+{"sid": 3302, "pt": "\\n\\n\\nTenenbaum quer recompensar você.\\n\\nA recompensa estará dentro de um URSINHO\\nnum JARDIM DAS COLETORAS."}
+{"sid": 3303, "pt": "Sua recompensa estará dentro de um URSINHO DE PELÚCIA num JARDIM DAS COLETORAS."}
+{"sid": 3323, "pt": "\\nVocê tem um OBJETIVO EM VÁRIAS PARTES.\\n\\nPressione <img src=Button_Back> e vá à aba OBJETIVOS para ver todas as partes e trocar qual está ATIVA.\\n\\nA SETA e o MAPA vão\\nguiar você ao objetivo ATIVO."}
+{"sid": 3325, "pt": "Esconda-se da CÂMERA DE SEGURANÇA!"}
+{"sid": 3326, "pt": "Você se escondeu da CÂMERA DE SEGURANÇA."}
+{"sid": 3328, "pt": "Cancele o alarme em uma MÁQUINA DE DESLIGAMENTO DE BOTS."}
+{"sid": 3329, "pt": "A máquina que você acabou de danificar\\nestá HACKEADA e ALIADA a você."}
+{"sid": 3360, "pt": "Pressione <img src=Button_Start> para SALVAR o jogo."}
+{"sid": 3368, "pt": "Pressione <img src=Button_Back> para ver o MAPA e dicas do seu OBJETIVO ATIVO."}
+{"sid": 3370, "pt": "\\nVocê ganhou um OBJETIVO OPCIONAL.\\n\\nPara rever seus OBJETIVOS, pressione <img src=Button_Back>\\ne vá à aba OBJETIVOS.\\n\\nPara seguir outro OBJETIVO,\\ndefina-o como ATIVO na aba OBJETIVOS."}
+{"sid": 3376, "pt": "Esta porta está trancada do outro lado."}
+{"sid": 3382, "pt": "\\n\\n\\nHá outra IRMÃZINHA adiante.\\n\\nPara pegar o ADÃO dela,\\nantes você deve lidar com o PAIZÃO."}
+{"sid": 3383, "pt": "INCINERE a MANCHA DE ÓLEO próxima."}
+{"sid": 3384, "pt": "Lembre-se de fotografar enxertados para cumprir seu objetivo."}
+{"sid": 3385, "pt": "Bloqueios de gelo podem ser derretidos por fontes de calor."}
+{"sid": 3386, "pt": "Use Incinerar para derreter bloqueios de gelo."}
+{"sid": 3387, "pt": "Só a primeira foto de cada inimigo dá benefícios de pesquisa, então ache outro inimigo para fotografar agora."}
+{"sid": 3388, "pt": "Você pode fotografar INIMIGOS MORTOS,\\nmas ganha menos pontos de pesquisa."}
+{"sid": 3544, "pt": "'Enxertado' é o termo para os habitantes de Rapture cujo uso excessivo de Plasmídeos destruiu a mente."}
+{"sid": 3545, "pt": "Pressione <img src=Button_Back> para ver seu OBJETIVO e o MAPA.\\nTambém pode pedir uma DICA se estiver travado."}
+{"sid": 3559, "pt": "Mire na cabeça! Você causa mais dano."}
+{"sid": 3609, "pt": "Se você ESTILHAÇAR um inimigo CONGELADO, não sobra corpo para SAQUEAR."}
+{"sid": 3612, "pt": "HACKEIE uma máquina de VENDA para ter preços melhores\\ne itens especiais!"}
+{"sid": 3617, "pt": "Destrua uma Estação de SAÚDE\\ne ganhe um kit de primeiros socorros grátis!"}
+{"sid": 3625, "pt": "Muitos TÔNICOS GENÉTICOS estão espalhados por Rapture\\ne podem ser pegos de graça."}
+{"sid": 3657, "pt": "Você pode desativar as mensagens de TREINAMENTO\\nnas OPÇÕES."}
+{"sid": 3672, "pt": "Você pode mudar a DIFICULDADE do jogo\\na qualquer momento nas OPÇÕES."}
+{"sid": 3680, "pt": "Você pode usar TELECINESIA para PEGAR BOLAS DE FOGO\\ne arremessá-las de volta."}
+{"sid": 3683, "pt": "Depois de desligar um Alarme de Segurança, você pode hackear os Bots de Segurança desativados para que fiquem do seu lado."}
+{"sid": 3684, "pt": "Você pode passar pelas suas MINAS DE PROXIMIDADE\\nsem detoná-las."}
+{"sid": 3747, "pt": "Virote-armadilha (armado)"}
+{"sid": 3748, "pt": "Virote-armadilha (desarmado)"}
+{"sid": 3750, "pt": "Especialista em Máquinas de Venda: preços reduzidos em 8%"}
+{"sid": 3751, "pt": "Especialista em Máquinas de Venda v2: preços reduzidos em 12%"}
+{"sid": 3752, "pt": "(SÓ COM HACK) "}
+{"sid": 3754, "pt": "Estação de venda"}
+{"sid": 3755, "pt": "O campo 'FriendlyName' precisa ser configurado em Weapons.ini para esta arma"}
+{"sid": 3756, "pt": "Hackear esta estação com sucesso deixará todos os aprimoramentos mais baratos."}
+{"sid": 3757, "pt": "Estação de aprimoramento de armas"}
+{"sid": 3758, "pt": "Estação de aprimoramento de armas fechada"}
+{"sid": 3759, "pt": "Desbloqueie um ESPAÇO DE TÔNICO DE COMBATE.\\n\\nTônicos de combate ajudam a causar dano e a resistir a ele, e mais espaços permitem usar mais deles."}
+{"sid": 3760, "pt": "Espaço de tônico de combate"}
+{"sid": 3761, "pt": "Executar!"}
+{"sid": 3762, "pt": "Configuração inicial do Unreal Engine"}
+{"sid": 3763, "pt": "Modo de segurança do Unreal Engine"}
+{"sid": 3764, "pt": "Modo de recuperação do Unreal Engine"}
+{"sid": 3765, "pt": "http://unreal.epicgames.com/versions.htm"}
+{"sid": 3766, "pt": "Detectando dispositivos de vídeo 3D, aguarde..."}
+{"sid": 3767, "pt": "Com base na velocidade, na memória e na placa de vídeo do seu computador, o Unreal Engine escolheu as seguintes opções de detalhe para otimizar o desempenho."}
+{"sid": 3770, "pt": "Da última vez que o Unreal Engine foi executado, ele não foi encerrado corretamente.  Se o encerramento foi causado por um problema, você pode usar as opções abaixo para recuperar."}
+{"sid": 3771, "pt": "Opções do modo de segurança do Unreal Engine: se estiver tendo problemas, use as opções abaixo para recuperar."}
+{"sid": 3772, "pt": "Executar o Unreal Engine"}
+{"sid": 3773, "pt": "Executar o Unreal Engine em modo de segurança - para solução de problemas"}
+{"sid": 3774, "pt": "Visite nosso site para dicas de solução de problemas"}
+{"sid": 3775, "pt": "Opções do modo de segurança, para diagnosticar problemas"}
+{"sid": 3776, "pt": "Desativar todo o som"}
+{"sid": 3777, "pt": "Executar na resolução padrão 640x480"}
+{"sid": 3778, "pt": "Redefinir todas as opções de configuração para o padrão"}
+{"sid": 3779, "pt": "Desativar as extensões de processador Pentium III/3DNow"}
+{"sid": 3780, "pt": "Desativar suporte a joystick"}
+{"sid": 5052, "pt": "Irmãzinha"}
+{"sid": 5063, "pt": "Eu gosto dele!"}
+{"sid": 5344, "pt": "Enxertada"}
+{"sid": 5394, "pt": "Locutor"}
+{"sid": 5423, "pt": "Frank Fontaine"}
+{"sid": 5504, "pt": "Munição anterior"}
+{"sid": 5505, "pt": "Próxima munição"}
+{"sid": 5506, "pt": "Primeiros socorros"}
+{"sid": 5507, "pt": "Agachar"}
+{"sid": 5508, "pt": "Equipar plasmídeo 1"}
+{"sid": 5509, "pt": "Equipar plasmídeo 2"}
+{"sid": 5510, "pt": "Equipar plasmídeo 3"}
+{"sid": 5511, "pt": "Equipar plasmídeo 4"}
+{"sid": 5512, "pt": "Equipar plasmídeo 5"}
+{"sid": 5513, "pt": "Equipar plasmídeo 6"}
+{"sid": 5516, "pt": "Equipar arma 1"}
+{"sid": 5517, "pt": "Equipar arma 2"}
+{"sid": 5518, "pt": "Equipar arma 3"}
+{"sid": 5519, "pt": "Equipar arma 4"}
+{"sid": 5520, "pt": "Equipar arma 5"}
+{"sid": 5521, "pt": "Equipar arma 6"}
+{"sid": 5522, "pt": "Equipar arma 7"}
+{"sid": 5523, "pt": "Equipar arma 8"}
+{"sid": 5529, "pt": "Pular"}
+{"sid": 5530, "pt": "Mover para trás"}
+{"sid": 5531, "pt": "Mover para frente"}
+{"sid": 5534, "pt": "Ouvir o diário não lido mais recente"}
+{"sid": 5537, "pt": "Carregamento rápido"}
+{"sid": 5538, "pt": "Salvamento rápido"}
+{"sid": 5540, "pt": "Deslocar para a esquerda"}
+{"sid": 5541, "pt": "Deslocar para a direita"}
+{"sid": 5543, "pt": "Usar"}
+{"sid": 5544, "pt": "Alternar zoom"}
+{"sid": 5546, "pt": "Pasta executiva"}
+{"sid": 5549, "pt": "Armário"}
+{"sid": 5551, "pt": "Rosinha"}
+{"sid": 5553, "pt": "Escrivaninha"}
+{"sid": 5556, "pt": "Cofre"}
+{"sid": 5557, "pt": "Geladeira"}
+{"sid": 5560, "pt": "Cofre portátil"}
+{"sid": 5561, "pt": "Armário"}
+{"sid": 5564, "pt": "Caixote"}
+{"sid": 5568, "pt": "Caixa de sapatos"}
+{"sid": 5569, "pt": "Caixote do contrabandista"}
+{"sid": 5570, "pt": "Baú de viagem"}
+{"sid": 5571, "pt": "Caixote de armazenamento"}
+{"sid": 5572, "pt": "Fogão"}
+{"sid": 5573, "pt": "Privada"}
+{"sid": 5575, "pt": "Lixeira"}
+{"sid": 5597, "pt": "Diário"}
+{"sid": 5687, "pt": "Loja de Presentes"}
+{"sid": 5828, "pt": "A Grande Corrente"}
+{"sid": 5887, "pt": "Câmera"}
+{"sid": 5910, "pt": "Aberto"}
+{"sid": 5979, "pt": "Autópsia"}
+{"sid": 6000, "pt": "Caça-níquel"}
+{"sid": 6001, "pt": "APOSTAR (10 dólares)"}
+{"sid": 6004, "pt": "Telefone"}
+{"sid": 6005, "pt": "Toca-discos"}
+{"sid": 6006, "pt": "Televisão"}
+{"sid": 6007, "pt": "Jukebox"}
+{"sid": 6008, "pt": "Pia"}
+{"sid": 6142, "pt": "Vandalismo"}
+{"sid": 6277, "pt": "Disjuntor"}
+{"sid": 6400, "pt": "Cuidado!"}
+{"sid": 6680, "pt": "Um presente"}
+{"sid": 7484, "pt": "Aguente"}
+{"sid": 7688, "pt": "Caixa"}
+{"sid": 7905, "pt": "Nada além de cinzas"}
+{"sid": 7987, "pt": "Bem-vindo de volta"}
+{"sid": 8133, "pt": "Entre"}
+{"sid": 8427, "pt": "Saia!"}
+{"sid": 8648, "pt": "Câmeras de segurança"}
+{"sid": 8650, "pt": "Painel de desligamento de bots"}
+{"sid": 8651, "pt": "DESATIVAR ALARME"}
+{"sid": 8652, "pt": "TROCAR APRIMORAMENTOS GENÉTICOS"}
+{"sid": 8653, "pt": "Jardim das Coletoras"}
+{"sid": 8654, "pt": "COMPRAR APRIMORAMENTOS GENÉTICOS"}
+{"sid": 8656, "pt": "CURAR"}
+{"sid": 8657, "pt": "Máquina de munição"}
+{"sid": 8658, "pt": "Máquina de venda"}
+{"sid": 8660, "pt": "COMPRAR ITENS"}
+{"sid": 8661, "pt": "APRIMORAR ARMA"}
+{"sid": 8697, "pt": "Banheira"}
+{"sid": 8699, "pt": "Uma garrafa de absinto restaura um pouco de saúde, mas drena um pouco de EVA."}
+{"sid": 8705, "pt": "Aplicar um rolo de bandagens nos ferimentos dá um reforço modesto de Saúde."}
+{"sid": 8706, "pt": "Uma garrafa de cerveja restaura um pouco de Saúde, mas drena um pouco de EVA."}
+{"sid": 8707, "pt": "Cerveja Old Harbinger"}
+{"sid": 8708, "pt": "Uma garrafa de conhaque restaura um pouco de Saúde, mas drena um pouco de EVA."}
+{"sid": 8713, "pt": "Cigarros"}
+{"sid": 8716, "pt": "A descarga de cafeína de uma xícara de café restaura um pouco de EVA."}
+{"sid": 8718, "pt": "Um saco de deliciosas batatinhas dá um pouco de Saúde."}
+{"sid": 8719, "pt": "Batatinhas"}
+{"sid": 8723, "pt": "Uma garrafa de gim restaura um pouco de Saúde, mas drena um pouco de EVA."}
+{"sid": 8724, "pt": "Gim Fine"}
+{"sid": 8727, "pt": "Um kit de primeiros socorros contém vários agentes de cura feitos para regenerar tecidos no nível genético.  "}
+{"sid": 8731, "pt": "Um petisco saboroso que repõe um pouco de Saúde e EVA."}
+{"sid": 8733, "pt": "Uma garrafa de uísque escocês restaura um pouco de Saúde, mas drena um pouco de EVA."}
+{"sid": 8739, "pt": "Este delicioso bolo recheado de creme dá um pouco de Saúde."}
+{"sid": 8741, "pt": "Uma garrafa de vodca restaura um pouco de Saúde, mas drena um pouco de EVA."}
+{"sid": 8742, "pt": "Uma garrafa de uísque Old Tom restaura um pouco de Saúde, mas drena um pouco de EVA."}
+{"sid": 8743, "pt": "Uma garrafa de merlot restaura um pouco de Saúde, mas drena um pouco de EVA."}
+{"sid": 8756, "pt": "Cria um CHAMARIZ que desvia ataques de você."}
+{"sid": 8762, "pt": "Um raio de ELETRICIDADE que ATORDOA homem e máquina.\\nDEVASTADOR contra inimigos na ÁGUA."}
+{"sid": 8795, "pt": "Enxame de Insetos "}
+{"sid": 8801, "pt": "PUXA um objeto até você e o ARREMESSA (até granadas inimigas!).\\nTambém serve para segurar objetos como ESCUDO ou pegar objetos FORA DE ALCANCE."}
+{"sid": 8806, "pt": "Não seja pego sem esta poderosa ferramenta de autodefesa à mão. Dê um gelo nos inimigos com Rajada Invernal!"}
+{"sid": 8838, "pt": "Rosa"}
+{"sid": 8844, "pt": "Ativar"}
+{"sid": 8850, "pt": "Jasmine Jolene"}
+{"sid": 8852, "pt": "Tabacaria Robertson"}
+{"sid": 8854, "pt": "Lounge de Coquetéis"}
+{"sid": 8856, "pt": "Cassino Fortuna do Faraó"}
+{"sid": 8857, "pt": "Jardim de Eva"}
+{"sid": 8891, "pt": "Resgatar"}
+{"sid": 8894, "pt": "Bot de Segurança"}
+{"sid": 8897, "pt": "Pistola"}
+{"sid": 8901, "pt": "REPARAR"}
+{"sid": 9006, "pt": "Munição de metralhadora"}
+{"sid": 9010, "pt": "Gorila"}
+{"sid": 9018, "pt": "Boneco-Alvo"}
+{"sid": 9020, "pt": "Hipo de EVA"}
+{"sid": 9022, "pt": "Alavanca da batisfera"}
+{"sid": 9023, "pt": "PUXAR"}
+{"sid": 9028, "pt": "Interruptor de controle manual"}
+{"sid": 9029, "pt": "OPERAR ELEVADOR"}
+{"sid": 9031, "pt": "USAR  (1 dólar)"}
+{"sid": 9032, "pt": "Controle da fornalha"}
+{"sid": 9034, "pt": "Coletar"}
+{"sid": 9036, "pt": "Estojo de cartucho"}
+{"sid": 9038, "pt": "Caixa de correio"}
+{"sid": 9044, "pt": "Hipo de cura universal"}
+{"sid": 9055, "pt": "Carapaça Blindada 2"}
+{"sid": 9068, "pt": "Quer paz e sossego? Enxerte Camuflagem Natural, pare de se mexer e simplesmente desapareça. Lembre-se: o que os olhos não veem, o coração não sente!"}
+{"sid": 9069, "pt": "Quando PARADO, você fica INVISÍVEL."}
+{"sid": 9070, "pt": "Camuflagem Natural "}
+{"sid": 9071, "pt": "Enxertar Catador é como ter um sexto sentido. Você vai notar coisas que perderia e achar o que deixaria para trás. Com Catador, você vai jurar que tem visão de raios X!"}
+{"sid": 9072, "pt": "Ao REVISTAR recipientes ou cadáveres, você pode revistar de novo para obter SAQUE DIFERENTE."}
+{"sid": 9073, "pt": "Catador"}
+{"sid": 9083, "pt": "Aproveite ao máximo as destilarias e vinícolas de Rapture. Brinde à saúde, com Beberrão!"}
+{"sid": 9084, "pt": "Beber ÁLCOOL restaura um pouco de EVA, em vez de drenar."}
+{"sid": 9085, "pt": "Beberrão"}
+{"sid": 9090, "pt": "Reduz todo dano físico."}
+{"sid": 9101, "pt": "Nutrição Extra reforça a capacidade natural do corpo de transformar comida em vitalidade renovada."}
+{"sid": 9102, "pt": "Você ganha um pouco mais de SAÚDE com PETISCOS e BANDAGENS."}
+{"sid": 9103, "pt": "Nutrição Extra"}
+{"sid": 9109, "pt": "Sobrecarregue seu corpo com Carne Elétrica, o máximo em aprimoramentos elétricos. Isole-se do perigo com a nova CE!"}
+{"sid": 9111, "pt": "Carne Elétrica"}
+{"sid": 9124, "pt": "Aproveite mais seus kits de primeiros socorros com Elo de EVA. Este revolucionário tônico genético faz seu corpo produzir EVA sempre que você usa kits de primeiros socorros."}
+{"sid": 9125, "pt": "Kits de PRIMEIROS SOCORROS também dão EVA."}
+{"sid": 9126, "pt": "Elo de EVA"}
+{"sid": 9130, "pt": "Neste paraíso genético de hoje, você deve sentir que nunca tem EVA suficiente à mão. Com Economizador de EVA, sua EVA vai render mais do que nunca!"}
+{"sid": 9131, "pt": "Plasmídeos gastam menos EVA."}
+{"sid": 9132, "pt": "Economizador de EVA"}
+{"sid": 9141, "pt": "Delícia do Hacker 2"}
+{"sid": 9142, "pt": "Com Delícia do Hacker, seu corpo converte a corrente alterada de uma máquina hackeada em um poderoso agente de cura. Hackeou, sarou!"}
+{"sid": 9143, "pt": "Toda vez que você HACKEIA algo, ganha um pouco de SAÚDE e EVA."}
+{"sid": 9144, "pt": "Delícia do Hacker"}
+{"sid": 9177, "pt": "No ambiente automatizado de hoje, você pode enfrentar inimigos que não são de carne e osso. Destruidor de Máquinas dá a vantagem que você procurava contra antagonistas de metal."}
+{"sid": 9178, "pt": "Aumenta o DANO que você causa a CÂMERAS, BOTS e TORRETAS."}
+{"sid": 9179, "pt": "Destruidor de Máquinas"}
+{"sid": 9180, "pt": "Com Especialista Médico, seus kits de primeiros socorros rendem mais, curando doenças e ferimentos num ritmo que vai espantar você. Não use um kit sem seu melhor amigo, Especialista Médico!"}
+{"sid": 9184, "pt": "Especialista Médico"}
+{"sid": 9195, "pt": "Pesquisa de Dano"}
+{"sid": 9213, "pt": "Alarmes Curtos 2"}
+{"sid": 9215, "pt": "Reduz a DURAÇÃO dos ALARMES de câmeras."}
+{"sid": 9216, "pt": "Alarmes Curtos"}
+{"sid": 9225, "pt": "Especialista em Máquinas de Venda 2"}
+{"sid": 9227, "pt": "Reduz os PREÇOS em máquinas de VENDA."}
+{"sid": 9228, "pt": "Especialista em Máquinas de Venda"}
+{"sid": 9230, "pt": "Você sofre menos DANO de FOGO e causa mais DANO ao usar FOGO."}
+{"sid": 9251, "pt": "Aumento de dano da metralhadora"}
+{"sid": 9253, "pt": "O dano da metralhadora já foi aprimorado."}
+{"sid": 9268, "pt": "Aumento de dano da espingarda"}
