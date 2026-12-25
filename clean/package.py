@@ -31,6 +31,10 @@ def main():
             subprocess.run([sys.executable, "-P", "-X", "utf8", os.path.join(HERE, "build.py"), "--names", names], check=True)
             for f in ("Localizedint.lbf", "ConfigINI.IBF"):
                 z.write(os.path.join(build.WORK, "out", names + "-names", f), "%s/ContentBaked/pc/%s" % (folder, f))
+            films = os.path.join(build.WORK, "out", names + "-names", "FlashMovies")
+            for f in sorted(os.listdir(films)):
+                if f.startswith("PlasmidTraining_"):
+                    z.write(os.path.join(films, f), "%s/ContentBaked/pc/FlashMovies/%s" % (folder, f))
     print(path, os.path.getsize(path), "bytes")
 
 

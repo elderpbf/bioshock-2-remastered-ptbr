@@ -2,12 +2,14 @@ BioShock 2: Legacy Edition (antigo BioShock 2 Remastered) em português do Brasi
 ================================================================================
 
 Tradução de fã, gratuita, sem ligação com a 2K. Traduz legendas, menus, objetivos, diários em áudio,
-mensagens de rádio, tônicos, placas, pôsteres, jornais e o Covil de Minerva (Minerva's Den).
+mensagens de rádio, tônicos, placas, pôsteres, jornais e o Covil de Minerva (Minerva's Den). Também
+legenda os filmes dos plasmídeos, que no original não têm legenda em nenhum idioma.
 
 Foi feita com o Claude a partir dos textos em inglês do próprio jogo. Umas 60 frases curtas (placas e
 objetos) não têm texto em inglês e vieram das traduções oficiais em espanhol e francês da 2K. O que é
 igual ao primeiro jogo usa a mesma tradução dele, para os nomes baterem nos dois.
-Os arquivos da tradução são só texto do jogo. O único código é o INSTALAR.bat (com o instalar.ps1),
+Os arquivos da tradução são só o texto do jogo e as telas que mostram as legendas dos filmes dos
+plasmídeos. O único programa é o INSTALAR.bat (com o instalar.ps1),
 que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloco de Notas e conferir.
 
 Feita para a versão da Steam, já com a atualização de dezembro de 2026. Na versão da Epic não foi

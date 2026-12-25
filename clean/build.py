@@ -4,20 +4,21 @@
     python -P clean/build.py --names en   ->  work/clean/out/en-names/   (the game's names: Big Daddy, Splicer)
     python -P clean/build.py --test       round trip: every string rewritten with its own source text
 
-Each folder holds Localizedint.lbf and ConfigINI.IBF. Base: the stock English bundle; files it lacks
+Each folder holds Localizedint.lbf, ConfigINI.IBF and FlashMovies/ (the captioned plasmid films). Base: the stock English bundle; files it lacks
 take their section and key layout from 2K's German bundle. A string with no translation keeps its
 source text and is counted, loudly.
 """
-import glob, json, os, sys
+import glob, json, os, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 WORK = os.path.join(ROOT, "work", "clean")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 sys.path.insert(0, HERE)
-import int_text, lbf
+import film_subs, int_text, lbf
 
 STOCK = os.path.join(ROOT, "backup", "stock-2026-12-23", "ContentBaked", "pc")
+FILM_SCREEN = os.path.join(ROOT, "backup", "stock-2026-12-23", "FlashMovies", film_subs.SHARED + ".swf")
 LORE = "NarrativeCollectible.ini"
 # Labels of the Lore Items, only in ConfigINI (key, English) -> Portuguese, as in BioShock 1.
 LORE_LABELS = {("friendlyname", "Newspaper"): "Jornal", ("friendlyname", "Journal"): "Diário", ("useverbtext", "Collect"): "Coletar"}
@@ -144,6 +145,23 @@ def assemble(tr):
     return entries, stock_files, config
 
 
+def write_films(out, entries, config, names):
+    """The captioned screens in out/FlashMovies; -> entries and config that lead to them."""
+    import names_en
+    films = film_subs.load(os.path.join(WORK, "films.jsonl"), names_en.transform if names == "en" else lambda s: s)
+    folder = os.path.join(out, "FlashMovies")
+    shutil.rmtree(folder, ignore_errors=True)
+    os.makedirs(folder)
+    stock = open(FILM_SCREEN, "rb").read()
+    for film, seconds, cues in films:
+        path = os.path.join(folder, film_subs.screen(film) + ".swf")
+        with open(path, "wb") as f:
+            f.write(film_subs.add(stock, cues, seconds))
+        shutil.copyfile(FILM_SCREEN + ".gsc", path + ".gsc")   # the engine's glyph cache for the same font
+    return ([(n, film_subs.prompts(t, films) if n.lower() == "gui.int" else t) for n, t in entries],
+            [(n, film_subs.point(t, films) if n == "Gui_perobjectconfig.ini" else t) for n, t in config], len(films))
+
+
 def test():
     tr, _ = translations("pt", test=True)
     entries, n, config = assemble(tr)
@@ -171,9 +189,10 @@ def main():
     entries, _, config = assemble(tr)
     out = os.path.join(WORK, "out", names + "-names")
     os.makedirs(out, exist_ok=True)
+    entries, config, films = write_films(out, entries, config, names)
     lbf.write(os.path.join(out, "Localizedint.lbf"), entries)
     lbf.write(os.path.join(out, "ConfigINI.IBF"), config)
-    print("%s: files %d, strings %d, still in the source language: %d" % (names, len(entries), len(tr), len(missing)))
+    print("%s: files %d, strings %d, still in the source language: %d, captioned films %d" % (names, len(entries), len(tr), len(missing), films))
 
 
 if __name__ == "__main__":
