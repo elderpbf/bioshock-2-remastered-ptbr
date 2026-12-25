@@ -150,8 +150,9 @@ def write_films(out, entries, config, names):
     import names_en
     films = film_subs.load(os.path.join(WORK, "films.jsonl"), names_en.transform if names == "en" else lambda s: s)
     folder = os.path.join(out, "FlashMovies")
-    shutil.rmtree(folder, ignore_errors=True)
-    os.makedirs(folder)
+    os.makedirs(folder, exist_ok=True)
+    for old in glob.glob(os.path.join(folder, film_subs.screen("*"))):
+        os.remove(old)
     stock = open(FILM_SCREEN, "rb").read()
     for film, seconds, cues in films:
         path = os.path.join(folder, film_subs.screen(film) + ".swf")
