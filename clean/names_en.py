@@ -23,6 +23,7 @@ def kinds():
 
 # longest first, so plurals and compounds win over their stems
 SWAPS = [
+    ("enxertado nesse traje", "enxertado nesse traje"),  # the verb (grafted), not the enemy: kept as is
     ("Enxertados Brutamontes, Cabeça de Chumbo, Aranha e Houdini", "Thuggish, Leadhead, Spider e Houdini Splicers"),
     ("Enxertados Cabeça de Chumbo e Houdini", "Leadhead e Houdini Splicers"),
 ] + list(kinds()) + [
