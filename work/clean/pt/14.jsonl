@@ -155,7 +155,7 @@
 {"sid": 2628, "pt": "Dano aumentado contra a Segurança"}
 {"sid": 2629, "pt": "Apenas atirar nos inimigos durante a pesquisa rende poucos dados.\\nTente habilidades diferentes!\\n\\nHackear uma máquina inimiga encerra a pesquisa e dá um bônus.\\nCongele uma máquina inimiga para facilitar o hack e depois hackeie-a.\\nDestrua o alvo da pesquisa durante a sessão para ganhar um bônus.\\nDê choque em uma máquina inimiga para desativá-la e depois hackeie-a.\\nFaça aliados dos Enxertados e da Segurança e deixe que façam o trabalho por você."}
 {"sid": 2630, "pt": "Bônus de pesquisa da Segurança:\\n\\nVocê encontra munição em dobro em máquinas destruídas."}
-{"sid": 2631, "pt": "Munição em dobro de Segurança destruída"}
+{"sid": 2631, "pt": "Munição em dobro de máquinas de segurança destruídas"}
 {"sid": 2632, "pt": "Bônus de pesquisa da Segurança:\\n\\nDano aumentado."}
 {"sid": 2633, "pt": "Tônico adquirido: Máquinas Mortais"}
 {"sid": 2634, "pt": "Tônico Máquinas Mortais"}
@@ -190,7 +190,7 @@
 {"sid": 2664, "pt": "Filme para a câmera de vídeo de pesquisa."}
 {"sid": 2666, "pt": "Estes rebites padrão foram originalmente feitos para unir placas de aço na construção e no reparo de Rapture."}
 {"sid": 2667, "pt": "Rebites extradensos para uso industrial.\\n\\nEmbora disparem mais devagar que os rebites comuns, têm um poder de parada muito maior contra todos os alvos."}
-{"sid": 2668, "pt": "Rebites carregados com uma carga moldada.\\n\\nAo serem disparados contra um objeto sólido, ficam à espreita até um inimigo passar e então disparam de volta. Perfeitos para defender uma área!"}
+{"sid": 2668, "pt": "Rebites carregados com uma carga moldada.\\n\\nAo serem disparados contra um objeto sólido, ficam à espreita até um inimigo passar e então disparam contra ele. Perfeitos para defender uma área!"}
 {"sid": 2669, "pt": "COFRES hackeados permitem que você os REVISTE.\\n\\nConsiga um BÔNUS AZUL ao hackear para ganhar DINHEIRO extra!"}
 {"sid": 2682, "pt": "Objetivo ativo"}
 {"sid": 2683, "pt": "Seus ESPAÇOS DE PLASMÍDEO acabaram, e você precisará guardar ou substituir um PLASMÍDEO.\\n\\nPlasmídeos guardados podem ser equipados de novo em um BANCO GENÉTICO.\\n\\nVocê pode comprar mais ESPAÇOS DE PLASMÍDEO com ADÃO em um JARDIM DAS COLETORAS."}
@@ -216,7 +216,7 @@
 {"sid": 2720, "pt": "Isto é disparado por uma Armadilha Ciclone quando ela é acionada.  Você nunca deveria ver este texto."}
 {"sid": 2721, "pt": "ERRO"}
 {"sid": 2722, "pt": "Sujeito Sigma... Sujeito Sigma! Você me ouve, Sigma? Aqui é a Dra. Tenenbaum. Não sei quanta memória você guarda: você é um Paizão Série Alfa, preso aqui no Covil de Minerva. Mas, se quiser, podemos sair deste lugar, nós dois."}
-{"sid": 2724, "pt": "Venha, para a cápsula. Nosso trabalho juntos está só começando."}
+{"sid": 2724, "pt": "Venha, para a batisfera. Nosso trabalho juntos está só começando."}
 {"sid": 2725, "pt": "Há outros da Série Alfa, despertos como você, roubando ADÃO de Lamb e dos Enxertados dela. Quando as provações deles terminarem, poderei enviar um... pacote de ajuda, que pode ajudar você a sobreviver aqui no Covil de Minerva."}
 {"sid": 2726, "pt": "Com muito sacrifício das minhas Pequeninas e de seus protetores, consegui um presente que deve ser muito útil para você. Está esperando no pneumo dos Arquivos Air-Tite. Vá lá quando puder. E, Herr Sigma... boa sorte."}
 {"sid": 2727, "pt": "ADÃO é uma substância predatória. Após a exposição, é preciso um suprimento constante para manter os efeitos; senão, o usuário se deteriora até a loucura.\\nMeu plasmídeo que liberta as Pequeninas da servidão é promissor, mas limitado: só funciona nas crianças com a lesma na barriga."}
@@ -309,7 +309,7 @@
 {"sid": 2814, "pt": "Procure uma batisfera abatida. Cada uma tinha um sinalizador que podemos usar."}
 {"sid": 2815, "pt": "Wahl, seu filho da mãe. Ele acelerou o sistema de refrigeração do Pensador ao máximo. O gelo barrou seu acesso ao núcleo. Vá ao Controle Climático e reinicie a turbina manualmente para descongelar essa bagunça; é a única forma de chegarmos ao Pensador."}
 {"sid": 2816, "pt": "O líquido refrigerante vai continuar jorrando e mantendo você fora do núcleo até você descongelar os controles das turbinas."}
-{"sid": 2817, "pt": "Bem-vindo, Sr. Porter..."}
+{"sid": 2817, "pt": "Bem-vindo de volta, Sr. Porter..."}
 {"sid": 2818, "pt": "Sinto muito por enganá-lo, Milton... mas precisávamos de uma voz em que você confiasse. E assim. Escolhemos.\\n\\nA sua."}
 {"sid": 2819, "pt": "A morte de Pearl abriu uma espécie de buraco na minha mente. Mas, com o tempo, acabei refletindo sobre Alan e seu teste de inteligência para máquinas.\\nLembro de sorrir com a ideia de que eu poderia vencê-lo - "}
 {"sid": 2820, "pt": "- projetar uma máquina capaz de replicar o próprio Turing, e aí o velho ia ver só.\\nMas então, de repente, percebi que eu não estava pensando em replicar Alan coisa nenhuma.\\n\\nEu estava pensando em Pearl."}
