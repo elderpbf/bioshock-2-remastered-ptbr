@@ -8,7 +8,7 @@ Each folder holds Localizedint.lbf, ConfigINI.IBF and FlashMovies/ (the captione
 take their section and key layout from 2K's German bundle. A string with no translation keeps its
 source text and is counted, loudly.
 """
-import glob, json, os, shutil, sys
+import glob, json, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
@@ -22,6 +22,24 @@ FILM_SCREEN = os.path.join(ROOT, "backup", "stock-2026-12-23", "FlashMovies", fi
 LORE = "NarrativeCollectible.ini"
 # Labels of the Lore Items, only in ConfigINI (key, English) -> Portuguese, as in BioShock 1.
 LORE_LABELS = {("friendlyname", "Newspaper"): "Jornal", ("friendlyname", "Journal"): "Diário", ("useverbtext", "Collect"): "Coletar"}
+
+# The English bundle keeps these menu texts in sections the screens never read, so they show the movie's
+# own English. 2K's other languages repeat them in the section on the left; so do we.
+PANELS = [("collectibles", r"acquirecollectibles\w+|buttoninvestigate"),
+          ("accountlink", r"account(enteractivationcode|linkbody|linkor|linktitle|openlink|scanqrcode)|userconfirmationbody"),
+          ("promopopup", r"accountlinkingbody|dlcskinsinstruction|newslettersignupbody|promopopupbutton\w+"),
+          ("dlcskins", r"dlcweaponskin[123]|pausescreendlcskins(body)?"), ("promopanel", r"promopanel(button|title)")]
+MIRROR = {
+    "pausepc": PANELS + [("dlcmenu", "continuetext"), ("charactersheet", "close")],
+    "pause": PANELS + [("pausepc", r"changeresolutionmessagetext|loadsavedgamemessagetext|losechangesmessagetext|quitto\w+messagetext|savecurrentgamemessagetext|savescreenback|header_stuboptions1")],
+    "ingamemanual": [("collectibles", "manualcollectiblestext")],
+    "charactersheet": [("ingamemanual", "manualresearchtext")],
+    "maps": [("maps_prelude", "activequestpreface")],
+    "maps_dlc4_minerva_a": [("maps_prelude", "activequestpreface")],
+    "warningpc": [("warning", r"newcombatslot|newcombattonic|newengineeringtonic|newphysicaltonic|newtonicslot|textboxnewslot")],
+}
+# In the pause sections 2K numbers these two weapons the other way round.
+SWAPPED = {"dlcweaponskin2": "dlcweaponskin3", "dlcweaponskin3": "dlcweaponskin2"}
 
 
 def jl(path):
@@ -145,6 +163,45 @@ def assemble(tr):
     return entries, stock_files, config
 
 
+def whole(text, file, names):
+    """Values that hold quoted words inside a sentence: int_text only sees the quoted words, so whole.jsonl
+    gives the full line."""
+    import names_en
+    todo = {(o["sec"], o["key"]): names_en.transform(o["pt"]) if names == "en" else o["pt"]
+            for o in jl(os.path.join(WORK, "whole.jsonl")) if o["file"] == file}
+    at = {n: (s.lower(), k.lower()) for s, k, _, n in int_text.lines(text) if (s.lower(), k.lower()) in todo}
+    if set(at.values()) != set(todo):
+        raise SystemExit("whole.jsonl keys not found in %s: %s" % (file, set(todo) - set(at.values())))
+    return "".join(line.split("=", 1)[0] + "=" + todo[at[n]] + line[len(line.rstrip("\r\n")):] if n in at else line
+                   for n, line in enumerate(text.splitlines(keepends=True)))
+
+
+def mirror(text):
+    """Gui.int with the MIRROR keys copied into the sections the screens read."""
+    lines, secs = text.splitlines(keepends=True), {}
+    for s, k, v, n in int_text.lines(text):
+        secs.setdefault(s.lower(), {}).setdefault(k.lower(), (k, v))
+    heads = {}
+    for n, line in enumerate(lines):
+        if line.strip().startswith("[") and line.strip().endswith("]"):
+            heads.setdefault(line.strip()[1:-1].lower(), n)
+    for target, sources in MIRROR.items():
+        add = []
+        for source, keys in sources:
+            hits = [(k, name) for k, (name, _) in secs[source].items() if re.fullmatch(keys, k)]
+            if not hits:
+                raise SystemExit("nothing to mirror from %s" % source)
+            add += ["%s=%s\r\n" % (name, secs[source][SWAPPED.get(k, k)][1]) for k, name in hits if k not in secs[target]]
+        lines[heads[target]] += "".join(add)
+    return "".join(lines)
+
+
+def finish(entries, names):
+    files = {o["file"] for o in jl(os.path.join(WORK, "whole.jsonl"))}
+    out = [(n, whole(t, n.lower()[:-4], names) if n.lower()[:-4] in files else t) for n, t in entries]
+    return [(n, mirror(t) if n.lower() == "gui.int" else t) for n, t in out]
+
+
 def write_films(out, entries, config, names):
     """The captioned screens in out/FlashMovies; -> entries and config that lead to them."""
     import names_en
@@ -188,6 +245,7 @@ def main():
     names = "en" if "--names" in sys.argv and sys.argv[sys.argv.index("--names") + 1] == "en" else "pt"
     tr, missing = translations(names)
     entries, _, config = assemble(tr)
+    entries = finish(entries, names)
     out = os.path.join(WORK, "out", names + "-names")
     os.makedirs(out, exist_ok=True)
     entries, config, films = write_films(out, entries, config, names)
